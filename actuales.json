@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:08:15Z",
+ "updated": "2026-12-02T05:56:09Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -257,6 +257,12 @@
    "d": "2026-11-30",
    "match": "PIB de Canadá, 3.er trimestre y septiembre",
    "act": "Septiembre −0,3% m/m",
+   "res": ""
+  },
+  {
+   "d": "2026-12-01",
+   "match": "IPC adelantado de la zona euro, noviembre",
+   "act": "General 3,7% a/a\nSubyacente 2,4% a/a",
    "res": ""
   }
  ]
