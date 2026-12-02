@@ -124,5 +124,16 @@ def eia(serie):
 probar('eia_crudo', lambda: eia('PET.WCESTUS1.W'))
 probar('eia_gas', lambda: eia('NG.NW2_EPG0_SWO_R48_BCF.W'))
 
+# Agenda de la semana (exportación pública de ForexFactory): previsión y anterior de cada dato.
+def ff(semana):
+    req = urllib.request.Request('https://nfs.faireconomy.media/ff_calendar_%s.json' % semana, headers={'User-Agent': UA['User-Agent']})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read().decode('utf-8'))
+
+
+probar('ff_esta_semana', lambda: ff('thisweek'))
+probar('ff_semana_que_viene', lambda: ff('nextweek'))
+
+
 json.dump(R, open('sonda_fuentes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(R, ensure_ascii=False)[:3000])
