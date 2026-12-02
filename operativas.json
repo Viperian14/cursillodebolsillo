@@ -18669,6 +18669,462 @@
    "niveles": [],
    "desde": "2026-11-30T12:43",
    "hasta": "2026-11-30T22:00"
+  },
+  {
+   "id": "ES-2026-12-02-I1",
+   "activo": "ES",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    7370,
+    7376
+   ],
+   "stop": 7360,
+   "objetivos": [
+    7392,
+    7402
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7370,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7365
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor del H4; contra M15 y M5. ⚠ Media posición si el gatillo sale entre las 14:00 y las 14:30 (ADP) o entre las 15:15 y las 15:45 (apertura).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-02T07:33",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "ES-2026-12-02-I2",
+   "activo": "ES",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    7400,
+    7405
+   ],
+   "stop": 7390,
+   "objetivos": [
+    7416,
+    7424
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7402
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7400,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7390
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H1 y H4. ⚠ Media posición si el gatillo sale entre las 14:00 y las 14:30 (ADP) o entre las 15:15 y las 15:45 (apertura).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-02T07:33",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "ES-2026-12-02-I3",
+   "activo": "ES",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    7398,
+    7405
+   ],
+   "stop": 7414,
+   "objetivos": [
+    7386,
+    7376
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7405,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7410
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de M15 y M5; contra el H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-02T07:33",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "ES-2026-12-02-I4",
+   "activo": "ES",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    7381,
+    7386
+   ],
+   "stop": 7396,
+   "objetivos": [
+    7370,
+    7358
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7383
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7386,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7396
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de M15 y M5; contra H1 y H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-02T07:33",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "GC-2026-12-02-I1",
+   "activo": "GC",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    3624,
+    3630
+   ],
+   "stop": 3614,
+   "objetivos": [
+    3645,
+    3656
+   ],
+   "tick": 0.1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3624,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3617
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de M15 y del H4 (sobre su Genial Line); contra el H1. ⚠ Media posición si el gatillo sale entre las 14:00 y las 14:30 (ADP) o entre las 15:15 y las 15:45 (apertura).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-02T07:35",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "GC-2026-12-02-I2",
+   "activo": "GC",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    3645,
+    3650
+   ],
+   "stop": 3636,
+   "objetivos": [
+    3660,
+    3675
+   ],
+   "tick": 0.1,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3647
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3645,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3636
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de M15 y del H4; el H1 pasaría sobre su Genial Line. ⚠ Media posición si el gatillo sale entre las 14:00 y las 14:30 (ADP) o entre las 15:15 y las 15:45 (apertura).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-02T07:35",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "GC-2026-12-02-I3",
+   "activo": "GC",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    3645,
+    3656
+   ],
+   "stop": 3664,
+   "objetivos": [
+    3630,
+    3618
+   ],
+   "tick": 0.1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3656,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3660
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor del H1; contra el M15.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-02T07:35",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "GC-2026-12-02-I4",
+   "activo": "GC",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    3612,
+    3617
+   ],
+   "stop": 3626,
+   "objetivos": [
+    3600,
+    3585
+   ],
+   "tick": 0.1,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3614
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3617,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3626
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor del H1; contra M15 y H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-02T07:35",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "NQ-2026-12-02-I1",
+   "activo": "NQ",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    27206,
+    27240
+   ],
+   "stop": 27150,
+   "objetivos": [
+    27330,
+    27400
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 27206,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 27180
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor del H4; contra M15 y M5. ⚠ Media posición si el gatillo sale entre las 14:00 y las 14:30 (ADP) o entre las 15:15 y las 15:45 (apertura).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-02T07:31",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "NQ-2026-12-02-I2",
+   "activo": "NQ",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    27355,
+    27375
+   ],
+   "stop": 27295,
+   "objetivos": [
+    27445,
+    27510
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 27365
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 27355,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 27295
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H1 y H4. ⚠ Media posición si el gatillo sale entre las 14:00 y las 14:30 (ADP) o entre las 15:15 y las 15:45 (apertura).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-02T07:31",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "NQ-2026-12-02-I3",
+   "activo": "NQ",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    27385,
+    27410
+   ],
+   "stop": 27470,
+   "objetivos": [
+    27300,
+    27220
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 27410,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 27450
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de M15 y M5; contra el H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-02T07:31",
+   "hasta": "2026-12-02T22:00"
+  },
+  {
+   "id": "NQ-2026-12-02-I4",
+   "activo": "NQ",
+   "fecha": "2026-12-02",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    27255,
+    27275
+   ],
+   "stop": 27320,
+   "objetivos": [
+    27210,
+    27120
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 27265
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 27275,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 27320
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de M15 y M5; contra H1 y H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-02T07:31",
+   "hasta": "2026-12-02T22:00"
   }
  ],
  "datos": [
@@ -23295,6 +23751,168 @@
     "ES",
     "NQ",
     "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
    ]
   },
   {
