@@ -1,5 +1,5 @@
 {
- "hecho": "2026-11-19T11:36:31Z",
+ "hecho": "2026-12-02T12:49:59Z",
  "bls": {
   "CUSR0000SA0": {
    "ultimo": "2026-10",
@@ -45,12 +45,12 @@
  "fred": {
   "ICSA": [
    [
-    "2026-11-07",
-    200000.0
+    "2026-11-21",
+    189000.0
    ],
    [
-    "2026-10-31",
-    191000.0
+    "2026-11-14",
+    202000.0
    ]
   ],
   "RSAFS": [
@@ -66,11 +66,11 @@
   "INDPRO": [
    [
     "2026-10-01",
-    103.3954
+    102.2421
    ],
    [
     "2026-09-01",
-    103.8458
+    102.6785
    ]
   ],
   "HOUST": [
@@ -86,7 +86,7 @@
   "PERMIT": [
    [
     "2026-10-01",
-    1295.0
+    1297.0
    ],
    [
     "2026-09-01",
@@ -95,12 +95,12 @@
   ],
   "JTSJOL": [
    [
-    "2026-09-01",
-    7523.0
+    "2026-10-01",
+    7739.0
    ],
    [
-    "2026-08-01",
-    7190.0
+    "2026-09-01",
+    7525.0
    ]
   ],
   "BOPGSTB": [
@@ -126,7 +126,7 @@
   "A191RL1Q225SBEA": [
    [
     "2026-07-01",
-    3.4
+    4.3
    ],
    [
     "2026-04-01",
@@ -135,22 +135,22 @@
   ],
   "PCEPI": [
    [
-    "2026-09-01",
-    132.257
+    "2026-10-01",
+    132.703
    ],
    [
-    "2026-08-01",
-    131.611
+    "2026-09-01",
+    132.283
    ]
   ],
   "PCEPILFE": [
    [
-    "2026-09-01",
-    130.902
+    "2026-10-01",
+    131.312
    ],
    [
-    "2026-08-01",
-    130.489
+    "2026-09-01",
+    130.929
    ]
   ],
   "ECIALLCIV": [
@@ -165,11 +165,11 @@
   ],
   "DFEDTARU": [
    [
-    "2026-11-18",
+    "2026-12-01",
     4.0
    ],
    [
-    "2026-11-17",
+    "2026-11-30",
     4.0
    ]
   ]
@@ -232,7 +232,8 @@
    "2026-07": 2.9,
    "2026-08": 3.2,
    "2026-09": 3.8,
-   "2026-10": 4.0
+   "2026-10": 4.0,
+   "2026-11": 3.7
   },
   "TOT_X_NRG_FOOD": {
    "2026-01": 2.2,
@@ -244,7 +245,8 @@
    "2026-07": 2.5,
    "2026-08": 2.4,
    "2026-09": 2.5,
-   "2026-10": 2.6
+   "2026-10": 2.6,
+   "2026-11": 2.4
   }
  },
  "eurostat_especiales": {
@@ -311,7 +313,7 @@
    1,
    555,
    1,
-   3
+   4
   ],
   "dims": {
    "freq": {
@@ -340,10 +342,11 @@
    "time": [
     "2026-08",
     "2026-09",
-    "2026-10"
+    "2026-10",
+    "2026-11"
    ]
   },
-  "n_valores": 1599
+  "n_valores": 1609
  },
  "subastas_fiscaldata": [
   {
@@ -393,7 +396,7 @@
   }
  ],
  "subastas_treasurydirect": {
-  "n": 88,
+  "n": 90,
   "claves": [
    "accruedInterest",
    "accruedInterestPerAmount",
@@ -586,6 +589,87 @@
   "ej": [
    {
     "allottedAtHighPercentageDecimals": "2",
+    "allottedAtHighRatePercentage": "32.64",
+    "announcementDate": "2026-02-12T00:00:00",
+    "bidToCoverRatio": "2.96",
+    "cashManagementBill": "No",
+    "competitiveAuctionCloseDate": "2026-02-17T00:00:00",
+    "competitiveAuctionCloseDateYear": "2026",
+    "competitiveAuctionCloseTime": "01:00 PM",
+    "competitiveBidDecimals": "3",
+    "competitiveBidExpression": "Rate",
+    "competitiveRateBidIncrements": "0.005",
+    "cusip": "912797TV9",
+    "daysIssueToMaturity": "364",
+    "directBiddersCompetitiveParAwarded": "1513200000",
+    "directBiddersCompetitiveParRecognized": "3050000000",
+    "fimaCompetitiveInsideOfOfferingAmount": "Yes",
+    "fimaNoncompetitiveInsideOfOfferingAmount": "Yes",
+    "fimaNoncompetitiveParAwarded": "5000000",
+    "fimaNoncompetitiveParRecognized": "5000000",
+    "floatingRate": "No",
+    "frequencyOfInterestPayments": "None",
+    "grandTotalParAwarded": "52284323000",
+    "grandTotalParRecognized": "150138643000",
+    "highPrice": "96.617833",
+    "highRate": "3.345",
+    "indirectBiddersCompetitiveParAwarded": "33149150000",
+    "indirectBiddersCompetitiveParRecognized": "41702790000",
+    "inflationProtected": "No",
+    "investmentRate": "3.480",
+    "issueDate": "2026-02-19T00:00:00",
+    "lowRate": "3.250",
+    "maturingDate": "2026-02-19T00:00:00",
+    "maturingSecuritiesType": "Bill",
+    "maturityDate": "2027-02-18T00:00:00",
+    "maximumCompetitiveAward": "17500000000",
+    "maximumNoncompetitiveAward": "10000000",
+    "maximumRecognizedBidAtASingleRate": "17500000000",
+    "medianRate": "3.300",
+    "minimumToBidAmount": "100",
+    "minimumToIssueAmount": "100",
+    "multipleToBidAmount": "100",
+    "multipleToIssueAmount": "100",
+    "nlpExclusionAmount": "0",
+    "nlpReportingThreshold": "17500000000",
+    "noncompetitiveAuctionCloseDate": "2026-02-17T00:00:00",
+    "noncompetitiveAuctionCloseDateYear": "2026",
+    "noncompetitiveAuctionCloseTime": "12:00 PM",
+    "noncompetitiveBidsAccepted": "Yes",
+    "offeringAmount": "50000000000",
+    "originalSecurityTerm": "52-Week",
+    "pricePerAmount": "100",
+    "pricingMethod": "Single-Price",
+    "primaryDealersCompetitiveParAwarded": "14221120000",
+    "primaryDealersCompetitiveParRecognized": "101985000000",
+    "privateHoldings": "281971000000",
+    "reopening": "No",
+    "retailNoncompetitiveParAwarded": "514069600",
+    "securityDescription": "52-Week Bill",
+    "securityTerm": "52-Week",
+    "securityTermDay": "364",
+    "securityTermWeek": "52",
+    "securityType": "Bill",
+    "somaHoldings": "13980000000",
+    "somaInsideOfOfferingAmount": "No",
+    "somaNoncompetitiveParAwarded": "2284255300",
+    "somaNoncompetitiveParRecognized": "2284255300",
+    "subtotalCompetitiveParAwardedInsideOfOfferingAmount": "48883470000",
+    "subtotalCompetitiveParRecognizedInsideOfOfferingAmount": "146737790000",
+    "subtotalNoncompetitiveParAwardedInsideOfOfferingAmount": "1116597700",
+    "technique": "Auction",
+    "treasuryAuctionResultsPressReleaseFileName": "R_20260217_3.pdf",
+    "treasuryAuctionResultsXmlFileName": "R_20260217_3.xml",
+    "treasuryNoncompetitiveAuctionResultsPressReleaseFileName": "NCR_20260217_4.pdf",
+    "treasuryOfferingAnnouncementPressReleaseFileName": "A_20260212_1.pdf",
+    "treasuryOfferingAnnouncementXmlFileName": "A_20260212_1.xml",
+    "treasuryRetailBidsAccepted": "Yes",
+    "treasurySpecialAnnouncementFileName": "SPL_20260212_1.pdf",
+    "type": "Bill",
+    "updatedTimestamp": "2026-02-17T13:04:22"
+   },
+   {
+    "allottedAtHighPercentageDecimals": "2",
     "allottedAtHighRatePercentage": "29.55",
     "announcementDate": "2026-01-15T00:00:00",
     "bidToCoverRatio": "3.42",
@@ -745,110 +829,8 @@
     "treasurySpecialAnnouncementFileName": "SPL_20251218_1.pdf",
     "type": "Bill",
     "updatedTimestamp": "2025-12-23T11:34:04"
-   },
-   {
-    "allottedAtHighPercentageDecimals": "2",
-    "allottedAtHighRatePercentage": "74.80",
-    "announcementDate": "2025-11-20T00:00:00",
-    "bidToCoverRatio": "3.08",
-    "cashManagementBill": "No",
-    "competitiveAuctionCloseDate": "2025-11-25T00:00:00",
-    "competitiveAuctionCloseDateYear": "2025",
-    "competitiveAuctionCloseTime": "11:30 AM",
-    "competitiveBidDecimals": "3",
-    "competitiveBidExpression": "Rate",
-    "competitiveRateBidIncrements": "0.005",
-    "cusip": "912797SU2",
-    "daysIssueToMaturity": "364",
-    "directBiddersCompetitiveParAwarded": "1719800000",
-    "directBiddersCompetitiveParRecognized": "6630000000",
-    "fimaCompetitiveInsideOfOfferingAmount": "Yes",
-    "fimaNoncompetitiveInsideOfOfferingAmount": "Yes",
-    "fimaNoncompetitiveParAwarded": "0",
-    "fimaNoncompetitiveParRecognized": "0",
-    "floatingRate": "No",
-    "frequencyOfInterestPayments": "None",
-    "grandTotalParAwarded": "52313734500",
-    "grandTotalParRecognized": "156382344500",
-    "highPrice": "96.501556",
-    "highRate": "3.460",
-    "indirectBiddersCompetitiveParAwarded": "33820870000",
-    "indirectBiddersCompetitiveParRecognized": "46099280000",
-    "inflationProtected": "No",
-    "investmentRate": "3.603",
-    "issueDate": "2025-11-28T00:00:00",
-    "lowRate": "3.300",
-    "maturingDate": "2025-11-28T00:00:00",
-    "maturingSecuritiesType": "Bill",
-    "maturityDate": "2026-11-27T00:00:00",
-    "maximumCompetitiveAward": "17500000000",
-    "maximumNoncompetitiveAward": "10000000",
-    "maximumRecognizedBidAtASingleRate": "17500000000",
-    "medianRate": "3.440",
-    "minimumToBidAmount": "100",
-    "minimumToIssueAmount": "100",
-    "multipleToBidAmount": "100",
-    "multipleToIssueAmount": "100",
-    "nlpExclusionAmount": "0",
-    "nlpReportingThreshold": "17500000000",
-    "noncompetitiveAuctionCloseDate": "2025-11-25T00:00:00",
-    "noncompetitiveAuctionCloseDateYear": "2025",
-    "noncompetitiveAuctionCloseTime": "11:00 AM",
-    "noncompetitiveBidsAccepted": "Yes",
-    "offeringAmount": "50000000000",
-    "originalSecurityTerm": "52-Week",
-    "pricePerAmount": "100",
-    "pricingMethod": "Single-Price",
-    "primaryDealersCompetitiveParAwarded": "13595000000",
-    "primaryDealersCompetitiveParRecognized": "100475000000",
-    "privateHoldings": "292999000000",
-    "reopening": "No",
-    "retailNoncompetitiveParAwarded": "403713500",
-    "securityDescription": "52-Week Bill",
-    "securityTerm": "52-Week",
-    "securityTermDay": "364",
-    "securityTermWeek": "52",
-    "securityType": "Bill",
-    "somaHoldings": "13789000000",
-    "somaInsideOfOfferingAmount": "No",
-    "somaNoncompetitiveParAwarded": "2313663000",
-    "somaNoncompetitiveParRecognized": "2313663000",
-    "subtotalCompetitiveParAwardedInsideOfOfferingAmount": "49135670000",
-    "subtotalCompetitiveParRecognizedInsideOfOfferingAmount": "153204280000",
-    "subtotalNoncompetitiveParAwardedInsideOfOfferingAmount": "864401500",
-    "technique": "Auction",
-    "treasuryAuctionResultsPressReleaseFileName": "R_20251125_2.pdf",
-    "treasuryAuctionResultsXmlFileName": "R_20251125_2.xml",
-    "treasuryNoncompetitiveAuctionResultsPressReleaseFileName": "NCR_20251125_1.pdf",
-    "treasuryOfferingAnnouncementPressReleaseFileName": "A_20251120_3.pdf",
-    "treasuryOfferingAnnouncementXmlFileName": "A_20251120_3.xml",
-    "treasuryRetailBidsAccepted": "Yes",
-    "treasurySpecialAnnouncementFileName": "SPL_20251120_1.pdf",
-    "type": "Bill",
-    "updatedTimestamp": "2025-11-25T11:34:05"
    }
   ]
  },
- "eia": {
-  "PET.WCESTUS1.W": [
-   [
-    "2026-11-13",
-    417797.0
-   ],
-   [
-    "2026-11-06",
-    414417.0
-   ]
-  ],
-  "NG.NW2_EPG0_SWO_R48_BCF.W": [
-   [
-    "2026-11-06",
-    3862.0
-   ],
-   [
-    "2026-10-30",
-    3801.0
-   ]
-  ]
- }
+ "eia": "ERROR: The read operation timed out"
 }
