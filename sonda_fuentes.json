@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-02T15:26:34Z",
+ "hecho": "2026-12-02T22:24:38Z",
  "eurostat_pib": {
   "EA20": {
    "2026-Q1": 0.0,
@@ -446,34 +446,8 @@
    "reportTime": "post-market"
   }
  ],
- "eia_crudo": [
-  [
-   "2026-11-20",
-   418906
-  ],
-  [
-   "2026-11-13",
-   417797
-  ],
-  [
-   "2026-11-06",
-   414417
-  ]
- ],
- "eia_gas": [
-  [
-   "2026-11-20",
-   3858
-  ],
-  [
-   "2026-11-13",
-   3882
-  ],
-  [
-   "2026-11-06",
-   3862
-  ]
- ],
+ "eia_crudo": "ERROR: HTTP Error 503: Service Unavailable",
+ "eia_gas": "ERROR: HTTP Error 503: Service Unavailable",
  "ff_esta_semana": [
   {
    "title": "OPEC-JMMC Meetings",
@@ -1224,7 +1198,7 @@
    "country": "USD",
    "date": "2026-12-03T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-21B",
+   "forecast": "-22B",
    "previous": "-24B"
   },
   {
@@ -1333,6 +1307,6 @@
   }
  ],
  "ff_semana_que_viene": "ERROR: HTTP Error 404: Not Found",
- "sonda_investing.html": "OK 270171 caracteres",
+ "sonda_investing.html": "ERROR: HTTP Error 429: Too Many Requests",
  "sonda_ff.html": "ERROR: HTTP Error 403: Forbidden"
 }
