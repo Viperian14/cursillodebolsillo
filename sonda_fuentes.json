@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-02T12:51:21Z",
+ "hecho": "2026-12-02T15:26:34Z",
  "eurostat_pib": {
   "EA20": {
    "2026-Q1": 0.0,
@@ -1332,5 +1332,7 @@
    "previous": "4.3%"
   }
  ],
- "ff_semana_que_viene": "ERROR: HTTP Error 404: Not Found"
+ "ff_semana_que_viene": "ERROR: HTTP Error 404: Not Found",
+ "sonda_investing.html": "OK 270171 caracteres",
+ "sonda_ff.html": "ERROR: HTTP Error 403: Forbidden"
 }
