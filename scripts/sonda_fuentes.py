@@ -135,5 +135,39 @@ probar('ff_esta_semana', lambda: ff('thisweek'))
 probar('ff_semana_que_viene', lambda: ff('nextweek'))
 
 
+# Calendario con valores reales (investing.com y ForexFactory en HTML), para rellenar a mano.
+def investing(desde, hasta):
+    paises = ['5', '72', '17', '22', '26', '4', '6', '25', '35', '37']
+    datos = urllib.parse.urlencode([('country[]', c) for c in paises] + [('importance[]', i) for i in ('1', '2', '3')] +
+                                   [('dateFrom', desde), ('dateTo', hasta), ('timeZone', '58'), ('timeFilter', 'timeOnly'), ('currentTab', 'custom'), ('limit_from', '0')]).encode()
+    req = urllib.request.Request('https://www.investing.com/economic-calendar/Service/getCalendarFilteredData', data=datos, headers={
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+        'X-Requested-With': 'XMLHttpRequest', 'Content-Type': 'application/x-www-form-urlencoded', 'Accept': 'application/json, text/javascript, */*; q=0.01',
+        'Referer': 'https://www.investing.com/economic-calendar/'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read().decode('utf-8'))
+
+
+def guardar_html(nombre, fn):
+    try:
+        v = fn()
+        html = v.get('data') if isinstance(v, dict) else v
+        open(nombre, 'w', encoding='utf-8').write(html or '')
+        R[nombre] = 'OK %d caracteres' % len(html or '')
+    except Exception as ex:
+        R[nombre] = 'ERROR: ' + str(ex)[:300]
+
+
+def ffhtml(semana):
+    req = urllib.request.Request('https://www.forexfactory.com/calendar?week=' + semana, headers={
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36', 'Accept': 'text/html'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read().decode('utf-8', 'replace')
+
+
+guardar_html('sonda_investing.html', lambda: investing('2026-11-09', '2026-12-13'))
+guardar_html('sonda_ff.html', lambda: ffhtml('nov23.2026'))
+
+
 json.dump(R, open('sonda_fuentes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(R, ensure_ascii=False)[:3000])
