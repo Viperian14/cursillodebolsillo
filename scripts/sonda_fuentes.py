@@ -165,7 +165,17 @@ def ffhtml(semana):
         return r.read().decode('utf-8', 'replace')
 
 
-guardar_html('sonda_investing.html', lambda: investing('2026-11-09', '2026-12-13'))
+def investing_tramos(desde, hasta, dias=2):
+    d0, d1, partes = dt.date.fromisoformat(desde), dt.date.fromisoformat(hasta), []
+    while d0 <= d1:
+        fin = min(d0 + dt.timedelta(days=dias - 1), d1)
+        partes.append((investing(d0.isoformat(), fin.isoformat()) or {}).get('data') or '')
+        d0 = fin + dt.timedelta(days=1)
+    return '\n'.join(partes)
+
+
+hoy = dt.date.today()
+guardar_html('sonda_investing.html', lambda: investing_tramos((hoy - dt.timedelta(days=21)).isoformat(), (hoy + dt.timedelta(days=13)).isoformat()))
 guardar_html('sonda_ff.html', lambda: ffhtml('nov23.2026'))
 
 
