@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Prueba de fuentes nuevas para el bot de datos reales (se lanza con el modo sonda).
 Guarda en sonda_fuentes.json lo que devuelve cada API (recortado) o el error. No usa datos del calendario."""
-import json, os, urllib.request, urllib.parse, datetime as dt
+import json, os, time, urllib.error, urllib.request, urllib.parse, datetime as dt
 
 R = {'hecho': dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')}
 UA = {'User-Agent': 'Mozilla/5.0 (compatible; cdb-actuales/1.0)', 'Accept': 'application/json'}
@@ -169,7 +169,15 @@ def investing_tramos(desde, hasta, dias=2):
     d0, d1, partes = dt.date.fromisoformat(desde), dt.date.fromisoformat(hasta), []
     while d0 <= d1:
         fin = min(d0 + dt.timedelta(days=dias - 1), d1)
-        partes.append((investing(d0.isoformat(), fin.isoformat()) or {}).get('data') or '')
+        for intento in range(4):
+            try:
+                partes.append((investing(d0.isoformat(), fin.isoformat()) or {}).get('data') or '')
+                break
+            except urllib.error.HTTPError as ex:
+                if ex.code != 429 or intento == 3:
+                    raise
+                time.sleep(30 * (intento + 1))
+        time.sleep(6)
         d0 = fin + dt.timedelta(days=1)
     return '\n'.join(partes)
 
