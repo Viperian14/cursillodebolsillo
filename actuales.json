@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:56:09Z",
+ "updated": "2026-12-03T20:58:23Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -264,6 +264,18 @@
    "match": "IPC adelantado de la zona euro, noviembre",
    "act": "General 3,7% a/a\nSubyacente 2,4% a/a",
    "res": ""
+  },
+  {
+   "d": "2026-12-03",
+   "match": "Peticiones iniciales de subsidio de desempleo (EE. UU.)",
+   "act": "181 mil",
+   "res": "up"
+  },
+  {
+   "d": "2026-12-03",
+   "match": "Almacenamientos de gas natural de la EIA",
+   "act": "−24 Bcf",
+   "res": "up"
   }
  ]
 }
