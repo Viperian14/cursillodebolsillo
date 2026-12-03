@@ -23754,6 +23754,23 @@
    ]
   },
   {
+   "fecha": "2026-12-01",
+   "hora": "16:00",
+   "imp": 2,
+   "ev": "Ofertas de empleo JOLTS, octubre",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "01:30",
+   "imp": 2,
+   "ev": "PIB de Australia, 3.er trimestre",
+   "activos": []
+  },
+  {
    "fecha": "2026-12-02",
    "hora": "14:00",
    "imp": 2,
@@ -23784,27 +23801,11 @@
    "fecha": "2026-12-02",
    "hora": "14:15",
    "imp": 2,
-   "ev": "Hora citada en «Cuándo» del intradía",
+   "ev": "Empleo privado ADP, noviembre",
    "activos": [
+    "ES",
+    "NQ",
     "GC"
-   ]
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "14:15",
-   "imp": 2,
-   "ev": "Hora citada en «Cuándo» del intradía",
-   "activos": [
-    "ES"
-   ]
-  },
-  {
-   "fecha": "2026-12-02",
-   "hora": "14:15",
-   "imp": 2,
-   "ev": "Hora citada en «Cuándo» del intradía",
-   "activos": [
-    "NQ"
    ]
   },
   {
@@ -23913,6 +23914,105 @@
    "ev": "Hora citada en «Cuándo» del intradía",
    "activos": [
     "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "hora": "16:30",
+   "imp": 2,
+   "ev": "Inventarios de crudo de la EIA",
+   "activos": [
+    "WTI"
+   ]
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Peticiones iniciales de subsidio de desempleo (EE. UU.)",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "16:00",
+   "imp": 3,
+   "ev": "ISM de servicios, noviembre",
+   "activos": [
+    "ES",
+    "NQ",
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-03",
+   "hora": "16:30",
+   "imp": 2,
+   "ev": "Almacenamientos de gas natural de la EIA",
+   "activos": [
+    "NG"
+   ]
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "14:30",
+   "imp": 3,
+   "ev": "Empleo de EE. UU. (NFP), noviembre",
+   "activos": [
+    "ES",
+    "NQ",
+    "GC",
+    "SI"
+   ]
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Empleo de Canadá, noviembre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-04",
+   "hora": "16:00",
+   "imp": 2,
+   "ev": "Confianza del consumidor de la Universidad de Michigan, diciembre (preliminar)",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "04:30",
+   "imp": 2,
+   "ev": "Decisión de tipos del RBA (Australia)",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-08",
+   "hora": "19:00",
+   "imp": 2,
+   "ev": "Subasta de notas y bonos del Tesoro a 10 años (Nota a 10 años)",
+   "activos": [
+    "ES",
+    "NQ",
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Decisión de tipos del Banco de Canadá",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "16:30",
+   "imp": 2,
+   "ev": "Inventarios de crudo de la EIA",
+   "activos": [
+    "WTI"
    ]
   },
   {
@@ -23927,6 +24027,52 @@
     "SI",
     "WTI"
    ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "14:30",
+   "imp": 3,
+   "ev": "IPC de EE. UU., noviembre",
+   "activos": [
+    "ES",
+    "NQ",
+    "GC",
+    "SI"
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Peticiones iniciales de subsidio de desempleo (EE. UU.)",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "16:30",
+   "imp": 2,
+   "ev": "Almacenamientos de gas natural de la EIA",
+   "activos": [
+    "NG"
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "hora": "19:00",
+   "imp": 2,
+   "ev": "Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)",
+   "activos": [
+    "ES",
+    "NQ",
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "hora": "08:00",
+   "imp": 2,
+   "ev": "PIB del Reino Unido, octubre",
+   "activos": []
   }
  ]
 }
