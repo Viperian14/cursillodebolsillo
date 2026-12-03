@@ -200,7 +200,7 @@ def calc_claims(month, year, ev_date):
     return '%d mil' % round(v / 1000), False
 
 
-NOTAS = {'2 años': ('Note', ('2-Year',)), '5 años': ('Note', ('5-Year',)), '7 años': ('Note', ('7-Year',)), '10 años': ('Note', ('10-Year', '9-Year')), '20 años': ('Bond', ('20-Year', '19-Year')), '30 años': ('Bond', ('30-Year', '29-Year'))}
+NOTAS = {'2 años': ('Note', ('2-Year',)), '3 años': ('Note', ('3-Year',)), '5 años': ('Note', ('5-Year',)), '7 años': ('Note', ('7-Year',)), '10 años': ('Note', ('10-Year', '9-Year')), '20 años': ('Bond', ('20-Year', '19-Year')), '30 años': ('Bond', ('30-Year', '29-Year'))}
 TERMINOS = {'6 semanas': '6-Week', '3 meses': '13-Week', '6 meses': '26-Week'}
 
 
@@ -345,9 +345,15 @@ def calc_pib(ev, d):
     if not q:
         return None
     year = d.year - 1 if q == 4 and d.month <= 3 else d.year
-    g = obs_trimestre('A191RL1Q225SBEA', q, year)
-    if not g:
+    # Solo vale la cifra publicada ese día: si FRED aún muestra la estimación anterior (avance o 2.ª), se espera.
+    qd = '%d-%02d-01' % (year, 3 * (q - 1) + 1)
+    j = http_json('https://api.stlouisfed.org/fred/series/observations?' + urllib.parse.urlencode({
+        'series_id': 'A191RL1Q225SBEA', 'api_key': FRED_KEY, 'file_type': 'json',
+        'realtime_start': d.isoformat(), 'realtime_end': d.isoformat(), 'observation_start': qd, 'observation_end': qd}))
+    o = [x for x in j.get('observations', []) if x.get('value') not in ('.', '', None)]
+    if not o or o[0].get('realtime_start') != d.isoformat():
         return None
+    g = (float(o[0]['value']),)
     act = 'PIB %s anualizado' % pct(g[0])
     mes = month_in(ev)
     if mes and 'PCE' in ev:
@@ -558,7 +564,8 @@ def calc_paro_uk(ev, d):
     if not meses:
         return None
     k = meses[-1]
-    return 'Paro %s%% (3 meses a %s)' % (es_num(s[k]), MESES[MESES_EN.index(k[5:])]), False
+    # La ONS fecha cada trimestre móvil por su mes central (AUG = julio-septiembre).
+    return 'Paro %s%% (3 meses a %s)' % (es_num(s[k]), MESES[(MESES_EN.index(k[5:]) + 1) % 12]), False
 
 
 def calc_pib_uk(ev, d):
