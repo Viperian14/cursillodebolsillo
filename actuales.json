@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:35:28Z",
+ "updated": "2026-12-04T17:09:50Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -284,6 +284,18 @@
    "res": "up",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-04T10:35Z"
+  },
+  {
+   "d": "2026-12-04",
+   "match": "Empleo de EE. UU. (NFP), noviembre",
+   "act": "−6 mil · paro 4,0%",
+   "res": "down"
+  },
+  {
+   "d": "2026-12-04",
+   "match": "Empleo de Canadá, noviembre",
+   "act": "Empleo +23,9 mil\nParo 6,4%",
+   "res": "up"
   }
  ]
 }
