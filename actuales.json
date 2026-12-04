@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:58:23Z",
+ "updated": "2026-12-04T10:35:28Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -276,6 +276,14 @@
    "match": "Almacenamientos de gas natural de la EIA",
    "act": "−24 Bcf",
    "res": "up"
+  },
+  {
+   "d": "2026-12-03",
+   "co": "Kroger",
+   "epsA": "1,23 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-04T10:35Z"
   }
  ]
 }
