@@ -1,25 +1,38 @@
 {
- "ultima_ejecucion": "2026-12-04T06:19:46+00:00",
+ "ultima_ejecucion": "2026-12-05T14:42:11+00:00",
  "parcial": false,
  "empresas_con_datos": 1371,
- "actualizadas_en_esta_ejecucion": 196,
+ "actualizadas_en_esta_ejecucion": 195,
  "errores": [],
  "n_errores": 0,
  "datos_insuficientes": 35,
- "minutos": 4.6,
+ "minutos": 3.9,
  "muestra_diagnostico": {
-  "AFL": {
+  "3660.HK": {
    "sector_yahoo": "Financial Services",
-   "per": 18.030657,
-   "eps": 6.85,
-   "roe": 12.16,
-   "deuda": 0.542,
-   "dividendo": 1.976,
-   "dividendo_yahoo": 2.07,
-   "frecuencia": "trimestral",
+   "per": 1.2071079,
+   "eps": 16.32,
+   "roe": 10.91,
+   "deuda": 0.15,
+   "dividendo": 24.645,
+   "dividendo_yahoo": 18.31,
+   "frecuencia": "semestral",
+   "trimestre": "2026-09-30",
+   "moneda_yahoo": "HKD",
+   "tendencia": "bajista"
+  },
+  "NWS": {
+   "sector_yahoo": "Communication Services",
+   "per": 26.276787,
+   "eps": 1.12,
+   "roe": 8.72,
+   "deuda": 0.318,
+   "dividendo": 0.68,
+   "dividendo_yahoo": 0.68,
+   "frecuencia": "semestral",
    "trimestre": "2026-09-30",
    "moneda_yahoo": "USD",
-   "tendencia": "alcista"
+   "tendencia": "lateral"
   }
  }
 }
