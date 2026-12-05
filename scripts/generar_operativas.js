@@ -31,7 +31,7 @@ const ENTRIES = (() => {
 })();
 const CAL = bloque('CAL');
 
-const TICK = { NQ: 0.25, ES: 0.25, YM: 1, RTY: 0.1, NKD: 5, GC: 0.1, SI: 0.005, HG: 0.0005, WTI: 0.01, CL: 0.01, NG: 0.001, KC: 0.05, CC: 1, EURUSD: 0.00005, BTC: 5, XRP: 0.0001 };
+const TICK = { NQ: 0.25, ES: 0.25, YM: 1, RTY: 0.1, NKD: 5, GC: 0.1, SI: 0.005, HG: 0.0005, WTI: 0.01, CL: 0.01, NG: 0.001, KC: 0.05, CC: 1, EURUSD: 0.00005, BTC: 5, XRP: 0.0001, DAX: 0.01, IBEX: 0.01 };
 
 // ---------- Utilidades ----------
 const num = s => +String(s).replace(/\./g, '').replace(',', '.');
