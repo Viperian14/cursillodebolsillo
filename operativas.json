@@ -25282,6 +25282,224 @@
    "imp": 2,
    "ev": "PIB del Reino Unido, octubre",
    "activos": []
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "00:50",
+   "imp": 2,
+   "ev": "Encuesta Tankan del BoJ, 4.º trimestre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-14",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "IPC de Canadá, noviembre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "03:00",
+   "imp": 2,
+   "ev": "Producción industrial, ventas minoristas e inversión de China, noviembre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "08:00",
+   "imp": 2,
+   "ev": "Mercado laboral del Reino Unido",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "11:00",
+   "imp": 2,
+   "ev": "ZEW alemán, diciembre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Precios de producción (PPI), noviembre",
+   "activos": [
+    "ES",
+    "NQ",
+    "GC",
+    "SI"
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Índice manufacturero Empire State (Nueva York), diciembre",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "08:00",
+   "imp": 3,
+   "ev": "IPC del Reino Unido, noviembre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "09:30",
+   "imp": 2,
+   "ev": "PMI flash de Alemania, diciembre",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "10:00",
+   "imp": 2,
+   "ev": "PMI flash de la zona euro, diciembre",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "10:30",
+   "imp": 2,
+   "ev": "PMI flash del Reino Unido, diciembre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "14:30",
+   "imp": 3,
+   "ev": "Ventas minoristas de EE. UU., noviembre",
+   "activos": [
+    "ES",
+    "NQ",
+    "GC",
+    "SI"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Producción industrial de EE. UU., noviembre",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "PMI flash S&P Global de EE. UU., diciembre",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "hora": "16:30",
+   "imp": 2,
+   "ev": "Inventarios de crudo de la EIA",
+   "activos": [
+    "WTI"
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "01:30",
+   "imp": 2,
+   "ev": "Empleo de Australia, noviembre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "10:00",
+   "imp": 2,
+   "ev": "Ifo, diciembre",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "13:00",
+   "imp": 3,
+   "ev": "Decisión de tipos del Banco de Inglaterra",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "14:15",
+   "imp": 3,
+   "ev": "Decisión de tipos del BCE",
+   "activos": [
+    "GC",
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Índice manufacturero de la Fed de Filadelfia, diciembre",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Inicios de viviendas y permisos de construcción, noviembre",
+   "activos": [
+    "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "14:30",
+   "imp": 2,
+   "ev": "Peticiones iniciales de subsidio de desempleo (EE. UU.)",
+   "activos": []
+  },
+  {
+   "fecha": "2026-12-17",
+   "hora": "16:30",
+   "imp": 2,
+   "ev": "Almacenamientos de gas natural de la EIA",
+   "activos": [
+    "NG"
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "04:00",
+   "imp": 3,
+   "ev": "Decisión de tipos del Banco de Japón",
+   "activos": [
+    "NQ",
+    "ES",
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-18",
+   "hora": "08:00",
+   "imp": 2,
+   "ev": "Ventas minoristas del Reino Unido, noviembre",
+   "activos": []
   }
  ]
 }
