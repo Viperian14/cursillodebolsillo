@@ -55189,7 +55189,9 @@ var ENTRIES = [
     c.cbs.push(cb);
     if (c.s) return;
     var sc = document.createElement('script'); c.s = sc;
-    sc.src = 'meses/' + mes + '.js';
+    var dir = location.pathname;
+    if (/\.[a-z0-9]+$/i.test(dir)) dir = dir.replace(/[^\/]*$/, ''); else if (dir.slice(-1) !== '/') dir += '/';
+    sc.src = dir + 'meses/' + mes + '.js';
     sc.onerror = function () { var x = MESES_CARGA[mes]; delete MESES_CARGA[mes]; sc.remove(); x.cbs.forEach(function (f) { f(true); }); };
     document.head.appendChild(sc);
   }
