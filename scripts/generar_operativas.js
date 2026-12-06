@@ -27,7 +27,16 @@ const ENTRIES = (() => {
     if (enCad) { if (esc) esc = false; else if (c === '\\') esc = true; else if (c === '"') enCad = false; continue; }
     if (c === '"') enCad = true; else if (c === '[' || c === '{') prof++; else if (c === ']' || c === '}') { prof--; if (prof === 0) break; }
   }
-  return JSON.parse(html.slice(ini, i + 1));
+  const todas = JSON.parse(html.slice(ini, i + 1));
+  // Meses archivados (scripts/archivar_mes.py): en index.html quedan como ficha corta con "_mes";
+  // los análisis completos están en meses/AAAA-MM.js («CDB_MES("AAAA-MM", [...]);»).
+  const path = require('path'), dir = path.join(path.dirname(SRC), 'meses');
+  let arch = [];
+  if (fs.existsSync(dir)) fs.readdirSync(dir).filter(f => /^\d{4}-\d{2}\.js$/.test(f)).sort().forEach(f => {
+    const t = fs.readFileSync(path.join(dir, f), 'utf8');
+    arch = arch.concat(JSON.parse(t.slice(t.indexOf('['), t.lastIndexOf(']') + 1)));
+  });
+  return todas.filter(e => !e._mes).concat(arch);
 })();
 const CAL = bloque('CAL');
 

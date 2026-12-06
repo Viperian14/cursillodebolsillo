@@ -4,7 +4,7 @@ name: Operativas para el bot
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'scripts/generar_operativas.js']
+    paths: ['index.html', 'meses/**', 'scripts/generar_operativas.js']
   workflow_dispatch:
 
 permissions:
