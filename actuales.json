@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:09:50Z",
+ "updated": "2026-12-07T20:41:31Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -296,6 +296,18 @@
    "match": "Empleo de Canadá, noviembre",
    "act": "Empleo +23,9 mil\nParo 6,4%",
    "res": "up"
+  },
+  {
+   "d": "2026-12-07",
+   "match": "PIB de la zona euro, 3.er trimestre (3.ª estimación)",
+   "act": "0,4% t/t · 1,3% a/a",
+   "res": ""
+  },
+  {
+   "d": "2026-12-07",
+   "match": "Subasta de notas y bonos del Tesoro a 3 años (Nota a 3 años)",
+   "act": "4,819%",
+   "res": ""
   }
  ]
 }
