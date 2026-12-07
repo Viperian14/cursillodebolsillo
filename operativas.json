@@ -21639,6 +21639,462 @@
    ],
    "desde": "2026-12-06T00:00",
    "hasta": "2026-12-11T23:00"
+  },
+  {
+   "id": "ES-2026-12-07-I1",
+   "activo": "ES",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    7280,
+    7286
+   ],
+   "stop": 7270,
+   "objetivos": [
+    7304,
+    7312
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7280,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7275
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor del M15; contra H1 y H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-07T11:42",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "ES-2026-12-07-I2",
+   "activo": "ES",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    7320,
+    7325
+   ],
+   "stop": 7311,
+   "objetivos": [
+    7335,
+    7345
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7322
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7320,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7311
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor del M15; el H1 pasaría sobre su Genial Line; contra el H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-07T11:42",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "ES-2026-12-07-I3",
+   "activo": "ES",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    7312,
+    7320
+   ],
+   "stop": 7328,
+   "objetivos": [
+    7292,
+    7282
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7320,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7326
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H1 y H4; contra el M15. ⚠ Media posición si el gatillo sale entre las 15:15 y las 15:45 (apertura) o entre las 18:45 y las 19:15 (subasta).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-07T11:42",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "ES-2026-12-07-I4",
+   "activo": "ES",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    7278,
+    7282
+   ],
+   "stop": 7291,
+   "objetivos": [
+    7267,
+    7254
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7280
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7282,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7291
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H1 y H4. ⚠ Media posición si el gatillo sale entre las 15:15 y las 15:45 (apertura) o entre las 18:45 y las 19:15 (subasta).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-07T11:42",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "GC-2026-12-07-I1",
+   "activo": "GC",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    3770,
+    3780
+   ],
+   "stop": 3762,
+   "objetivos": [
+    3800,
+    3820
+   ],
+   "tick": 0.1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3770,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3765
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H1 y H4. ⚠ Media posición si el gatillo sale entre las 15:15 y las 15:45 (apertura) o entre las 18:45 y las 19:15 (subasta).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-07T11:43",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "GC-2026-12-07-I2",
+   "activo": "GC",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    3836,
+    3841
+   ],
+   "stop": 3825,
+   "objetivos": [
+    3855,
+    3875
+   ],
+   "tick": 0.1,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3838
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3836,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3825
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H1 y H4. ⚠ Media posición si el gatillo sale entre las 15:15 y las 15:45 (apertura) o entre las 18:45 y las 19:15 (subasta).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-07T11:43",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "GC-2026-12-07-I3",
+   "activo": "GC",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    3815,
+    3825
+   ],
+   "stop": 3832,
+   "objetivos": [
+    3800,
+    3786
+   ],
+   "tick": 0.1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3825,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3830
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H1 y H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-07T11:43",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "GC-2026-12-07-I4",
+   "activo": "GC",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    3776,
+    3780
+   ],
+   "stop": 3790,
+   "objetivos": [
+    3765,
+    3752
+   ],
+   "tick": 0.1,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3778
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3780,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3790
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H1 y H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-07T11:43",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "NQ-2026-12-07-I1",
+   "activo": "NQ",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    26880,
+    26920
+   ],
+   "stop": 26975,
+   "objetivos": [
+    26780,
+    26730
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26920,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26960
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H1 y H4. ⚠ Media posición si el gatillo sale entre las 15:15 y las 15:45 (apertura) o entre las 18:45 y las 19:15 (subasta).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-07T11:42",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "NQ-2026-12-07-I2",
+   "activo": "NQ",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    26710,
+    26730
+   ],
+   "stop": 26785,
+   "objetivos": [
+    26640,
+    26520
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26720
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26730,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26785
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H1 y H4. ⚠ Media posición si el gatillo sale entre las 15:15 y las 15:45 (apertura) o entre las 18:45 y las 19:15 (subasta).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-07T11:42",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "NQ-2026-12-07-I3",
+   "activo": "NQ",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    26725,
+    26760
+   ],
+   "stop": 26665,
+   "objetivos": [
+    26860,
+    26940
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26725,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26690
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H1 y H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-07T11:42",
+   "hasta": "2026-12-07T22:00"
+  },
+  {
+   "id": "NQ-2026-12-07-I4",
+   "activo": "NQ",
+   "fecha": "2026-12-07",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    26950,
+    26970
+   ],
+   "stop": 26890,
+   "objetivos": [
+    27040,
+    27110
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26960
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26950,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26890
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H1 y H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-07T11:42",
+   "hasta": "2026-12-07T22:00"
   }
  ],
  "datos": [
@@ -26789,6 +27245,168 @@
    "ev": "Confianza del consumidor de la Universidad de Michigan, diciembre (preliminar)",
    "activos": [
     "ES",
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "18:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "18:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "18:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "19:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "19:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "19:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "19:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "19:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "hora": "19:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
     "NQ"
    ]
   },
