@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:41:31Z",
+ "updated": "2026-12-08T19:27:48Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -307,6 +307,18 @@
    "d": "2026-12-07",
    "match": "Subasta de notas y bonos del Tesoro a 3 años (Nota a 3 años)",
    "act": "4,819%",
+   "res": ""
+  },
+  {
+   "d": "2026-12-08",
+   "match": "Balanza comercial de EE. UU., octubre",
+   "act": "−120,3 mil M$",
+   "res": ""
+  },
+  {
+   "d": "2026-12-08",
+   "match": "Subasta de notas y bonos del Tesoro a 10 años (Nota a 10 años)",
+   "act": "4,977%",
    "res": ""
   }
  ]
