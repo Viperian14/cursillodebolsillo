@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:27:48Z",
+ "updated": "2026-12-09T05:30:36Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -320,6 +320,14 @@
    "match": "Subasta de notas y bonos del Tesoro a 10 años (Nota a 10 años)",
    "act": "4,977%",
    "res": ""
+  },
+  {
+   "d": "2026-12-08",
+   "co": "AutoZone",
+   "epsA": "37,51 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-09T05:30Z"
   }
  ]
 }
