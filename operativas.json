@@ -22551,6 +22551,462 @@
    "niveles": [],
    "desde": "2026-12-08T10:13",
    "hasta": "2026-12-08T22:00"
+  },
+  {
+   "id": "ES-2026-12-09-I1",
+   "activo": "ES",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    7243,
+    7250
+   ],
+   "stop": 7257,
+   "objetivos": [
+    7233,
+    7222
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7250,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7257
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H4, H1 y M15. ⚠ Media posición si el gatillo sale entre las 15:15 y las 16:15 (apertura, Banco de Canadá y viviendas) o entre las 19:30 y las 20:30 (Fed).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-09T09:37",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "ES-2026-12-09-I2",
+   "activo": "ES",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    7206,
+    7210
+   ],
+   "stop": 7218,
+   "objetivos": [
+    7195,
+    7180
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7208
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7210,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7218
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H4, H1 y M15. ⚠ Media posición si el gatillo sale entre las 15:15 y las 16:15 (apertura, Banco de Canadá y viviendas) o entre las 19:30 y las 20:30 (Fed).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-09T09:37",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "ES-2026-12-09-I3",
+   "activo": "ES",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    7234,
+    7238
+   ],
+   "stop": 7226,
+   "objetivos": [
+    7247,
+    7256
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 7236
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7234,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7226
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H4 y H1; a favor del M5.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-09T09:37",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "ES-2026-12-09-I4",
+   "activo": "ES",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    7212,
+    7218
+   ],
+   "stop": 7205,
+   "objetivos": [
+    7230,
+    7240
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7212,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 7208
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H4, H1 y M15.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-09T09:37",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "GC-2026-12-09-I1",
+   "activo": "GC",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    3775,
+    3782
+   ],
+   "stop": 3760,
+   "objetivos": [
+    3800,
+    3812
+   ],
+   "tick": 0.1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3775,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3768
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor del H4; H1 y M15 planos. ⚠ Media posición si el gatillo sale entre las 15:15 y las 16:15 (apertura, Banco de Canadá y viviendas) o entre las 19:30 y las 20:30 (Fed).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-09T09:39",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "GC-2026-12-09-I2",
+   "activo": "GC",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    3836,
+    3841
+   ],
+   "stop": 3825,
+   "objetivos": [
+    3855,
+    3875
+   ],
+   "tick": 0.1,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3838
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3836,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3825
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor del H4; H1 y M15 pasarían al alza. ⚠ Media posición si el gatillo sale entre las 15:15 y las 16:15 (apertura, Banco de Canadá y viviendas) o entre las 19:30 y las 20:30 (Fed).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-09T09:39",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "GC-2026-12-09-I3",
+   "activo": "GC",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    3812,
+    3820
+   ],
+   "stop": 3828,
+   "objetivos": [
+    3798,
+    3785
+   ],
+   "tick": 0.1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3820,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3825
+   },
+   "slplus": "escalera",
+   "favor": "Va contra el H4; H1 y M15 planos.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-09T09:39",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "GC-2026-12-09-I4",
+   "activo": "GC",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    3758,
+    3762
+   ],
+   "stop": 3772,
+   "objetivos": [
+    3745,
+    3734
+   ],
+   "tick": 0.1,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 3760
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3762,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 3772
+   },
+   "slplus": "escalera",
+   "favor": "Va contra el H4.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-09T09:39",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "NQ-2026-12-09-I1",
+   "activo": "NQ",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Corto (rebote)",
+   "dir": "corto",
+   "zona": [
+    26590,
+    26620
+   ],
+   "stop": 26660,
+   "objetivos": [
+    26530,
+    26470
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26620,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26660
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H4, H1 y M15. ⚠ Media posición si el gatillo sale entre las 15:15 y las 16:15 (apertura, Banco de Canadá y viviendas) o entre las 19:30 y las 20:30 (Fed).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-09T09:37",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "NQ-2026-12-09-I2",
+   "activo": "NQ",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Corto (ruptura)",
+   "dir": "corto",
+   "zona": [
+    26375,
+    26395
+   ],
+   "stop": 26440,
+   "objetivos": [
+    26300,
+    26210
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26383
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26395,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26440
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de H4, H1 y M15. ⚠ Media posición si el gatillo sale entre las 15:15 y las 16:15 (apertura, Banco de Canadá y viviendas) o entre las 19:30 y las 20:30 (Fed).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-09T09:37",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "NQ-2026-12-09-I3",
+   "activo": "NQ",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Largo (ruptura)",
+   "dir": "largo",
+   "zona": [
+    26535,
+    26555
+   ],
+   "stop": 26490,
+   "objetivos": [
+    26605,
+    26700
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "M15",
+    "lado": "sobre",
+    "nivel": 26545
+   },
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26535,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26490
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H4 y H1; a favor del M5.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-09T09:37",
+   "hasta": "2026-12-09T22:00"
+  },
+  {
+   "id": "NQ-2026-12-09-I4",
+   "activo": "NQ",
+   "fecha": "2026-12-09",
+   "modo": "intradia",
+   "nombre": "Largo (pullback)",
+   "dir": "largo",
+   "zona": [
+    26395,
+    26420
+   ],
+   "stop": 26360,
+   "objetivos": [
+    26480,
+    26530
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26395,
+    "porDefecto": true
+   },
+   "anula": {
+    "tf": "M15",
+    "lado": "bajo",
+    "nivel": 26383
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H4, H1 y M15.",
+   "reducido": true,
+   "niveles": [],
+   "desde": "2026-12-09T09:37",
+   "hasta": "2026-12-09T22:00"
   }
  ],
  "datos": [
@@ -28129,10 +28585,145 @@
   },
   {
    "fecha": "2026-12-09",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
    "hora": "15:45",
    "imp": 2,
    "ev": "Decisión de tipos del Banco de Canadá",
    "activos": []
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "15:45",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "16:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "16:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "16:00",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "16:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "16:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "16:15",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
+   ]
   },
   {
    "fecha": "2026-12-09",
@@ -28141,6 +28732,33 @@
    "ev": "Inventarios de crudo de la EIA",
    "activos": [
     "WTI"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "19:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "19:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "19:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
    ]
   },
   {
@@ -28154,6 +28772,33 @@
     "GC",
     "SI",
     "WTI"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "20:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "GC"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "20:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "ES"
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "hora": "20:30",
+   "imp": 2,
+   "ev": "Hora citada en «Cuándo» del intradía",
+   "activos": [
+    "NQ"
    ]
   },
   {
