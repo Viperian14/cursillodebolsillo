@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:30:36Z",
+ "updated": "2026-12-09T22:16:50Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -328,6 +328,26 @@
    "res": "up",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-09T05:30Z"
+  },
+  {
+   "d": "2026-12-09",
+   "match": "Inventarios de crudo de la EIA",
+   "act": "+2,4 M barriles",
+   "res": ""
+  },
+  {
+   "d": "2026-12-09",
+   "match": "Decisión de tipos de la Fed (reunión del 8–9 de diciembre)",
+   "act": "Tipos 3,75–4,00%",
+   "res": ""
+  },
+  {
+   "d": "2026-12-08",
+   "co": "Synopsys",
+   "epsA": "4,42 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-09T22:16Z"
   }
  ]
 }
