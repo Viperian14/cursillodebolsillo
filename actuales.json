@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:16:50Z",
+ "updated": "2026-12-10T15:07:55Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -348,6 +348,36 @@
    "res": "up",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-09T22:16Z"
+  },
+  {
+   "d": "2026-12-10",
+   "match": "IPC de EE. UU., noviembre",
+   "act": "General −0,1% m/m · 3,7% a/a\nSubyacente +0,2% m/m · 2,9% a/a",
+   "res": "up",
+   "dir": "bajo"
+  },
+  {
+   "d": "2026-12-10",
+   "match": "Peticiones iniciales de subsidio de desempleo (EE. UU.)",
+   "act": "193 mil",
+   "res": "",
+   "dir": "bajo"
+  },
+  {
+   "d": "2026-12-09",
+   "co": "Adobe",
+   "epsA": "6,38 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-10T15:07Z"
+  },
+  {
+   "d": "2026-12-09",
+   "co": "Broadcom",
+   "epsA": "3,91 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-10T15:07Z"
   }
  ]
 }
