@@ -32,8 +32,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: pip install -q pillow
       - name: Buscar datos publicados
         env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BLS_KEY: ${{ secrets.BLS_KEY }}
           FRED_KEY: ${{ secrets.FRED_KEY }}
           EIA_KEY: ${{ secrets.EIA_KEY }}
@@ -47,8 +50,10 @@ jobs:
             bash scripts/guardar.sh
           elif [ "$EVENTO" = "22,52 8-19 * * 1-5" ]; then
             python scripts/actualizar_actuales.py --ventana || true
+            python scripts/telegram_calendario.py resultados || true
             bash scripts/guardar.sh
           else
             python scripts/actualizar_actuales.py || true
+            python scripts/telegram_calendario.py resultados || true
             bash scripts/guardar.sh
           fi

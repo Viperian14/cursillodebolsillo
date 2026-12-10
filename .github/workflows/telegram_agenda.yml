@@ -1,0 +1,58 @@
+name: Telegram · agenda del día
+
+# A las 09:00 de España (lunes a viernes) manda a CdB NEWS la tarjeta con lo importante del Calendario.
+# Dos horarios porque GitHub va en UTC (07:40 en verano y 08:40 en invierno, hora de España, el script espera
+# hasta las 09:00) y dos de reserva por si GitHub retrasa o se salta la ejecución. El script no repite el envío.
+on:
+  schedule:
+    - cron: '40 6,7 * * 1-5'
+    - cron: '15 8,9 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Mandarla ya aunque no sea la hora o ya se haya mandado hoy'
+        type: boolean
+        default: false
+      fecha:
+        description: 'Fecha AAAA-MM-DD (vacío = hoy)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-agenda
+  cancel-in-progress: false
+
+jobs:
+  agenda:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pillow
+      - name: Mandar la agenda
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORZAR: ${{ inputs.forzar }}
+          FECHA: ${{ inputs.fecha }}
+        run: |
+          args="agenda"
+          [ "$FORZAR" = "true" ] && args="$args --forzar"
+          [ -n "$FECHA" ] && args="$args --fecha $FECHA"
+          python scripts/telegram_calendario.py $args
+      - name: Guardar el estado
+        run: |
+          git config user.name "CdB bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add telegram_agenda.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -q -m "Telegram: agenda enviada"
+            git pull -q --rebase origin main || true
+            git push -q origin HEAD:main || echo "No se pudo subir el estado"
+          fi
