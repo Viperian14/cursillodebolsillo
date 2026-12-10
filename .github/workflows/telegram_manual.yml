@@ -1,0 +1,44 @@
+name: Telegram · acción manual
+
+# Lo usa el chat «Telegram» del proyecto para manejar el bot @BotCdBBot.
+# enviar: manda el texto (HTML de Telegram; \n = salto de línea) y lo fija si se marca «fijar».
+# borrar / fijar / desfijar: sobre los números de mensaje indicados (separados por comas).
+on:
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: 'Qué hacer'
+        type: choice
+        options: [enviar, borrar, fijar, desfijar]
+        default: enviar
+      destino:
+        description: 'Dónde'
+        type: choice
+        options: [canal, grupo]
+        default: canal
+      texto:
+        description: 'Texto del mensaje (para enviar)'
+        required: false
+      fijar:
+        description: 'Fijar el mensaje enviado'
+        type: boolean
+        default: false
+      mensaje:
+        description: 'Número(s) de mensaje (para borrar, fijar o desfijar)'
+        required: false
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Telegram
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ACCION: ${{ inputs.accion }}
+          DESTINO: ${{ inputs.destino }}
+          TEXTO: ${{ inputs.texto }}
+          FIJAR: ${{ inputs.fijar }}
+          MENSAJE: ${{ inputs.mensaje }}
+        run: python3 scripts/telegram_manual.py
