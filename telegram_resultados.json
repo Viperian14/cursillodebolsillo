@@ -7,12 +7,16 @@
   "2026-12-10|IPC de EE. UU., noviembre",
   "2026-12-10|Peticiones iniciales de subsidio de desempleo (EE. UU.)",
   "2026-12-09|Adobe",
-  "2026-12-09|Broadcom"
+  "2026-12-09|Broadcom",
+  "2026-12-10|Almacenamientos de gas natural de la EIA",
+  "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)"
  ],
  "ids": {
   "2026-12-10|IPC de EE. UU., noviembre": 7,
   "2026-12-10|Peticiones iniciales de subsidio de desempleo (EE. UU.)": 8,
   "2026-12-09|Adobe": 9,
-  "2026-12-09|Broadcom": 10
+  "2026-12-09|Broadcom": 10,
+  "2026-12-10|Almacenamientos de gas natural de la EIA": 13,
+  "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)": 14
  }
 }

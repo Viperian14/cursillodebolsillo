@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:07:55Z",
+ "updated": "2026-12-10T23:57:07Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -378,6 +378,20 @@
    "res": "up",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-10T15:07Z"
+  },
+  {
+   "d": "2026-12-10",
+   "match": "Almacenamientos de gas natural de la EIA",
+   "act": "−23 Bcf",
+   "res": "",
+   "dir": "bajo"
+  },
+  {
+   "d": "2026-12-10",
+   "match": "Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)",
+   "act": "5,3%",
+   "res": "",
+   "dir": "bajo"
   }
  ]
 }
