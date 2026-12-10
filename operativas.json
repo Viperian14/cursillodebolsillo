@@ -23128,30 +23128,30 @@
    "nombre": "Largo (ruptura)",
    "dir": "largo",
    "zona": [
-    7234,
-    7238
+    7242,
+    7246
    ],
-   "stop": 7226,
+   "stop": 7234,
    "objetivos": [
-    7247,
-    7256
+    7256,
+    7270
    ],
    "tick": 0.25,
    "ruptura": {
     "tf": "M15",
     "lado": "sobre",
-    "nivel": 7236
+    "nivel": 7244
    },
    "filtro": {
     "tf": "M15",
     "lado": "bajo",
-    "nivel": 7234,
+    "nivel": 7242,
     "porDefecto": true
    },
    "anula": {
     "tf": "M15",
     "lado": "bajo",
-    "nivel": 7226
+    "nivel": 7234
    },
    "slplus": "escalera",
    "favor": "Va contra D y H4.",
@@ -23280,10 +23280,10 @@
    "nombre": "Largo (ruptura)",
    "dir": "largo",
    "zona": [
-    3816,
-    3821
+    3821,
+    3826
    ],
-   "stop": 3806,
+   "stop": 3812,
    "objetivos": [
     3836,
     3855
@@ -23292,18 +23292,18 @@
    "ruptura": {
     "tf": "M15",
     "lado": "sobre",
-    "nivel": 3818
+    "nivel": 3823
    },
    "filtro": {
     "tf": "M15",
     "lado": "bajo",
-    "nivel": 3816,
+    "nivel": 3821,
     "porDefecto": true
    },
    "anula": {
     "tf": "M15",
     "lado": "bajo",
-    "nivel": 3806
+    "nivel": 3812
    },
    "slplus": "escalera",
    "favor": "Va a favor del H4; contra H1 y M15.",
@@ -23432,30 +23432,30 @@
    "nombre": "Largo (ruptura)",
    "dir": "largo",
    "zona": [
-    26650,
-    26670
+    26720,
+    26740
    ],
-   "stop": 26600,
+   "stop": 26670,
    "objetivos": [
-    26725,
-    26800
+    26800,
+    26860
    ],
    "tick": 0.25,
    "ruptura": {
     "tf": "M15",
     "lado": "sobre",
-    "nivel": 26660
+    "nivel": 26730
    },
    "filtro": {
     "tf": "M15",
     "lado": "bajo",
-    "nivel": 26650,
+    "nivel": 26720,
     "porDefecto": true
    },
    "anula": {
     "tf": "M15",
     "lado": "bajo",
-    "nivel": 26600
+    "nivel": 26670
    },
    "slplus": "escalera",
    "favor": "Va contra D y H4.",
