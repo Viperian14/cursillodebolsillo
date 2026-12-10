@@ -728,7 +728,7 @@ def corregir(lista, hoy):
         try:
             api('editMessageCaption', {'chat_id': CHAT, 'message_id': mid, 'caption': txt[:1024], 'parse_mode': 'HTML'})
             print('ATENCIÓN: el mensaje %d no tenía el texto de %s (lo he cambiado); paro.' % (mid, clave))
-            return
+            break
         except Exception as ex:
             if 'not modified' not in str(ex):
                 print('El mensaje %d no es el aviso %s (%s); no lo toco.' % (mid, clave, str(ex)[:120])); continue
