@@ -12,7 +12,7 @@ Opciones: --prueba DIR (dibuja las tarjetas en DIR y no envía nada) · --fecha 
 Necesita TELEGRAM_TOKEN y TELEGRAM_CHAT_ID (si faltan, solo se puede usar --prueba). Solo usa Pillow además de
 la biblioteca estándar. Estado: telegram_agenda.json y telegram_resultados.json.
 """
-import io, json, os, re, sys, time, uuid, urllib.request
+import io, json, os, re, sys, time, uuid, urllib.error, urllib.request
 import datetime as dt
 from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont
@@ -455,10 +455,13 @@ def api(metodo, campos, archivo=None):
         partes.append(('--%s--\r\n' % b).encode())
         req = urllib.request.Request('https://api.telegram.org/bot%s/%s' % (TOKEN, metodo), data=b''.join(partes),
                                      headers={'Content-Type': 'multipart/form-data; boundary=%s' % b})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        j = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            j = json.load(r)
+    except urllib.error.HTTPError as ex:
+        j = json.load(ex)
     if not j.get('ok'):
-        raise RuntimeError('%s: %s' % (metodo, j))
+        raise RuntimeError('%s: %s' % (metodo, j.get('description', j)))
     return j['result']
 
 
@@ -705,6 +708,51 @@ def resultados(hoy, prueba):
     print('Resultados enviados:', n)
 
 
+def corregir(lista, hoy):
+    """Rehace avisos ya publicados con el formato actual: lista «clave=número;clave=número».
+    Antes de tocar un mensaje comprueba que es ese aviso (su pie de texto antiguo tiene que coincidir: Telegram
+    contesta «message is not modified»). Luego cambia la imagen por la tarjeta nueva y quita el texto."""
+    try:
+        est = json.load(open(EST_RES))
+    except Exception:
+        est = {'enviados': []}
+    cal, earn = leer_calendario()
+    cands = {c[0]: c for c in candidatos(cal, earn, leer_actuales(), hoy)}
+    for par in [x for x in lista.split(';') if x.strip()]:
+        clave, mid = par.rsplit('=', 1)
+        clave, mid = clave.strip(), int(mid)
+        if clave not in cands:
+            print('No encuentro el aviso', clave); continue
+        _, tipo, e, real, res, sube = cands[clave]
+        im, txt = tarjeta_dato(e, real, res, sube) if tipo == 'dato' else tarjeta_empresa(e, real, res)
+        try:
+            api('editMessageCaption', {'chat_id': CHAT, 'message_id': mid, 'caption': txt[:1024], 'parse_mode': 'HTML'})
+            print('ATENCIÓN: el mensaje %d no tenía el texto de %s (lo he cambiado); paro.' % (mid, clave))
+            return
+        except Exception as ex:
+            if 'not modified' not in str(ex):
+                print('El mensaje %d no es el aviso %s (%s); no lo toco.' % (mid, clave, str(ex)[:120])); continue
+        buf = io.BytesIO(); im.save(buf, 'PNG', optimize=True)
+        b = uuid.uuid4().hex
+        media = json.dumps({'type': 'photo', 'media': 'attach://foto'})
+        cuerpo = b''.join([
+            ('--%s\r\nContent-Disposition: form-data; name="chat_id"\r\n\r\n%s\r\n' % (b, CHAT)).encode(),
+            ('--%s\r\nContent-Disposition: form-data; name="message_id"\r\n\r\n%d\r\n' % (b, mid)).encode(),
+            ('--%s\r\nContent-Disposition: form-data; name="media"\r\n\r\n%s\r\n' % (b, media)).encode(),
+            ('--%s\r\nContent-Disposition: form-data; name="foto"; filename="tarjeta.png"\r\nContent-Type: image/png\r\n\r\n' % b).encode()
+            + buf.getvalue() + b'\r\n', ('--%s--\r\n' % b).encode()])
+        req = urllib.request.Request('https://api.telegram.org/bot%s/editMessageMedia' % TOKEN, data=cuerpo,
+                                     headers={'Content-Type': 'multipart/form-data; boundary=%s' % b})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            j = json.load(r)
+        print('Corregido %s (mensaje %d): %s' % (clave, mid, j.get('ok')))
+        est.setdefault('ids', {})[clave] = mid
+        if clave not in est['enviados']:
+            est['enviados'].append(clave)
+        time.sleep(1.2)
+    json.dump(est, open(EST_RES, 'w'), ensure_ascii=False, indent=1)
+
+
 def main():
     args = sys.argv[1:]
     modo = args[0] if args else ''
@@ -719,6 +767,8 @@ def main():
         agenda(hoy, prueba, '--forzar' in args)
     elif modo == 'resultados':
         resultados(hoy, prueba)
+    elif modo == 'corregir':
+        corregir(args[1] if len(args) > 1 else '', hoy)
     else:
         print(__doc__)
 
