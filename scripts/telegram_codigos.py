@@ -4,7 +4,8 @@
 Se ejecuta en el workflow «Operativas para el bot» después de generar operativas.json.
 Genera el código de intradía (de hoy, hora de España) y el de swing (vigente hoy) con
 scripts/codigo_tradingview.py y solo envía el que haya cambiado desde el último envío
-(lo apunta en telegram_estado.json). Necesita los secretos TELEGRAM_TOKEN y TELEGRAM_CHAT_ID;
+(lo apunta en telegram_estado.json). El de swing queda fijado; el de intradía
+no se fija y, al mandar uno nuevo, borra el anterior. Necesita los secretos TELEGRAM_TOKEN y TELEGRAM_CHAT_ID;
 si faltan, no hace nada.
 """
 import html, json, os, subprocess, sys, urllib.parse, urllib.request
@@ -55,21 +56,39 @@ def main():
         estado = json.load(open(ESTADO))
     except Exception:
         estado = {}
+    # paso a la versión 2 (fija el swing, el intradía sin fijar y borra el anterior): quito el intradía fijado
+    # por la versión 1 y vuelvo a mandar los dos para tener sus números de mensaje
+    if estado.get('v') != 2:
+        try:
+            pm = api('getChat', {'chat_id': CHAT}).get('pinned_message') or {}
+            if pm.get('from', {}).get('is_bot') and 'Código INTRADÍA' in pm.get('text', ''):
+                api('deleteMessage', {'chat_id': CHAT, 'message_id': pm['message_id']})
+        except Exception as e:
+            print('No he podido quitar el intradía fijado antiguo:', e)
+        estado = {'v': 2}
     sw, it = codigos(hoy)
     enviados = []
-    for clave, cod, titulo, fijar in (('intradia', it, f'📈 Código INTRADÍA · {fecha}', True),
-                                      ('swing', sw, '📊 Código SWING (semana)', False)):
+    for clave, cod, titulo in (('intradia', it, f'📈 Código INTRADÍA · {fecha}'),
+                               ('swing', sw, '📊 Código SWING (semana)')):
         if not cod or estado.get(clave) == cod:
             continue
         texto = (f'<b>{titulo}</b>\nCópialo entero y pégalo en «Código {"INTRADÍA" if clave == "intradia" else "SWING"}» '
                  f'del indicador Señales CdB · Zona (sustituye al anterior).\n<pre>{html.escape(cod)}</pre>')
         msg = api('sendMessage', {'chat_id': CHAT, 'text': texto, 'parse_mode': 'HTML', 'disable_web_page_preview': 'true'})
-        if fijar:
-            try:
+        viejo = estado.get(clave + '_id')
+        try:
+            if clave == 'swing':
+                # el swing queda fijado; el de la semana anterior se desfija (el mensaje se queda)
                 api('pinChatMessage', {'chat_id': CHAT, 'message_id': msg['message_id'], 'disable_notification': 'true'})
-            except Exception as e:
-                print('No he podido fijar el mensaje:', e)
+                if viejo:
+                    api('unpinChatMessage', {'chat_id': CHAT, 'message_id': viejo})
+            elif viejo:
+                # el intradía no se fija y el del día anterior se borra
+                api('deleteMessage', {'chat_id': CHAT, 'message_id': viejo})
+        except Exception as e:
+            print(f'Aviso ({clave}):', e)
         estado[clave] = cod
+        estado[clave + '_id'] = msg['message_id']
         enviados.append(clave)
     if enviados:
         estado['ultimo'] = ahora.strftime('%Y-%m-%d %H:%M')
