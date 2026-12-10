@@ -943,7 +943,9 @@ def intentar(e):
         print('Sin dato todavía:', e['d'], e['ev'])
         return None
     act, higher_better = res
-    return {'d': e['d'], 'match': e['ev'], 'act': act, 'res': res_from(act, e['fc'], higher_better, tol)}
+    # 'dir': qué es mejor en este dato (alto/bajo); lo usa el aviso de Telegram para comparar con el anterior
+    return {'d': e['d'], 'match': e['ev'], 'act': act, 'res': res_from(act, e['fc'], higher_better, tol),
+            'dir': {True: 'alto', False: 'bajo'}.get(higher_better, '')}
 
 
 def cargar_actuales():
@@ -964,6 +966,10 @@ def guardar_actuales(path, cur):
 def subir():
     """Publica ya lo que haya cambiado (la página se actualiza al momento)."""
     sh = os.path.join(ROOT, 'scripts', 'guardar.sh')
+    tg = os.path.join(ROOT, 'scripts', 'telegram_calendario.py')
+    if os.path.exists(tg) and os.environ.get('GITHUB_ACTIONS') and os.environ.get('TELEGRAM_TOKEN'):
+        # aviso en CdB NEWS del dato recién publicado (sin esperar a que termine la franja)
+        subprocess.run([sys.executable, tg, 'resultados'], cwd=ROOT, check=False)
     if os.path.exists(sh) and os.environ.get('GITHUB_ACTIONS'):
         subprocess.run(['bash', sh], cwd=ROOT, check=False)
 
