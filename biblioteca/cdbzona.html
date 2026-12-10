@@ -1,0 +1,98 @@
+<div class="bibdoc"><blockquote class="bnote"><p>Es una herramienta de apoyo que dibuja las operativas publicadas en esta web y comprueba sus condiciones. No es una recomendación de inversión ni ejecuta órdenes.</p>
+</blockquote>
+<p><a href="biblioteca/senales_cdb_zona_guia.pdf" target="_blank" rel="noopener">📄 Descargar la guía completa en PDF</a></p>
+<h2>Qué es</h2>
+<p>Señales CdB · Zona es un indicador para TradingView (y para NinjaTrader 8) que coge las operativas de intradía y de swing de cada análisis y, sobre tu gráfico:</p>
+<ul>
+<li>Dibuja las <strong>zonas de entrada</strong> de cada operativa, con su stop y sus objetivos.</li>
+<li>Cuando el precio se acerca a una zona, enseña abajo a la izquierda un <strong>recuadro</strong> con lo que pide esa operativa y una conclusión: <strong>VÁLIDO</strong>, <strong>ESPERAR</strong> o <strong>NO ENTRAR</strong>.</li>
+<li>Marca la <strong>entrada</strong> (E) y la <strong>salida</strong> (✕) de cada operativa y mueve el <strong>SL+</strong> por escalones.</li>
+<li>Lanza <strong>avisos</strong> de entrada, SL+ y cierre.</li>
+</ul>
+<p>Todo se calcula sobre velas de 5 minutos, así que las señales y los avisos son <strong>los mismos en cualquier temporalidad</strong>. Funciona en el futuro (NQ, ES, GC…), en el micro (MNQ, MES, MGC…) y en el CFD del mismo activo: en el CFD calcula solo el desfase con el futuro.</p>
+<p>El indicador se comparte por invitación: si lo quieres, pídelo en el grupo de Cursillo de Bolsillo.</p>
+<hr />
+<h2>Colores</h2>
+<div class="tw"><table>
+<thead><tr><th></th><th>Largos</th><th>Cortos</th></tr></thead>
+<tbody>
+<tr><td><strong>Intradía</strong></td><td><i class="sw" style="background:#1b5e20"></i>Verde oscuro</td><td><i class="sw" style="background:#ef5350"></i>Rojo</td></tr>
+<tr><td><strong>Swing</strong></td><td><i class="sw" style="background:#42a5f5"></i>Azul</td><td><i class="sw" style="background:#ab47bc"></i>Violeta</td></tr>
+</tbody>
+</table></div>
+<p>La cabecera del recuadro lleva el color del tipo y del sentido de la operativa. Debajo van los chips de cada condición:</p>
+<div class="tw"><table>
+<thead><tr><th>Chip</th><th>Qué significa</th></tr></thead>
+<tbody>
+<tr><td><i class="sw" style="background:#26a69a"></i>✓&nbsp;Cumple</td><td>La condición se da.</td></tr>
+<tr><td><i class="sw" style="background:#ffaa3c"></i>⚠&nbsp;Aviso</td><td>No bloquea: un marco en contra (reduce tamaño) o una ventana de dato o apertura (media posición).</td></tr>
+<tr><td><i class="sw" style="background:#3c4252"></i>…&nbsp;Falta</td><td>Todavía no se ha dado, normalmente el gatillo o el cierre de ruptura.</td></tr>
+<tr><td><i class="sw" style="background:#b71c1c"></i>✗&nbsp;Bloquea</td><td>El filtro se ha roto: no se entra.</td></tr>
+</tbody>
+</table></div>
+<p>Pasa el ratón por encima de cada chip para ver el detalle: precio, color de la vela o qué falta.</p>
+<hr />
+<h2>Cómo se ve</h2>
+<h3>Intradía · «Todas tenues»</h3>
+<p>Con el ajuste <strong>Zonas = Todas tenues</strong> se ven todas las zonas vigentes del día en tono suave y la cercana algo más marcada. Es la vista para tener el mapa completo del día.</p>
+<figure class="bfig"><a href="biblioteca/imagenes/cdbzona_2_intradia_todas_tenues.webp" class="bz" data-zoom="1"><img loading="lazy" src="biblioteca/imagenes/cdbzona_2_intradia_todas_tenues.webp" alt="Señales CdB · Zona en M15 con todas las zonas tenues"></a><figcaption>NQ en M15 (10 de diciembre, 11:57). El precio está en la zona del corto rebote (26.630‑26.660), marcada en rojo; el resto de zonas del día salen tenues. El recuadro dice ESPERAR: todo cumple salvo el gatillo, y el M15 va en contra (aviso: reduce tamaño). SL, TP1 y TP2 salen tenues hasta que haya entrada.</figcaption></figure>
+<h3>Intradía · «Solo la cercana»</h3>
+<p>Con <strong>Zonas = Solo la cercana</strong> se dibuja únicamente la zona de la operativa que está cerca del precio. Es la vista más limpia para seguir la entrada en M1 o M5.</p>
+<figure class="bfig"><a href="biblioteca/imagenes/cdbzona_4_intradia_solo_cercana.webp" class="bz" data-zoom="1"><img loading="lazy" src="biblioteca/imagenes/cdbzona_4_intradia_solo_cercana.webp" alt="Señales CdB · Zona en M15 con solo la zona cercana"></a><figcaption>El mismo momento con solo la zona cercana: el corto rebote con su stop (26.700) y sus objetivos (26.565 y 26.500).</figcaption></figure>
+<h3>Etiquetas de la cabecera</h3>
+<p>A veces la cabecera añade una etiqueta que no cambia la conclusión, pero avisa:</p>
+<ul>
+<li><strong>½ posición</strong>: el análisis pide media posición (por ejemplo, un swing con el diario en contra).</li>
+<li><strong>prueba ✗</strong>: es un caso que el método tiene en prueba; mejor no operarlo o hacerlo con tamaño mínimo.</li>
+<li><strong>🧪 excepción</strong>: swing con el H4 en contra pero muy estirado (a 3 ATR o más de su Genial). Media posición, con el precio para completarla y el SL+.</li>
+</ul>
+<figure class="bfig"><a href="biblioteca/imagenes/cdbzona_3_intradia_prueba.webp" class="bz" data-zoom="1"><img loading="lazy" src="biblioteca/imagenes/cdbzona_3_intradia_prueba.webp" alt="Recuadro de Señales CdB · Zona con la etiqueta prueba"></a><figcaption>El corto rebote con la etiqueta «prueba ✗» en la cabecera.</figcaption></figure>
+<h3>Swing</h3>
+<p>Las operativas swing se dibujan en azul (largos) y violeta (cortos). El gatillo se mira en H1 y el filtro en H4; en las rupturas espera el cierre H1 al otro lado del nivel y luego el retesteo. Las marcas E y ✕ dejan a la vista dónde entró y por qué salió.</p>
+<figure class="bfig"><a href="biblioteca/imagenes/cdbzona_1_swing_h1.webp" class="bz" data-zoom="1"><img loading="lazy" src="biblioteca/imagenes/cdbzona_1_swing_h1.webp" alt="Señales CdB · Zona en H1 con las zonas swing"></a><figcaption>NQ en H1 (10 de diciembre). Zonas swing de la semana: corto arriba en violeta y largo abajo en azul. La etiqueta violeta «E 26.716,00» es la entrada del corto, y la marca gris «✕ SL+», su cierre por SL+.</figcaption></figure>
+<hr />
+<h2>Instalarlo en TradingView</h2>
+<ol>
+<li>Cuando tengas acceso, búscalo en <strong>Indicadores → Solo por invitación</strong> y añádelo al gráfico.</li>
+<li>Abre sus ajustes (el engranaje) y pega los <strong>códigos del día</strong>: el de intradía en «Código INTRADÍA» y el de swing en «Código SWING».</li>
+<li>Deja <strong>Desfase CFD − futuro</strong> en <strong>Automático</strong>.</li>
+<li>Para los avisos, crea una alerta sobre el indicador con la condición <strong>«Cualquier llamada a la función alert()»</strong>.</li>
+</ol>
+<h3>Los códigos del día</h3>
+<p>TradingView no deja que un indicador lea internet, así que las operativas se le pasan con un texto corto. Hay uno para intradía (empieza por <code>CDB|I</code>) y otro para swing (<code>CDB|S</code>). Se publican solos en el grupo de Telegram de Cursillo de Bolsillo cada vez que sale un análisis: cópialo entero y pégalo en su campo, en lugar del anterior. El intradía cambia cada día de mercado; el swing, una vez a la semana.</p>
+<h3>Ajustes útiles</h3>
+<div class="tw"><table>
+<thead><tr><th>Ajuste</th><th>Para qué sirve</th></tr></thead>
+<tbody>
+<tr><td>Usar intradía / Usar swing</td><td>Enseña solo un tipo de operativa, o los dos.</td></tr>
+<tr><td>Cerca de la zona (%)</td><td>A qué distancia sale el recuadro, en % de la distancia entre la zona y el stop. Por defecto, 50.</td></tr>
+<tr><td>Zonas</td><td>«Todas tenues» o «Solo la cercana».</td></tr>
+<tr><td>Separación del recuadro</td><td>Lo aparta del logo de TradingView.</td></tr>
+<tr><td>Colores</td><td>Los cuatro colores de largos y cortos.</td></tr>
+</tbody>
+</table></div>
+<hr />
+<h2>Reglas que aplica</h2>
+<ul>
+<li><strong>Gatillo:</strong> vela de color a favor con mecha de rechazo (≥ 50 % en intradía, ≥ 30 % en swing), envolvente (intradía), IN/OUT al cierre o rechazo de la Genial H1 (swing). La vela tiene que <strong>cerrar en su zona</strong>.</li>
+<li><strong>Nunca</strong> en la vela de un dato ni en la primera de la apertura de EE. UU.</li>
+<li><strong>Filtro:</strong> si el M15 (intradía) o el H4 (swing) cierra al otro lado, no se entra; y si ya estás dentro, sale mientras no haya tocado el 1.er objetivo.</li>
+<li><strong>Antes de entrar</strong>, el stop y los objetivos no cuentan: solo la anula el cierre más allá del nivel de anulación.</li>
+<li><strong>SL+:</strong> al 20, 35, 50, 65 y 80 % del camino al objetivo final asegura el 3, 12, 25, 40 y 55 %. Nunca baja.</li>
+<li><strong>Fin de semana:</strong> sin entradas desde el sábado a las 00:00 hasta el domingo a las 23:00 (hora de España), tampoco en cripto.</li>
+</ul>
+<hr />
+<h2>NinjaTrader 8</h2>
+<p>La versión para NinjaTrader (<strong>CdBZona</strong>) <strong>no necesita códigos</strong>: lee sola las operativas de la web cada 10 minutos. Las zonas se van intensificando a medida que el precio se acerca. En «Días a cargar» pon 5: los marcos mayores cargan sus propias velas.</p>
+<hr />
+<h2>Problemas frecuentes</h2>
+<div class="tw"><table>
+<thead><tr><th>Lo que pasa</th><th>Qué hacer</th></tr></thead>
+<tbody>
+<tr><td>No sale ninguna zona</td><td>Comprueba que el código es el de hoy, que está entero y en su campo, y que «Usar intradía» o «Usar swing» está marcado.</td></tr>
+<tr><td>Las zonas no cuadran en el CFD</td><td>Pon el desfase en Automático. Si tu bróker usa un nombre raro de CFD, usa Manual.</td></tr>
+<tr><td>No llegan avisos</td><td>La alerta tiene que ser «Cualquier llamada a la función alert()» y crearse después de pegar los códigos.</td></tr>
+<tr><td>Sale ESPERAR todo el rato</td><td>Es lo normal: falta el gatillo. Solo entra con una vela válida dentro de la zona.</td></tr>
+</tbody>
+</table></div>
+</div>

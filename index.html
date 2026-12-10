@@ -94098,8 +94098,8 @@ var KEYLV = { "NQ-2026-11-14": [29145.25, 28729.75, 28240.25, 27950, 27831, 2735
 
   /* ---------- Biblioteca: Indicadores y Diccionario (contenido en /biblioteca) ---------- */
   var BIB = { sec: 'ind', doc: 'viper', q: '', letter: '', cat: 'all', cache: {}, dict: null, fail: false };
-  var BIBDOCS = [['viper', 'VIPERIANDICATOR14'], ['elliott', 'Ondas de Elliott'], ['wyckoff', 'Sistema Wyckoff'], ['patrones', 'Patrones de velas japonesas']];
-  var BIB_DESC = { viper: 'Cómo leer cada herramienta, con ejemplo anotado', elliott: 'Impulso, corrección, Fibonacci y escenarios con BTC', wyckoff: 'Acumulación, distribución y volumen', patrones: 'Velas de una, dos y tres, y continuación' };
+  var BIBDOCS = [['viper', 'VIPERIANDICATOR14'], ['cdbzona', 'Señales CdB · Zona'], ['elliott', 'Ondas de Elliott'], ['wyckoff', 'Sistema Wyckoff'], ['patrones', 'Patrones de velas japonesas']];
+  var BIB_DESC = { viper: 'Cómo leer cada herramienta, con ejemplo anotado', cdbzona: 'Las operativas de la web dibujadas en tu gráfico, con aviso de entrada', elliott: 'Impulso, corrección, Fibonacci y escenarios con BTC', wyckoff: 'Acumulación, distribución y volumen', patrones: 'Velas de una, dos y tres, y continuación' };
   function bibNorm(x) { return String(x).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
   function bibFetch(url, json, done) {
     fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return json ? r.json() : r.text(); }).then(done).catch(function () { BIB.fail = true; renderInfo(); });
@@ -94142,7 +94142,7 @@ var KEYLV = { "NQ-2026-11-14": [29145.25, 28729.75, 28240.25, 27950, 27831, 2735
   }
   function renderTools() {
     var t = TOOLST.tab;
-    return '<div class="toolcards"><button type="button" class="tcard" data-tool="bib" aria-pressed="' + (t === 'bib') + '"><b>Biblioteca</b><span>Indicadores (VIPERIANDICATOR14, Elliott, Wyckoff, velas) y diccionario del inversor</span></button><button type="button" class="tcard" data-tool="act" aria-pressed="' + (t === 'act') + '"><b>Activos</b><span>Símbolos de mi lista: futuros y CFD por activo</span></button><button type="button" class="tcard" data-tool="ops" aria-pressed="' + (t === 'ops') + '"><b>Operativas</b><span>Aciertos y fallos de mis análisis, medidos con gráfico</span></button></div>' +
+    return '<div class="toolcards"><button type="button" class="tcard" data-tool="bib" aria-pressed="' + (t === 'bib') + '"><b>Biblioteca</b><span>Indicadores (VIPERIANDICATOR14, Señales CdB · Zona, Elliott, Wyckoff, velas) y diccionario del inversor</span></button><button type="button" class="tcard" data-tool="act" aria-pressed="' + (t === 'act') + '"><b>Activos</b><span>Símbolos de mi lista: futuros y CFD por activo</span></button><button type="button" class="tcard" data-tool="ops" aria-pressed="' + (t === 'ops') + '"><b>Operativas</b><span>Aciertos y fallos de mis análisis, medidos con gráfico</span></button></div>' +
       (t === 'bib' ? renderBib() : t === 'ops' ? renderTrades() : activosHtml());
   }
   function openUsd(k) {
