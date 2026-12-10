@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Avisos del Calendario de la web en el canal de Telegram CdB NEWS, como tarjetas en imagen.
+"""Avisos del Calendario de la web en el canal de Telegram CdB NEWS, como tarjetas en imagen (sin texto debajo).
 
   agenda      A las 09:00 (hora de España), de lunes a viernes: los datos ★★★ y ★★ del día, las actas y
               comparecencias de los grandes bancos centrales, los festivos y los resultados de empresas ★★★/★★.
@@ -30,7 +30,7 @@ HORA_AGENDA = 9          # 09:00 de España
 
 def _js_valor(s, i):
     """Lee un valor JS (cadena '...', número, [..] o {..}) desde s[i]. Devuelve (valor, nuevo_i)."""
-    while s[i] in ' \t':
+    while s[i] in ' \t\r\n':
         i += 1
     c = s[i]
     if c == "'":
@@ -46,7 +46,7 @@ def _js_valor(s, i):
     if c == '[':
         arr, i = [], i + 1
         while True:
-            while s[i] in ' ,\t':
+            while s[i] in ' ,\t\r\n':
                 i += 1
             if s[i] == ']':
                 return arr, i + 1
@@ -66,7 +66,7 @@ def _js_valor(s, i):
 def _js_objeto(s, i):
     obj, i = {}, i + 1
     while True:
-        while s[i] in ' ,\t':
+        while s[i] in ' ,\t\r\n':
             i += 1
         if s[i] == '}':
             return obj, i + 1
@@ -95,6 +95,18 @@ def leer_calendario():
             except Exception as ex:
                 print('No entiendo esta línea del calendario:', t[:90], ex, file=sys.stderr)
     return cal, earn
+
+
+def leer_explicaciones():
+    """KIND_X de la web: la explicación corta de cada tipo de dato (la misma que sale en el Calendario)."""
+    html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    i = html.find('var KIND_X = {')
+    if i < 0:
+        return {}
+    try:
+        return _js_objeto(html, i + len('var KIND_X = '))[0]
+    except Exception:
+        return {}
 
 
 def leer_actuales():
@@ -324,17 +336,18 @@ def chips_de(e):
     return list(e.get('a') or []) or list(e.get('p') or [])
 
 
-def tarjeta_resultado(cab, etiqueta, titulo, n, chips, veredicto, filas_t, nota=''):
+def tarjeta_resultado(cab, etiqueta, titulo, n, chips, veredicto, filas_t, nota='', que_es=''):
     """filas_t: [{lab, real, color, fc, prev}] · veredicto: (tipo, texto)."""
     medir = ImageDraw.Draw(Image.new('RGB', (10, 10)))
     tl = partir(medir, titulo, f('Bold', 48), W - 96)
     cols = [c for c, k in (('Previsión', 'fc'), ('Anterior', 'prev')) if any(r[k] for r in filas_t)]
     nolab = len(filas_t) <= 1 and not any(r['lab'] for r in filas_t)
     nl = partir(medir, nota, f('Regular', 25), W - 96)[:3] if nota else []
+    ql = partir(medir, que_es, f('Regular', 26), W - 96 - 64)[:5] if que_es else []
     y_tit = 134
     y_est = y_tit + 60 * len(tl) + 16
     y_ver = y_est + 76
-    H = y_ver + 140 + 40 + 130 * len(filas_t) + (16 + 36 * len(nl) if nl else 0) + 120
+    H = y_ver + 140 + 40 + 130 * len(filas_t) + (16 + 36 * len(nl) if nl else 0) + (40 + 52 + 38 * len(ql) + 26 if ql else 0) + 120
     im, d = lienzo(H)
     d.text((W - 48, 36), cab, font=f('Medium', 26), fill=MUT, anchor='ra')
     d.text((48, 100), etiqueta, font=f('Bold', 24), fill=MUT)
@@ -370,6 +383,15 @@ def tarjeta_resultado(cab, etiqueta, titulo, n, chips, veredicto, filas_t, nota=
         y += 130
     for i, l in enumerate(nl):
         d.text((48, y + 10 + 36 * i), l, font=f('Regular', 25), fill=MUT)
+    if nl:
+        y += 16 + 36 * len(nl)
+    if ql:
+        y += 30
+        alto = 52 + 38 * len(ql) + 26
+        d.rounded_rectangle((48, y, W - 48, y + alto), 20, fill='#111d29', outline=LINE, width=2)
+        d.text((80, y + 24), 'QUÉ ES', font=f('Bold', 22), fill=ACC)
+        for i, l in enumerate(ql):
+            d.text((80, y + 62 + 38 * i), l, font=f('Regular', 26), fill=MUT)
     pie(d, H)
     return im
 
@@ -449,7 +471,8 @@ def enviar(im, pie_texto, nombre, prueba):
             fh.write(pie_texto)
         print('PRUEBA:', nombre)
         return None
-    msg = api('sendPhoto', {'chat_id': CHAT, 'caption': pie_texto[:1024], 'parse_mode': 'HTML'}, (nombre, buf.getvalue()))
+    # solo la imagen: el usuario no quiere el texto repetido debajo (pie_texto queda para --prueba)
+    msg = api('sendPhoto', {'chat_id': CHAT}, (nombre, buf.getvalue()))
     time.sleep(1.2)
     return msg['message_id']
 
@@ -578,7 +601,14 @@ def tarjeta_dato(e, act, res, sube):
     nota = ''
     if dec and e.get('n'):
         nota = e['n'].split('. ')[0].rstrip('.') + '.'
-    im = tarjeta_resultado(cab, etiqueta, e['ev'], e.get('s') or 1, chips_de(e), ver, t, nota)
+    if e.get('x'):
+        que_es = e['x']
+    elif dec:
+        que_es = ('El banco central fija el precio del dinero. Subir los tipos (o un tono más duro) suele pesar sobre '
+                  'la bolsa y el oro y subir su divisa; bajarlos, lo contrario.')
+    else:
+        que_es = leer_explicaciones().get(e.get('k'), '')
+    im = tarjeta_resultado(cab, etiqueta, e['ev'], e.get('s') or 1, chips_de(e), ver, t, nota, que_es)
     txt = ['📊 <b>%s</b> %s' % (esc(e['ev']), '⭐' * (e.get('s') or 1)), '%s %s' % (EMO[ver[0]], esc(ver[1]))]
     for r in t:
         extra = ' · '.join(x for x in (('previsión ' + bonito(r['fc'])) if r['fc'] else '',
@@ -603,7 +633,8 @@ def tarjeta_empresa(e, eps, res):
         t.append({'lab': 'Ventas', 'real': e['revA'], 'fc': e.get('revF') or '', 'prev': e.get('revP') or '', 'color': c})
     h, _ = hora_earn(e)
     cab = fecha_txt(e['d']) + {'Apertura': ' · antes de la apertura', 'Cierre': ' · tras el cierre'}.get(h, '')
-    im = tarjeta_resultado(cab, 'RESULTADOS', '%s (%s)' % (e['co'], e.get('tk', '')), e.get('s') or 1, [], ver, t)
+    im = tarjeta_resultado(cab, 'RESULTADOS', '%s (%s)' % (e['co'], e.get('tk', '')), e.get('s') or 1, [], ver, t,
+                           que_es=leer_explicaciones().get('corp', ''))
     txt = ['🏢 <b>%s (%s)</b> %s' % (esc(e['co']), esc(e.get('tk', '')), '⭐' * (e.get('s') or 1)),
            '%s %s' % (EMO[ver[0]], esc(ver[1]))]
     for r in t:
@@ -659,7 +690,9 @@ def resultados(hoy, prueba):
             continue
         try:
             im, txt = tarjeta_dato(e, real, res, sube) if tipo == 'dato' else tarjeta_empresa(e, real, res)
-            enviar(im, txt, re.sub(r'[^\w-]+', '_', clave)[:80] + '.png', prueba)
+            mid = enviar(im, txt, re.sub(r'[^\w-]+', '_', clave)[:80] + '.png', prueba)
+            if mid:
+                est.setdefault('ids', {})[clave] = mid      # número de mensaje, por si hay que borrarlo
         except Exception as ex:
             print('No he podido mandar %s: %s' % (clave, ex), file=sys.stderr)
             continue
@@ -667,6 +700,7 @@ def resultados(hoy, prueba):
         n += 1
     if not prueba and n:
         est['enviados'] = est['enviados'][-400:]
+        est['ids'] = {k: v for k, v in est.get('ids', {}).items() if k in est['enviados']}
         json.dump(est, open(EST_RES, 'w'), ensure_ascii=False, indent=1)
     print('Resultados enviados:', n)
 
