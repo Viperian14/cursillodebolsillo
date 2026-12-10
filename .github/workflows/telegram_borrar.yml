@@ -1,0 +1,31 @@
+name: Telegram · borrar mensajes
+
+# Borra mensajes concretos (por su número) del canal del bot o de otro chat. Se lanza a mano desde Actions.
+on:
+  workflow_dispatch:
+    inputs:
+      mensajes:
+        description: 'Números de los mensajes que hay que borrar, separados por espacios'
+        required: true
+      chat:
+        description: 'Número del chat (vacío = el canal del bot, TELEGRAM_CHAT_ID)'
+        required: false
+        default: ''
+
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Borrar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MENSAJES: ${{ inputs.mensajes }}
+          CHAT: ${{ inputs.chat }}
+        run: |
+          chat="${CHAT:-$TELEGRAM_CHAT_ID}"
+          for m in $MENSAJES; do
+            r=$(curl -s "https://api.telegram.org/bot${TELEGRAM_TOKEN}/deleteMessage" \
+              --data-urlencode "chat_id=${chat}" --data-urlencode "message_id=${m}")
+            echo "mensaje $m: $r"
+          done
