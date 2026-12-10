@@ -1,0 +1,37 @@
+name: Telegram · enviar mensaje
+
+# Publica en el canal del bot (CdB NEWS) el texto que se le pase. Se lanza a mano o desde el chat «Bot Telegram».
+on:
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: 'Texto del mensaje (admite HTML de Telegram: <b>, <i>, <a href>, <pre>)'
+        required: true
+      fijar:
+        description: 'Fijarlo en el canal'
+        type: boolean
+        default: false
+
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enviar
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEXTO: ${{ inputs.texto }}
+          FIJAR: ${{ inputs.fijar }}
+        run: |
+          r=$(curl -s "https://api.telegram.org/bot${TELEGRAM_TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "text=${TEXTO}" \
+            --data-urlencode "parse_mode=HTML" --data-urlencode "disable_web_page_preview=true")
+          echo "$r"
+          echo "$r" | grep -q '"ok":true'
+          id=$(echo "$r" | python3 -c "import json,sys;print(json.load(sys.stdin)['result']['message_id'])")
+          echo "Mensaje número $id"
+          if [ "$FIJAR" = "true" ]; then
+            curl -s "https://api.telegram.org/bot${TELEGRAM_TOKEN}/pinChatMessage" \
+              --data-urlencode "chat_id=${TELEGRAM_CHAT_ID}" --data-urlencode "message_id=${id}" \
+              --data-urlencode "disable_notification=true"
+          fi
