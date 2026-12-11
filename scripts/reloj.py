@@ -8,13 +8,24 @@ Se queda en marcha dentro de GitHub Actions y, a su hora (de España, de lunes a
   - lanza «Telegram · agenda del día» a las 08:58 (el script la manda a las 09:00 en punto);
   - lanza dos barridos de «Datos reales del calendario» (08:05 y 22:05).
 Cada minuto vuelve a leer el Calendario de main, así que los cambios del Calendario se notan al momento.
+
+Datos a mano por Telegram (para los que no tienen fuente gratuita): el administrador escribe al bot en privado
+  /dato <nombre> = <valor>        p. ej. «/dato ISM manufacturero = 48,2 mejor» (mejor/peor al final es opcional)
+  /pendientes                     lista los datos importantes de hoy que aún no tienen valor
+y el Reloj lanza el workflow «Dato manual», que lo guarda en actuales.json y manda el aviso al canal.
+Solo se aceptan mensajes de los números de Telegram de ADMINS; a cualquier otro el bot le contesta su número.
 Un trabajo de GitHub dura como mucho 6 horas: antes de llegar, lanza su relevo y termina.
 
   python3 scripts/reloj.py            # en marcha (en GitHub Actions)
   python3 scripts/reloj.py --plan     # solo enseña los lanzamientos de hoy y mañana
 """
 import datetime as dt
+import json
 import os
+import re
+import unicodedata
+import urllib.parse
+import urllib.request
 import subprocess
 import sys
 import time
@@ -31,6 +42,8 @@ REPO = 'Viperian14/cursillodebolsillo'
 LECTURAS_MIN = (1, 5, 15)
 AGENDA = (8, 58)
 BARRIDOS = ((8, 5), (22, 5))
+TG_TOKEN = os.environ.get('TELEGRAM_TOKEN', '').strip()
+ADMINS = set()        # números de Telegram (user id) autorizados a mandar datos; los pone Claude cuando el usuario se los da
 DURACION = dt.timedelta(hours=5, minutes=40)   # luego lanza el relevo (GitHub corta a las 6 h)
 MARGEN = dt.timedelta(minutes=3)               # un lanzamiento vale si llega hasta 3 min tarde
 
@@ -81,10 +94,91 @@ def lanzar(workflow, entradas, motivo):
                                  (r.stderr or '').strip()[:200]), '·', motivo, flush=True)
 
 
+# ---------- datos a mano por Telegram ----------
+def tg(metodo, datos):
+    req = urllib.request.Request('https://api.telegram.org/bot%s/%s' % (TG_TOKEN, metodo), data=urllib.parse.urlencode(datos).encode())
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return json.load(r)
+    except Exception as ex:
+        print('Telegram %s: %s' % (metodo, ex), flush=True)
+        return {}
+
+
+def normal(t):
+    t = unicodedata.normalize('NFD', t.lower())
+    return ''.join(c for c in t if unicodedata.category(c) != 'Mn')
+
+
+def pendientes(hoy):
+    """Datos importantes de hoy y de los dos días anteriores que aún no tienen valor real."""
+    cal, _ = tc.leer_calendario()
+    hechos = {(i.get('d'), i.get('match')) for i in tc.leer_actuales() if i.get('act')}
+    desde = (hoy - dt.timedelta(days=2)).isoformat()
+    return [e for e in cal if desde <= e.get('d', '') <= hoy.isoformat() and e.get('k') != 'hol' and tc.importante(e)
+            and not e.get('act') and (e['d'], e['ev']) not in hechos]
+
+
+def buscar_evento(texto, hoy):
+    palabras = [w for w in re.findall(r'\w+', normal(texto)) if len(w) >= 3]
+    mejor, empate = [], 0
+    for e in pendientes(hoy):
+        n = sum(1 for w in palabras if w in normal(e['ev']))
+        if n and (not mejor or n > empate):
+            mejor, empate = [e], n
+        elif n and n == empate:
+            mejor.append(e)
+    # a igualdad, el de hoy y el más reciente
+    mejor.sort(key=lambda e: (e['d'], e.get('h') or ''), reverse=True)
+    return mejor
+
+
+def revisar_telegram(estado):
+    if not TG_TOKEN:
+        return
+    j = tg('getUpdates', {'offset': estado.get('offset', 0), 'timeout': 0, 'allowed_updates': '["message"]'})
+    for u in j.get('result', []):
+        estado['offset'] = u['update_id'] + 1
+        m = u.get('message') or {}
+        if (m.get('chat') or {}).get('type') != 'private':
+            continue
+        uid, chat, texto = (m.get('from') or {}).get('id'), m['chat']['id'], (m.get('text') or '').strip()
+        if uid not in ADMINS:
+            tg('sendMessage', {'chat_id': chat, 'text': 'Hola. Tu número de Telegram es %s. Este bot solo acepta datos del administrador de CdB NEWS.' % uid})
+            continue
+        hoy = dt.datetime.now(TZ).date()
+        if texto.startswith('/dato'):
+            cuerpo = texto[5:].strip()
+            if '=' not in cuerpo:
+                tg('sendMessage', {'chat_id': chat, 'text': 'Escríbelo así: /dato ISM manufacturero = 48,2 (y «mejor» o «peor» al final si quieres).'})
+                continue
+            nombre, valor = [x.strip() for x in cuerpo.split('=', 1)]
+            res = ''
+            m2 = re.search(r'\s+(mejor|peor)\s*$', valor, re.I)
+            if m2:
+                res = 'up' if m2.group(1).lower() == 'mejor' else 'down'
+                valor = valor[:m2.start()].strip()
+            cand = buscar_evento(nombre, hoy)
+            if not cand or not valor:
+                tg('sendMessage', {'chat_id': chat, 'text': 'No encuentro «%s» entre los datos pendientes. Mira /pendientes.' % nombre})
+                continue
+            if len(cand) > 1 and cand[0]['d'] == cand[1]['d']:
+                tg('sendMessage', {'chat_id': chat, 'text': 'Hay varios que encajan; sé más concreto:\n' + '\n'.join('· ' + e['ev'] for e in cand[:6])})
+                continue
+            e = cand[0]
+            lanzar('dato_manual.yml', {'fecha': e['d'], 'evento': e['ev'], 'valor': valor.replace('\n', '\\n'), 'res': res,
+                                       'responder': str(chat)}, 'dato manual: %s' % e['ev'])
+            tg('sendMessage', {'chat_id': chat, 'text': 'Recibido: %s (%s) = %s. Lo guardo y sale el aviso en un minuto.' % (e['ev'], e['d'], valor)})
+        elif texto.startswith('/pendientes') or texto.startswith('/start') or texto.startswith('/ayuda'):
+            p = pendientes(hoy)
+            lista = '\n'.join('· %s %s — %s' % (e['d'][8:10] + '/' + e['d'][5:7], e.get('h') or '', e['ev']) for e in p[-25:]) or '(ninguno)'
+            tg('sendMessage', {'chat_id': chat, 'text': 'Datos importantes sin valor todavía:\n%s\n\nPara publicar uno: /dato <nombre> = <valor> [mejor|peor]' % lista})
+
+
 def actualizar_calendario():
     """Trae el index.html de main (el Calendario puede cambiar mientras el reloj está en marcha)."""
     subprocess.run(['git', 'fetch', '-q', '--depth', '1', 'origin', 'main'], cwd=ROOT, capture_output=True)
-    subprocess.run(['git', 'checkout', '-q', 'FETCH_HEAD', '--', 'index.html'], cwd=ROOT, capture_output=True)
+    subprocess.run(['git', 'checkout', '-q', 'FETCH_HEAD', '--', 'index.html', 'actuales.json'], cwd=ROOT, capture_output=True)
 
 
 def main():
@@ -95,6 +189,7 @@ def main():
         return
     inicio = ahora
     hechos = set()
+    estado_tg = {}
     print('Reloj en marcha desde', inicio.astimezone(TZ).strftime('%d/%m %H:%M'), 'hora de España', flush=True)
     ultima_lectura = None
     while True:
@@ -106,17 +201,21 @@ def main():
             actualizar_calendario()
             ultima_lectura = ahora
         try:
-            pendientes = plan(ahora - MARGEN, ahora + dt.timedelta(minutes=2))
+            revisar_telegram(estado_tg)
+        except Exception as ex:
+            print('Telegram:', ex, flush=True)
+        try:
+            lista = plan(ahora - MARGEN, ahora + dt.timedelta(minutes=2))
         except Exception as ex:      # un Calendario a medio escribir no debe parar el reloj
             print('No he podido leer el Calendario:', ex, flush=True)
-            pendientes = []
-        for t, wf, ent, mot in pendientes:
+            lista = []
+        for t, wf, ent, mot in lista:
             clave = (t.isoformat(), wf, tuple(sorted(ent.items())))
             if t <= ahora and clave not in hechos:
                 hechos.add(clave)
                 lanzar(wf, ent, mot)
         # duerme hasta el próximo lanzamiento o 30 s
-        siguiente = [t for t, *_ in pendientes if t > ahora]
+        siguiente = [t for t, *_ in lista if t > ahora]
         espera = min([30.0, (inicio + DURACION - ahora).total_seconds()] + [(t - ahora).total_seconds() for t in siguiente])
         time.sleep(max(1.0, espera))
 

@@ -823,11 +823,12 @@ def calc_fed_regional(series):
 
 
 def calc_banco_canada(ev, d):
-    """Tipo oficial del Banco de Canadá (API Valet, sin clave): solo vale si ya hay dato con la fecha de la decisión."""
+    """Tipo oficial del Banco de Canadá (API Valet, sin clave). El tipo nuevo entra en vigor al día siguiente de la
+    decisión y Valet lo anota con esa fecha: vale cuando ya hay dato posterior a la decisión (suele ser al día siguiente)."""
     j = http_json('https://www.bankofcanada.ca/valet/observations/V39079/json?recent=10')
-    obs = [(o['d'], float(o['V39079']['v'])) for o in j.get('observations', []) if o.get('V39079', {}).get('v')]
-    hoy = next((v for f, v in obs if f == d.isoformat()), None)
-    antes = [v for f, v in obs if f < d.isoformat()]
+    obs = sorted((o['d'], float(o['V39079']['v'])) for o in j.get('observations', []) if o.get('V39079', {}).get('v'))
+    hoy = next((v for f, v in obs if f > d.isoformat()), None)
+    antes = [v for f, v in obs if f <= d.isoformat()]
     if hoy is None or not antes:
         return None
     cambio = round((hoy - antes[-1]) * 100)
