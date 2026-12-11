@@ -1,0 +1,24 @@
+name: Prueba Baker Hughes (temporal)
+on:
+  push:
+    branches: [prueba-baker]
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import sys, datetime as dt
+          sys.path.insert(0, 'scripts')
+          import actualizar_actuales as aa
+          print('TOTAL', aa.baker_total(None))
+          try:
+              print('PETROLEO', aa.baker_petroleo(None))
+          except Exception as ex:
+              print('PETROLEO ERROR', repr(ex))
+          f = aa.baker_total(None)[0]
+          print('CALC', aa.calc_baker('Recuento de plataformas de Baker Hughes (EE. UU.)', f))
+          PY

@@ -739,6 +739,80 @@ def calc_gas(ev, d):
     return '%s%d Bcf' % ('+' if r[0] >= 0 else '−', round(abs(r[0]))), False
 
 
+# ---------- Baker Hughes (recuento semanal de plataformas, viernes 19:00 de España) ----------
+BH_UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'}
+MESES_EN = {m: i for i, m in enumerate(['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], 1)}
+
+
+def http_text(url):
+    req = urllib.request.Request(url, headers=BH_UA)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read()
+
+
+def baker_total(d):
+    """(fecha, total EE. UU.) de la portada de rigcount.bakerhughes.com."""
+    html = http_text('https://rigcount.bakerhughes.com/').decode('utf-8', 'ignore')
+    txt = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', html))
+    m = re.search(r'U\.S\.\s+(\d{1,2})\s+([A-Z][a-z]{2})\s+(\d{4})\s+(\d{2,4})\s+([+\-−]?\d+)', txt)
+    if not m:
+        return None
+    f = dt.date(int(m.group(3)), MESES_EN[m.group(2)], int(m.group(1)))
+    return f, int(m.group(4))
+
+
+def baker_petroleo(d):
+    """Plataformas de petróleo de EE. UU. del informe semanal (xlsx). None si no se encuentra."""
+    import io, zipfile
+    pag = http_text('https://rigcount.bakerhughes.com/na-rig-count').decode('utf-8', 'ignore')
+    m = re.search(r'href="([^"]*static-files/[0-9a-f-]{36})"[^>]*>[^<]*North America Rig Count Report', pag) or \
+        re.search(r'(static-files/[0-9a-f-]{36})', pag)
+    if not m:
+        return None
+    url = m.group(1)
+    url = url if url.startswith('http') else 'https://rigcount.bakerhughes.com/' + url.lstrip('/')
+    z = zipfile.ZipFile(io.BytesIO(http_text(url)))
+    nombres = z.namelist()
+    ss = []
+    if 'xl/sharedStrings.xml' in nombres:
+        x = z.read('xl/sharedStrings.xml').decode('utf-8', 'ignore')
+        for si in re.findall(r'<si>(.*?)</si>', x, re.S):
+            ss.append(''.join(re.findall(r'<t[^>]*>([^<]*)</t>', si)).strip())
+    hojas = sorted(n for n in nombres if re.match(r'xl/worksheets/sheet\d+\.xml$', n))
+    for hoja in hojas[:3]:
+        x = z.read(hoja).decode('utf-8', 'ignore')
+        for fila in re.findall(r'<row[^>]*>(.*?)</row>', x, re.S):
+            celdas = []
+            for attrs, cuerpo in re.findall(r'<c([^>]*)>(.*?)</c>', fila, re.S):
+                v = re.search(r'<v>([^<]*)</v>', cuerpo)
+                if not v:
+                    continue
+                celdas.append(ss[int(v.group(1))] if 't="s"' in attrs else v.group(1))
+            if celdas and celdas[0].strip().lower() in ('oil', 'u.s. oil', 'us oil'):
+                for c in celdas[1:]:
+                    try:
+                        return int(float(c))
+                    except ValueError:
+                        continue
+    return None
+
+
+def calc_baker(ev, d):
+    r = baker_total(d)
+    if not r:
+        return None
+    fecha, total = r
+    if not (0 <= (d - fecha).days <= 1):       # aún no ha salido el de esta semana
+        return None
+    try:
+        oil = baker_petroleo(d)
+    except Exception as ex:
+        print('Baker Hughes: sin el desglose de petróleo (%s)' % ex, file=sys.stderr)
+        oil = None
+    act = ('Petróleo %d\nTotal %d' % (oil, total)) if oil else 'Total %d' % total
+    return act, None
+
+
 def gate():
     """Código 0 solo si hoy hay subasta de letras de EE. UU. o decisión de la Fed en el calendario."""
     html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
@@ -794,6 +868,8 @@ HANDLERS = [
     ('PIB del Reino Unido', calc_pib_uk, 'ev', 0.05),
     ('Ventas minoristas del Reino Unido', calc_minoristas_uk, 'ev', 0.05),
     ('Empleo de Australia', calc_empleo_australia, 'ev', 0.5),
+    # Baker Hughes (rigcount.bakerhughes.com, sin clave), 11-12-2026.
+    ('Recuento de plataformas de Baker Hughes', calc_baker, 'ev', 0.5),
 ]
 
 
