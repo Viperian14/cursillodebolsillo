@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:01:17Z",
+ "updated": "2026-12-11T21:05:17Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -406,6 +406,14 @@
    "act": "2,75% (+25 pb)",
    "res": "",
    "dir": ""
+  },
+  {
+   "d": "2026-12-10",
+   "co": "Costco",
+   "epsA": "5,66 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-11T21:05Z"
   }
  ],
  "telegram": {
@@ -421,7 +429,8 @@
    "2026-12-10|Almacenamientos de gas natural de la EIA",
    "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)",
    "2026-12-11|PIB del Reino Unido, octubre",
-   "2026-12-09|Decisión de tipos del Banco de Canadá"
+   "2026-12-09|Decisión de tipos del Banco de Canadá",
+   "2026-12-10|Costco"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -431,7 +440,8 @@
    "2026-12-10|Almacenamientos de gas natural de la EIA": 13,
    "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)": 14,
    "2026-12-11|PIB del Reino Unido, octubre": 15,
-   "2026-12-09|Decisión de tipos del Banco de Canadá": 17
+   "2026-12-09|Decisión de tipos del Banco de Canadá": 17,
+   "2026-12-10|Costco": 18
   }
  }
 }
