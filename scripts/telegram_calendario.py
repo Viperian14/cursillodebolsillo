@@ -10,7 +10,8 @@ Todo sale de index.html (CAL y EARN) y de actuales.json: no busca nada fuera.
 Opciones: --prueba DIR (dibuja las tarjetas en DIR y no envía nada) · --fecha AAAA-MM-DD (hace como si fuera ese día)
           · --forzar (agenda: la manda aunque ya se haya mandado hoy o no sea la hora).
 Necesita TELEGRAM_TOKEN y TELEGRAM_CHAT_ID (si faltan, solo se puede usar --prueba). Solo usa Pillow además de
-la biblioteca estándar. Estado: telegram_agenda.json y telegram_resultados.json.
+la biblioteca estándar. Estado: telegram_agenda.json y, de los resultados, la clave «telegram» de actuales.json
+(así el bot de datos solo hace commit de actuales.json, y solo cuando entra algo nuevo).
 """
 import io, json, os, re, sys, time, uuid, urllib.error, urllib.request
 import datetime as dt
@@ -22,7 +23,26 @@ TZ = ZoneInfo('Europe/Madrid')
 TOKEN = os.environ.get('TELEGRAM_TOKEN', '').strip()
 CHAT = os.environ.get('TELEGRAM_CHAT_ID', '').strip()
 EST_AGENDA = os.path.join(ROOT, 'telegram_agenda.json')
-EST_RES = os.path.join(ROOT, 'telegram_resultados.json')
+ACTUALES = os.path.join(ROOT, 'actuales.json')
+
+
+def leer_estado_res():
+    """Avisos ya mandados: {'enviados': [...], 'ids': {...}} o None si aún no hay estado."""
+    try:
+        return json.load(open(ACTUALES, encoding='utf-8')).get('telegram')
+    except Exception:
+        return None
+
+
+def guardar_estado_res(est):
+    try:
+        j = json.load(open(ACTUALES, encoding='utf-8'))
+    except Exception:
+        j = {'updated': '', 'items': []}
+    j['telegram'] = est
+    with open(ACTUALES, 'w', encoding='utf-8') as fh:
+        json.dump(j, fh, ensure_ascii=False, indent=1)
+        fh.write('\n')
 DIAS = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado', 'Domingo']
 HORA_AGENDA = 9          # 09:00 de España
 
@@ -127,6 +147,8 @@ def importante(e):
         return True
     if (e.get('s') or 1) >= 2:
         return True
+    if e.get('k') == 'auction' or re.search(r'Subasta|Letras del Tesoro', e.get('ev', '')):
+        return True     # bonos y letras del Tesoro de EE. UU.: siempre (lo pidió el usuario)
     ev = e.get('ev', '')
     return bool(CHARLA.search(ev) and BANCOS.search(ev))
 
@@ -515,6 +537,7 @@ def agenda(hoy, prueba, forzar):
         if ahora < objetivo:
             time.sleep((objetivo - ahora).total_seconds())
     cal, earn = leer_calendario()
+    completar_anterior(cal, leer_actuales())
     items = []
     for e in sorted([e for e in cal if e.get('d') == hoy and importante(e)], key=lambda e: (e.get('h') or '99')):
         lineas = []
@@ -645,9 +668,52 @@ def tarjeta_empresa(e, eps, res):
     return im, '\n'.join(txt)
 
 
+MESES = 'enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre'
+
+
+def base_dato(ev):
+    """Nombre del dato sin el mes ni el trimestre («IPC de EE. UU., noviembre» → «IPC de EE. UU.»)."""
+    t = re.sub(r',?\s*\(?(?:' + MESES + r')(?:\s+de\s+\d{4})?\)?\s*$', '', ev.strip(), flags=re.I)
+    t = re.sub(r',?\s*\(?(?:[1-4]\.?º?\s*trimestre|T[1-4])(?:\s+de\s+\d{4})?\)?\s*$', '', t, flags=re.I)
+    return re.sub(r'\s*\((?:avance|preliminar|final|revisión|segunda estimación|tercera estimación)\)', '', t, flags=re.I).strip()
+
+
+def es_semanal(e):
+    ev = e.get('ev', '')
+    return e.get('k') in ('gas', 'crude') or bool(re.search(r'Peticiones|subsidio|semanal|Inventarios|Almacenamientos|MBA|Baker', ev, re.I))
+
+
+def completar_anterior(cal, items):
+    """Si un dato no trae «Anterior» en el Calendario, pone el valor real de la vez anterior del mismo dato
+    (del propio Calendario o de actuales.json). La previsión no se inventa: si falta, falta."""
+    reales = {}
+    for i in items:
+        if 'match' in i and i.get('act'):
+            reales[(i['d'], base_dato(i['match']))] = i['act']
+    for e in cal:
+        if e.get('act'):
+            reales[(e['d'], base_dato(e.get('ev', '')))] = e['act']
+    for e in cal:
+        if e.get('prev') or e.get('k') == 'hol' or not e.get('d'):
+            continue
+        d0 = dt.date.fromisoformat(e['d'])
+        semanal = es_semanal(e)
+        antes = []
+        for (d, ev), v in reales.items():
+            if ev != base_dato(e.get('ev', '')):
+                continue
+            dias = (d0 - dt.date.fromisoformat(d)).days
+            # semanal: la semana pasada (5–9 días); mensual y demás: la publicación anterior (20–100 días)
+            if (semanal and 5 <= dias <= 9) or (not semanal and 20 <= dias <= 100):
+                antes.append((d, v))
+        if antes:
+            e['prev'] = sorted(antes)[-1][1]
+
+
 def candidatos(cal, earn, items, hoy):
     """[(clave, tipo, evento, real, res, sube)] de lo importante con dato real de hoy o de ayer."""
     desde = (dt.date.fromisoformat(hoy) - dt.timedelta(days=2)).isoformat()
+    completar_anterior(cal, items)
     out = []
     auto = {(i['d'], i['match']): i for i in items if 'match' in i}
     auto_e = {(i['d'], i['co']): i for i in items if 'co' in i}
@@ -673,16 +739,13 @@ def candidatos(cal, earn, items, hoy):
 
 
 def resultados(hoy, prueba):
-    try:
-        est = json.load(open(EST_RES))
-    except Exception:
-        est = None
+    est = leer_estado_res()
     cal, earn = leer_calendario()
     cands = candidatos(cal, earn, leer_actuales(), hoy)
     if est is None and not prueba:
         # primera vez: lo que ya había no se manda (solo lo que salga a partir de ahora)
         est = {'enviados': [c[0] for c in cands]}
-        json.dump(est, open(EST_RES, 'w'), ensure_ascii=False, indent=1)
+        guardar_estado_res(est)
         print('Estado creado con %d resultados ya existentes (no se mandan).' % len(cands))
         return
     est = est or {'enviados': []}
@@ -704,7 +767,7 @@ def resultados(hoy, prueba):
     if not prueba and n:
         est['enviados'] = est['enviados'][-400:]
         est['ids'] = {k: v for k, v in est.get('ids', {}).items() if k in est['enviados']}
-        json.dump(est, open(EST_RES, 'w'), ensure_ascii=False, indent=1)
+        guardar_estado_res(est)
     print('Resultados enviados:', n)
 
 
@@ -712,10 +775,7 @@ def corregir(lista, hoy):
     """Rehace avisos ya publicados con el formato actual: lista «clave=número;clave=número».
     Antes de tocar un mensaje comprueba que es ese aviso (su pie de texto antiguo tiene que coincidir: Telegram
     contesta «message is not modified»). Luego cambia la imagen por la tarjeta nueva y quita el texto."""
-    try:
-        est = json.load(open(EST_RES))
-    except Exception:
-        est = {'enviados': []}
+    est = leer_estado_res() or {'enviados': []}
     cal, earn = leer_calendario()
     cands = {c[0]: c for c in candidatos(cal, earn, leer_actuales(), hoy)}
     for par in [x for x in lista.split(';') if x.strip()]:
@@ -725,11 +785,14 @@ def corregir(lista, hoy):
             print('No encuentro el aviso', clave); continue
         _, tipo, e, real, res, sube = cands[clave]
         im, txt = tarjeta_dato(e, real, res, sube) if tipo == 'dato' else tarjeta_empresa(e, real, res)
-        try:
+        if est.get('ids', {}).get(clave) == mid:
+            pass        # lo mandó el bot ya sin texto y apuntó su número: es ese mensaje
+        else:
+          try:
             api('editMessageCaption', {'chat_id': CHAT, 'message_id': mid, 'caption': txt[:1024], 'parse_mode': 'HTML'})
             print('ATENCIÓN: el mensaje %d no tenía el texto de %s (lo he cambiado); paro.' % (mid, clave))
             break
-        except Exception as ex:
+          except Exception as ex:
             if 'not modified' not in str(ex):
                 print('El mensaje %d no es el aviso %s (%s); no lo toco.' % (mid, clave, str(ex)[:120])); continue
         buf = io.BytesIO(); im.save(buf, 'PNG', optimize=True)
@@ -750,7 +813,7 @@ def corregir(lista, hoy):
         if clave not in est['enviados']:
             est['enviados'].append(clave)
         time.sleep(1.2)
-    json.dump(est, open(EST_RES, 'w'), ensure_ascii=False, indent=1)
+    guardar_estado_res(est)
 
 
 def main():
