@@ -739,6 +739,102 @@ def calc_gas(ev, d):
     return '%s%d Bcf' % ('+' if r[0] >= 0 else '−', round(abs(r[0]))), False
 
 
+# ---------- Fuentes oficiales gratuitas añadidas el 11-12-2026 ----------
+def _signo(x, dec=1):
+    return ('+' if x >= 0 else '−') + es_num(abs(x), dec)
+
+
+def ine_serie(cod, n=3):
+    """[(año, periodo, valor)] de una serie del INE (API JSON, sin clave)."""
+    req = urllib.request.Request('https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/%s?nult=%d' % (cod, n),
+                                 headers={'User-Agent': 'cdb-actuales (cursillodebolsillo.com)'})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        j = json.loads(r.read().decode('utf-8'))
+    return [(d['Anyo'], d['FK_Periodo'], d['Valor']) for d in j.get('Data', []) if d.get('Valor') is not None]
+
+
+def ine_mes(cod, y, m):
+    return next((v for a, p, v in ine_serie(cod) if a == y and p == m), None)
+
+
+def calc_ipc_final_espana(ev, d):
+    m, y = mes_esperado(ev, d)
+    mm_, aa_, sub = ine_mes('IPC290752', y, m), ine_mes('IPC290750', y, m), ine_mes('IPC292510', y, m)
+    if mm_ is None or aa_ is None:
+        return None
+    act = 'IPC %s m/m · %s a/a' % (pct(mm_), pct(aa_, False).replace('+', ''))
+    if sub is not None:
+        act += '\nSubyacente %s a/a' % pct(sub, False).replace('+', '')
+    return act, False
+
+
+def calc_epa(ev, d):
+    q, y = trimestre_publicado(ev, d)
+    # el INE numera los trimestres como periodos 19-22
+    v = next((v for a, p, v in ine_serie('EPA423474', 3) if a == y and p == 18 + q), None)
+    return ('Paro %s%%' % es_num(v, 2), False) if v is not None else None
+
+
+def calc_ip_zona_euro(ev, d):
+    m, y = mes_esperado(ev, d, retraso_dias_corte=0)
+    k = '%d-%02d' % (y, m)
+    base = {'geo': 'EA20', 'nace_r2': 'B-D', 'sinceTimePeriod': '%d-01' % (y - 1)}
+    mm_ = eurostat_serie('sts_inpr_m', dict(base, s_adj='SCA', unit='PCH_PRE')).get(k)
+    aa_ = eurostat_serie('sts_inpr_m', dict(base, s_adj='CA', unit='PCH_SM')).get(k)
+    if mm_ is None:
+        return None
+    act = pct(mm_) + ' m/m'
+    if aa_ is not None:
+        act += ' · ' + pct(aa_) + ' a/a'
+    return act, True
+
+
+def calc_minoristas_canada(ev, d):
+    m, y = mes_esperado(ev, d, retraso_dias_corte=0)
+    j = http_json('https://www150.statcan.gc.ca/t1/wds/rest/getDataFromCubePidCoordAndLatestNPeriods',
+                  json.dumps([{'productId': 20100056, 'coordinate': '1.1.1.2.0.0.0.0.0.0', 'latestN': 4}]).encode())
+    s = {p['refPer'][:7]: float(p['value']) for p in j[0]['object']['vectorDataPoint'] if p.get('value') is not None}
+    k = '%d-%02d' % (y, m)
+    if k not in s or _mes_ant(k) not in s:
+        return None
+    return pct((s[k] / s[_mes_ant(k)] - 1) * 100) + ' m/m', True
+
+
+def calc_duraderos(month, year, d):
+    y = anio_de_mes(month, d)
+    a, b = obs_mes('DGORDER', month, y), obs_mes('ADXTNO', month, y)
+    if not a or not a[1]:
+        return None
+    act = pct((a[0] / a[1] - 1) * 100) + ' m/m'
+    if b and b[1]:
+        act += '\nSin transporte %s m/m' % pct((b[0] / b[1] - 1) * 100)
+    return act, True
+
+
+def calc_fed_regional(series):
+    """Empire State (Nueva York) y Fed de Filadelfia: índice de condiciones generales (FRED, el mismo día)."""
+    def f(ev, d):
+        m = month_in(ev) or d.month
+        o = fred_obs(series, 3)
+        if not o or int(o[0][0][5:7]) != m or int(o[0][0][:4]) != anio_de_mes(m, d):
+            return None
+        return _signo(o[0][1]), True
+    return f
+
+
+def calc_banco_canada(ev, d):
+    """Tipo oficial del Banco de Canadá (API Valet, sin clave): solo vale si ya hay dato con la fecha de la decisión."""
+    j = http_json('https://www.bankofcanada.ca/valet/observations/V39079/json?recent=10')
+    obs = [(o['d'], float(o['V39079']['v'])) for o in j.get('observations', []) if o.get('V39079', {}).get('v')]
+    hoy = next((v for f, v in obs if f == d.isoformat()), None)
+    antes = [v for f, v in obs if f < d.isoformat()]
+    if hoy is None or not antes:
+        return None
+    cambio = round((hoy - antes[-1]) * 100)
+    act = es_num(hoy, 2) + '%' + (' (%s%d pb)' % ('+' if cambio > 0 else '−', abs(cambio)) if cambio else '')
+    return act, None
+
+
 def gate():
     """Código 0 solo si hoy hay subasta de letras de EE. UU. o decisión de la Fed en el calendario."""
     html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
@@ -794,6 +890,15 @@ HANDLERS = [
     ('PIB del Reino Unido', calc_pib_uk, 'ev', 0.05),
     ('Ventas minoristas del Reino Unido', calc_minoristas_uk, 'ev', 0.05),
     ('Empleo de Australia', calc_empleo_australia, 'ev', 0.5),
+    # Fuentes oficiales gratuitas, 11-12-2026: INE (España), Eurostat, Statistics Canada, FRED, Banco de Canadá.
+    ('IPC final de España', calc_ipc_final_espana, 'ev', 0.05),
+    ('EPA, paro', calc_epa, 'ev', 0.05),
+    ('Producción industrial de la zona euro', calc_ip_zona_euro, 'ev', 0.05),
+    ('Ventas minoristas de Canadá', calc_minoristas_canada, 'ev', 0.05),
+    ('Pedidos de bienes duraderos de EE. UU.', calc_duraderos, True, 0.05),
+    ('Empire State', calc_fed_regional('GACDISA066MSFRBNY'), 'ev', 0.5),
+    ('Fed de Filadelfia', calc_fed_regional('GACDFSA066MSFRBPHI'), 'ev', 0.5),
+    ('Decisión de tipos del Banco de Canadá', calc_banco_canada, 'ev', 0.0),
 ]
 
 
