@@ -8,8 +8,9 @@ on:
     - cron: '22,52 8-19 * * 1-5'
     # Barrido de recogida (por si alguna franja se retrasó): dos veces al día.
     # GitHub se salta casi todas estas ejecuciones (el 10/12 no hizo ninguna en horario de mercado), así que el
-    # reloj de verdad será el Worker de Cloudflare «cdb-reloj», que lanza este workflow en modo franja 1, 5 y 15
-    # minutos después de cada hora con datos del Calendario. Estos cron se quedan de reserva.
+    # reloj de verdad es el workflow «Reloj» (scripts/reloj.py), siempre en marcha, que lanza este workflow en modo
+    # franja 1, 5 y 15 minutos después de cada hora con datos del Calendario y dos barridos al día.
+    # Estos cron se quedan de reserva.
     - cron: '5 7,21 * * 1-5'
   workflow_dispatch:
     inputs:
