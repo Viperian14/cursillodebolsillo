@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:57:07Z",
+ "updated": "2026-12-11T08:41:54Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -392,6 +392,13 @@
    "act": "5,3%",
    "res": "",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-11",
+   "match": "PIB del Reino Unido, octubre",
+   "act": "Octubre +0,0% m/m",
+   "res": "",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -405,7 +412,8 @@
    "2026-12-09|Adobe",
    "2026-12-09|Broadcom",
    "2026-12-10|Almacenamientos de gas natural de la EIA",
-   "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)"
+   "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)",
+   "2026-12-11|PIB del Reino Unido, octubre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -413,7 +421,8 @@
    "2026-12-09|Adobe": 9,
    "2026-12-09|Broadcom": 10,
    "2026-12-10|Almacenamientos de gas natural de la EIA": 13,
-   "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)": 14
+   "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)": 14,
+   "2026-12-11|PIB del Reino Unido, octubre": 15
   }
  }
 }
