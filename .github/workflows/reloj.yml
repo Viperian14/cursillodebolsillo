@@ -1,0 +1,36 @@
+name: Reloj
+
+# Reloj de los bots: GitHub se salta casi todas las ejecuciones programadas (el 10/12 no hizo ninguna de
+# «Datos reales del calendario» en horario de mercado), así que este trabajo se queda en marcha y lanza a su hora:
+# la lectura de datos 1, 5 y 15 min después de cada hora con datos del Calendario, la agenda de las 09:00 y dos
+# barridos al día (scripts/reloj.py). A las 5 h 40 min lanza su relevo y termina (GitHub corta a las 6 h).
+# El cron de abajo solo lo vuelve a arrancar si la cadena se rompe; si ya hay uno en marcha, espera en cola.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: reloj
+  cancel-in-progress: false
+
+jobs:
+  reloj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pillow
+      - name: Reloj en marcha
+        env:
+          # token del usuario (Actions: lectura y escritura); si faltara, el del propio workflow
+          GH_TOKEN: ${{ secrets.RELOJ_GITHUB_TOKEN || github.token }}
+        run: python3 scripts/reloj.py
