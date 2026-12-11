@@ -4,31 +4,33 @@ import actualizar_actuales as aa
 UA = {'User-Agent': 'cdb-actuales (cursillodebolsillo.com)'}
 def get(url):
     req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=60) as r:
+    with urllib.request.urlopen(req, timeout=90) as r:
         return r.read().decode('utf-8', 'ignore')
 def prueba(nombre, fn):
     try:
-        print('==', nombre, '→', str(fn())[:700])
+        print('==', nombre, '→', str(fn())[:1500])
     except Exception as ex:
         print('==', nombre, 'ERROR', repr(ex)[:300])
-# Eurostat
-prueba('EUROSTAT IP m/m', lambda: list(aa.eurostat_serie('sts_inpr_m', {'geo': 'EA20', 'nace_r2': 'B-D', 's_adj': 'SCA', 'unit': 'PCH_PRE', 'sinceTimePeriod': '2026-06'}).items()))
-prueba('EUROSTAT IP a/a', lambda: list(aa.eurostat_serie('sts_inpr_m', {'geo': 'EA20', 'nace_r2': 'B-D', 's_adj': 'CA', 'unit': 'PCH_SM', 'sinceTimePeriod': '2026-06'}).items()))
-prueba('EUROSTAT ESI', lambda: list(aa.eurostat_serie('ei_bssi_m_r2', {'geo': 'EA20', 'indic': 'BS-ESI-I', 's_adj': 'SA', 'sinceTimePeriod': '2026-06'}).items()))
-prueba('EUROSTAT conf consumidor', lambda: list(aa.eurostat_serie('ei_bsco_m', {'geo': 'EA20', 'indic': 'BS-CSMCI', 's_adj': 'SA', 'unit': 'BAL', 'sinceTimePeriod': '2026-06'}).items()))
-# FRED
-for s in ['DGORDER', 'ADXTNO', 'GACDINA066MSFRBNY', 'GACDFSA066MSFRBPHI', 'UMCSENT']:
-    prueba('FRED ' + s, lambda s=s: aa.fred_obs(s, 3))
-# StatCan
-prueba('STATCAN retail 52367097', lambda: aa.statcan([52367097], 4))
-# INE
-prueba('INE IPC251856', lambda: get('https://servicios.ine.es/wstempus/js/ES/DATOS_SERIE/IPC251856?nult=2')[:500])
-prueba('INE tablas IPC', lambda: [(t['Id'], t['Nombre']) for t in json.loads(get('https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IPC')) if re.search('adelantad|general|subyacente|ECOICOP', t['Nombre'], re.I)][:25])
-prueba('INE operaciones', lambda: [(o['Id'], o['Codigo'], o['Nombre']) for o in json.loads(get('https://servicios.ine.es/wstempus/js/ES/OPERACIONES_DISPONIBLES')) if re.search('adelantad|Población Activa|Comercio al por menor|Precios de Consumo', o['Nombre'], re.I)])
-# Bancos centrales
-prueba('BOE IADB', lambda: get('https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&SeriesCodes=IUDBEDR,LPMVTVX,LPMVTVJ&UsingCodes=Y&CSVF=TN&Datefrom=01/Sep/2026&Dateto=now')[-600:])
-prueba('BOE RSS', lambda: re.findall(r'<title>([^<]*)</title>', get('https://www.bankofengland.co.uk/rss/news'))[:12])
-prueba('BOC RSS', lambda: re.findall(r'<title>([^<]*)</title>', get('https://www.bankofcanada.ca/content_type/press-releases/feed/'))[:10])
-prueba('BOC Valet', lambda: get('https://www.bankofcanada.ca/valet/observations/V39079/json?recent=3')[-300:])
-prueba('BCE RSS', lambda: re.findall(r'<title>([^<]*)</title>', get('https://www.ecb.europa.eu/rss/press.html'))[:12])
-prueba('BCE datos DFR', lambda: get('https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR.LEV?lastNObservations=2&format=csvdata')[-400:])
+def ine_series_tabla(t, pat):
+    out = []
+    for s in json.loads(get('https://servicios.ine.es/wstempus/js/ES/SERIES_TABLA/%d' % t)):
+        if re.search(pat, s['Nombre'], re.I):
+            out.append((s['COD'], s['Nombre']))
+    return out
+prueba('INE 76134 tasas general', lambda: ine_series_tabla(76134, r'^Nacional'))
+prueba('INE subyacente', lambda: [(t['Id'], t['Nombre']) for t in json.loads(get('https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IPC')) if re.search('subyacente|especiales', t['Nombre'], re.I)])
+prueba('INE IPCA tablas', lambda: [(t['Id'], t['Nombre']) for t in json.loads(get('https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/IPCA'))][:8])
+prueba('INE EPA tablas paro', lambda: [(t['Id'], t['Nombre']) for t in json.loads(get('https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/EPA')) if re.search(r'^Tasas de paro', t['Nombre'], re.I)][:8])
+prueba('INE ICM tablas', lambda: [(t['Id'], t['Nombre']) for t in json.loads(get('https://servicios.ine.es/wstempus/js/ES/TABLAS_OPERACION/ICM'))][:12])
+prueba('FRED search empire', lambda: [(s['id'], s['title'][:70], s['last_updated']) for s in aa.http_json('https://api.stlouisfed.org/fred/series/search?' + urllib.parse.urlencode({'search_text': 'empire state manufacturing general business conditions', 'api_key': aa.FRED_KEY, 'file_type': 'json', 'limit': 6}))['seriess']])
+prueba('FRED last_updated Philly', lambda: [(s['id'], s['last_updated']) for s in aa.http_json('https://api.stlouisfed.org/fred/series?' + urllib.parse.urlencode({'series_id': 'GACDFSA066MSFRBPHI', 'api_key': aa.FRED_KEY, 'file_type': 'json'}))['seriess']])
+prueba('FRED last_updated DGORDER', lambda: [(s['id'], s['last_updated']) for s in aa.http_json('https://api.stlouisfed.org/fred/series?' + urllib.parse.urlencode({'series_id': 'DGORDER', 'api_key': aa.FRED_KEY, 'file_type': 'json'}))['seriess']])
+def statcan_meta():
+    j = aa.http_json('https://www150.statcan.gc.ca/t1/wds/rest/getCubeMetadata', json.dumps([{'productId': 20100056}]).encode())
+    o = j[0]['object']
+    return [(d['dimensionNameEn'], [(m['memberId'], m['memberNameEn']) for m in d['member']][:6]) for d in o['dimension']]
+prueba('STATCAN 20100056 meta', statcan_meta)
+prueba('EUROSTAT ESI dims', lambda: (lambda j: {k: list(v['category']['index'])[:12] for k, v in j['dimension'].items() if k != 'time'})(aa.http_json('https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/ei_bssi_m_r2?format=JSON&lang=EN&geo=EA20&sinceTimePeriod=2026-10')))
+prueba('BOE IADB fechas', lambda: get('https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&SeriesCodes=IUDBEDR&UsingCodes=Y&CSVF=TN&Datefrom=01/Dec/2026&Dateto=now')[-300:])
+prueba('BOE hipotecas', lambda: get('https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&SeriesCodes=LPMVTVX,LPMVTVJ&UsingCodes=Y&CSVF=TN&Datefrom=01/Jun/2026&Dateto=now')[-400:])
+prueba('BOC valet', lambda: json.loads(get('https://www.bankofcanada.ca/valet/observations/V39079/json?recent=3'))['observations'])
