@@ -33,4 +33,6 @@ jobs:
         env:
           # token del usuario (Actions: lectura y escritura); si faltara, el del propio workflow
           GH_TOKEN: ${{ secrets.RELOJ_GITHUB_TOKEN || github.token }}
+          # para leer los datos que el administrador manda al bot en privado (/dato)
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
         run: python3 scripts/reloj.py

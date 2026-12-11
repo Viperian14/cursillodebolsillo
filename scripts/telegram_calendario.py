@@ -150,6 +150,8 @@ def importante(e):
     if e.get('k') == 'auction' or re.search(r'Subasta|Letras del Tesoro', e.get('ev', '')):
         return True     # bonos y letras del Tesoro de EE. UU.: siempre (lo pidió el usuario)
     ev = e.get('ev', '')
+    if 'Baker Hughes' in ev:
+        return True     # recuento de plataformas: lo pidió el usuario (se escribe a mano por Telegram)
     return bool(CHARLA.search(ev) and BANCOS.search(ev))
 
 
