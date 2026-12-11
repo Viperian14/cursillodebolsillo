@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "CdB bot"
           git config user.email "actions@users.noreply.github.com"
-          git add telegram_resultados.json
+          git add actuales.json
           if ! git diff --cached --quiet; then
             git commit -q -m "Telegram: avisos corregidos"
             git pull -q --rebase origin main || true

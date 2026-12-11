@@ -899,6 +899,9 @@ TZ_ES = ZoneInfo('Europe/Madrid')
 DEMORA_MIN = 3        # se empieza a buscar el dato 3 minutos después de la hora del evento
 VENTANA_MIN = 20      # y se sigue intentando hasta 20 minutos después
 ANTELACION_MIN = 12   # el trabajo arranca como mucho 12 minutos antes (el reloj de GitHub se retrasa a veces)
+# --una-vez (lo usa el reloj de Cloudflare, que lanza una lectura 1, 5 y 15 minutos después de cada hora con datos):
+# una sola pasada, sin esperar dentro de GitHub; si el dato aún no está, lo recoge la lectura siguiente.
+UNA_VEZ = '--una-vez' in sys.argv
 
 
 def hora_evento(e):
@@ -957,6 +960,13 @@ def cargar_actuales():
 
 
 def guardar_actuales(path, cur):
+    # la clave «telegram» (avisos ya mandados) la escribe telegram_calendario.py: se conserva la del disco
+    try:
+        disco = json.load(open(path, encoding='utf-8'))
+        if 'telegram' in disco:
+            cur['telegram'] = disco['telegram']
+    except Exception:
+        pass
     cur['updated'] = dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(cur, f, ensure_ascii=False, indent=1)
@@ -1011,7 +1021,7 @@ def ventana():
             return
         nuevos = 0
         for e, t in debidos:
-            if ahora < t + dt.timedelta(minutes=DEMORA_MIN):
+            if ahora < t + dt.timedelta(minutes=0 if UNA_VEZ else DEMORA_MIN):
                 continue                     # aún no ha salido
             reciente = ahora <= t + dt.timedelta(minutes=VENTANA_MIN)
             clave = (e['d'], e['ev'])
@@ -1026,7 +1036,12 @@ def ventana():
                 print('NUEVO:', json.dumps(item, ensure_ascii=False))
         if nuevos:
             subir()
+            if UNA_VEZ:
+                return
             continue            # recalcula qué falta
+        if UNA_VEZ:
+            print('Lectura hecha; lo que falte lo recoge la lectura siguiente.')
+            return
         # ¿Merece la pena esperar? Solo si hay algo que sale en breve o acaba de salir.
         espera = [1 for e, t in debidos if ahora <= t + dt.timedelta(minutes=VENTANA_MIN)]
         if not espera:

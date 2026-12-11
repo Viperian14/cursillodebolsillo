@@ -3,16 +3,22 @@ name: Datos reales del calendario
 on:
   schedule:
     # Franjas: cada media hora (minutos 22 y 52, de 08:22 a 19:52 UTC). En la práctica GitHub retrasa o se salta
-    # muchas y solo corre ≈1 vez por hora a minutos variables, así que cada ejecución recoge además todo lo que ya
-    # salió y sigue sin dato (últimos 3 días). Si hay un dato a punto de salir (12 min antes) o recién salido
-    # (20 min después), espera y reintenta cada 45 s.
+    # muchas, así que cada ejecución recoge además todo lo que ya salió y sigue sin dato (últimos 3 días).
+    # Una sola lectura por ejecución (--una-vez): no se queda esperando dentro de GitHub.
     - cron: '22,52 8-19 * * 1-5'
     # Barrido de recogida (por si alguna franja se retrasó): dos veces al día.
+    # GitHub se salta casi todas estas ejecuciones (el 10/12 no hizo ninguna en horario de mercado), así que el
+    # reloj de verdad será el Worker de Cloudflare «cdb-reloj», que lanza este workflow en modo franja 1, 5 y 15
+    # minutos después de cada hora con datos del Calendario. Estos cron se quedan de reserva.
     - cron: '5 7,21 * * 1-5'
   workflow_dispatch:
     inputs:
       sonda:
         description: 'Modo de prueba: lee los últimos datos y los guarda en sonda.json'
+        type: boolean
+        default: false
+      ventana:
+        description: 'Modo franja: una lectura de lo que ya ha salido, sin esperar. Lo usa el reloj de Cloudflare.'
         type: boolean
         default: false
 
@@ -43,13 +49,14 @@ jobs:
           ALPHAVANTAGE_KEY: ${{ secrets.ALPHAVANTAGE_KEY }}
           EVENTO: ${{ github.event.schedule }}
           SONDA: ${{ inputs.sonda }}
+          VENTANA: ${{ inputs.ventana }}
         run: |
           if [ "$SONDA" = "true" ]; then
             python scripts/actualizar_actuales.py --sonda || true
             python scripts/sonda_fuentes.py || true
-            bash scripts/guardar.sh
-          elif [ "$EVENTO" = "22,52 8-19 * * 1-5" ]; then
-            python scripts/actualizar_actuales.py --ventana || true
+            bash scripts/guardar.sh actuales.json sonda.json sonda_fuentes.json sonda_investing.html sonda_ff.html
+          elif [ "$EVENTO" = "22,52 8-19 * * 1-5" ] || [ "$VENTANA" = "true" ]; then
+            python scripts/actualizar_actuales.py --ventana --una-vez || true
             python scripts/telegram_calendario.py resultados || true
             bash scripts/guardar.sh
           else
