@@ -1,0 +1,14 @@
+name: Prueba de fuentes (temporal)
+on:
+  push:
+    branches: [prueba-fuentes]
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 prueba/sondeo.py
+        env:
+          FRED_KEY: ${{ secrets.FRED_KEY }}
