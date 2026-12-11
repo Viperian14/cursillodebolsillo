@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:41:54Z",
+ "updated": "2026-12-11T18:01:17Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -399,6 +399,13 @@
    "act": "Octubre +0,0% m/m",
    "res": "",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-09",
+   "match": "Decisión de tipos del Banco de Canadá",
+   "act": "2,75% (+25 pb)",
+   "res": "",
+   "dir": ""
   }
  ],
  "telegram": {
@@ -413,7 +420,8 @@
    "2026-12-09|Broadcom",
    "2026-12-10|Almacenamientos de gas natural de la EIA",
    "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)",
-   "2026-12-11|PIB del Reino Unido, octubre"
+   "2026-12-11|PIB del Reino Unido, octubre",
+   "2026-12-09|Decisión de tipos del Banco de Canadá"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -422,7 +430,8 @@
    "2026-12-09|Broadcom": 10,
    "2026-12-10|Almacenamientos de gas natural de la EIA": 13,
    "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)": 14,
-   "2026-12-11|PIB del Reino Unido, octubre": 15
+   "2026-12-11|PIB del Reino Unido, octubre": 15,
+   "2026-12-09|Decisión de tipos del Banco de Canadá": 17
   }
  }
 }
