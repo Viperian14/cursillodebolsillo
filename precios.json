@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T08:34:24+00:00",
+ "actualizado": "2026-12-12T11:21:51+00:00",
  "fx": {
   "fecha": "2026-12-12",
   "usd_por": {
@@ -9581,12 +9581,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 191.2,
-   "cierre": 193.6,
-   "cierre_anterior": 191.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 208.3513,
-   "precio_eur": 193.6
+   "apertura": 189.9,
+   "cierre": 190.3,
+   "cierre_anterior": 193.6,
+   "fecha": "2026-12-11",
+   "precio_usd": 204.7998,
+   "precio_eur": 190.3
   },
   {
    "indice": "IBEX 35",
@@ -9600,12 +9600,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 19.97,
-   "cierre": 20.16,
-   "cierre_anterior": 19.87,
-   "fecha": "2026-12-10",
-   "precio_usd": 21.6961,
-   "precio_eur": 20.16
+   "apertura": 19.57,
+   "cierre": 19.99,
+   "cierre_anterior": 20.16,
+   "fecha": "2026-12-11",
+   "precio_usd": 21.5131,
+   "precio_eur": 19.99
   },
   {
    "indice": "IBEX 35",
@@ -9619,12 +9619,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 14.47,
-   "cierre": 14.27,
-   "cierre_anterior": 14.51,
-   "fecha": "2026-12-10",
-   "precio_usd": 15.3573,
-   "precio_eur": 14.27
+   "apertura": 13.9,
+   "cierre": 14.03,
+   "cierre_anterior": 14.27,
+   "fecha": "2026-12-11",
+   "precio_usd": 15.099,
+   "precio_eur": 14.03
   },
   {
    "indice": "IBEX 35",
@@ -9638,12 +9638,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 85.3,
-   "cierre": 85.7,
-   "cierre_anterior": 85.05,
-   "fecha": "2026-12-10",
-   "precio_usd": 92.2299,
-   "precio_eur": 85.7
+   "apertura": 83.6,
+   "cierre": 84.75,
+   "cierre_anterior": 85.7,
+   "fecha": "2026-12-11",
+   "precio_usd": 91.2075,
+   "precio_eur": 84.75
   },
   {
    "indice": "IBEX 35",
@@ -9657,12 +9657,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 28.58,
-   "cierre": 28.76,
+   "apertura": 28.12,
+   "cierre": 28.62,
    "cierre_anterior": 28.76,
-   "fecha": "2026-12-10",
-   "precio_usd": 30.9514,
-   "precio_eur": 28.76
+   "fecha": "2026-12-11",
+   "precio_usd": 30.8007,
+   "precio_eur": 28.62
   },
   {
    "indice": "IBEX 35",
@@ -9676,12 +9676,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 63.9,
-   "cierre": 62.14,
-   "cierre_anterior": 64.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 66.8747,
-   "precio_eur": 62.14
+   "apertura": 61.66,
+   "cierre": 62.02,
+   "cierre_anterior": 62.14,
+   "fecha": "2026-12-11",
+   "precio_usd": 66.7456,
+   "precio_eur": 62.02
   },
   {
    "indice": "IBEX 35",
@@ -9695,12 +9695,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 57.88,
-   "cierre": 56.24,
-   "cierre_anterior": 57.92,
-   "fecha": "2026-12-10",
-   "precio_usd": 60.5252,
-   "precio_eur": 56.24
+   "apertura": 54.5,
+   "cierre": 55.1,
+   "cierre_anterior": 56.24,
+   "fecha": "2026-12-11",
+   "precio_usd": 59.2983,
+   "precio_eur": 55.1
   },
   {
    "indice": "IBEX 35",
@@ -9714,12 +9714,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 3.541,
-   "cierre": 3.498,
-   "cierre_anterior": 3.551,
-   "fecha": "2026-12-10",
-   "precio_usd": 3.7645,
-   "precio_eur": 3.498
+   "apertura": 3.417,
+   "cierre": 3.388,
+   "cierre_anterior": 3.498,
+   "fecha": "2026-12-11",
+   "precio_usd": 3.6461,
+   "precio_eur": 3.388
   },
   {
    "indice": "IBEX 35",
@@ -9752,12 +9752,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 13.45,
-   "cierre": 13.35,
-   "cierre_anterior": 13.555,
-   "fecha": "2026-12-10",
-   "precio_usd": 14.3672,
-   "precio_eur": 13.35
+   "apertura": 13.055,
+   "cierre": 13.085,
+   "cierre_anterior": 13.35,
+   "fecha": "2026-12-11",
+   "precio_usd": 14.082,
+   "precio_eur": 13.085
   },
   {
    "indice": "IBEX 35",
@@ -9790,12 +9790,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 11.2,
-   "cierre": 11.065,
-   "cierre_anterior": 11.29,
-   "fecha": "2026-12-10",
-   "precio_usd": 11.9081,
-   "precio_eur": 11.065
+   "apertura": 10.85,
+   "cierre": 10.875,
+   "cierre_anterior": 11.065,
+   "fecha": "2026-12-11",
+   "precio_usd": 11.7036,
+   "precio_eur": 10.875
   },
   {
    "indice": "IBEX 35",
@@ -9809,12 +9809,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 25.5,
-   "cierre": 25.02,
-   "cierre_anterior": 25.45,
-   "fecha": "2026-12-10",
-   "precio_usd": 26.9264,
-   "precio_eur": 25.02
+   "apertura": 24.99,
+   "cierre": 25.71,
+   "cierre_anterior": 25.02,
+   "fecha": "2026-12-11",
+   "precio_usd": 27.669,
+   "precio_eur": 25.71
   },
   {
    "indice": "IBEX 35",
@@ -9828,12 +9828,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 4.96,
-   "cierre": 4.892,
-   "cierre_anterior": 4.946,
-   "fecha": "2026-12-10",
-   "precio_usd": 5.2647,
-   "precio_eur": 4.892
+   "apertura": 4.88,
+   "cierre": 4.97,
+   "cierre_anterior": 4.892,
+   "fecha": "2026-12-11",
+   "precio_usd": 5.3487,
+   "precio_eur": 4.97
   },
   {
    "indice": "IBEX 35",
@@ -9866,12 +9866,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 43.69,
-   "cierre": 43.72,
-   "cierre_anterior": 44.34,
-   "fecha": "2026-12-10",
-   "precio_usd": 47.0512,
-   "precio_eur": 43.72
+   "apertura": 43.29,
+   "cierre": 43.22,
+   "cierre_anterior": 43.72,
+   "fecha": "2026-12-11",
+   "precio_usd": 46.5131,
+   "precio_eur": 43.22
   },
   {
    "indice": "IBEX 35",
@@ -9885,12 +9885,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 56.52,
-   "cierre": 56.24,
-   "cierre_anterior": 56.6,
-   "fecha": "2026-12-10",
-   "precio_usd": 60.5252,
-   "precio_eur": 56.24
+   "apertura": 55.6,
+   "cierre": 56.72,
+   "cierre_anterior": 56.24,
+   "fecha": "2026-12-11",
+   "precio_usd": 61.0418,
+   "precio_eur": 56.72
   },
   {
    "indice": "IBEX 35",
@@ -9904,12 +9904,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 18.38,
-   "cierre": 18.16,
-   "cierre_anterior": 18.42,
-   "fecha": "2026-12-10",
-   "precio_usd": 19.5437,
-   "precio_eur": 18.16
+   "apertura": 17.97,
+   "cierre": 18.51,
+   "cierre_anterior": 18.16,
+   "fecha": "2026-12-11",
+   "precio_usd": 19.9204,
+   "precio_eur": 18.51
   },
   {
    "indice": "IBEX 35",
@@ -9923,12 +9923,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 9.52,
-   "cierre": 9.36,
-   "cierre_anterior": 9.526,
-   "fecha": "2026-12-10",
-   "precio_usd": 10.0732,
-   "precio_eur": 9.36
+   "apertura": 9.28,
+   "cierre": 9.242,
+   "cierre_anterior": 9.36,
+   "fecha": "2026-12-11",
+   "precio_usd": 9.9462,
+   "precio_eur": 9.242
   },
   {
    "indice": "IBEX 35",
@@ -9942,12 +9942,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 5.498,
-   "cierre": 5.46,
-   "cierre_anterior": 5.468,
-   "fecha": "2026-12-10",
-   "precio_usd": 5.876,
-   "precio_eur": 5.46
+   "apertura": 5.402,
+   "cierre": 5.626,
+   "cierre_anterior": 5.46,
+   "fecha": "2026-12-11",
+   "precio_usd": 6.0547,
+   "precio_eur": 5.626
   },
   {
    "indice": "IBEX 35",
@@ -9980,12 +9980,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 60.2,
-   "cierre": 58.74,
-   "cierre_anterior": 59.78,
-   "fecha": "2026-12-10",
-   "precio_usd": 63.2157,
-   "precio_eur": 58.74
+   "apertura": 58.24,
+   "cierre": 58.64,
+   "cierre_anterior": 58.74,
+   "fecha": "2026-12-11",
+   "precio_usd": 63.108,
+   "precio_eur": 58.64
   },
   {
    "indice": "IBEX 35",
@@ -9999,12 +9999,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 68.3,
-   "cierre": 67.92,
-   "cierre_anterior": 68.34,
-   "fecha": "2026-12-10",
-   "precio_usd": 73.0951,
-   "precio_eur": 67.92
+   "apertura": 66.76,
+   "cierre": 67.38,
+   "cierre_anterior": 67.92,
+   "fecha": "2026-12-11",
+   "precio_usd": 72.514,
+   "precio_eur": 67.38
   },
   {
    "indice": "IBEX 35",
@@ -10018,12 +10018,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 40.4,
-   "cierre": 40.78,
-   "cierre_anterior": 40.5,
-   "fecha": "2026-12-10",
-   "precio_usd": 43.8872,
-   "precio_eur": 40.78
+   "apertura": 40.66,
+   "cierre": 40.74,
+   "cierre_anterior": 40.78,
+   "fecha": "2026-12-11",
+   "precio_usd": 43.8442,
+   "precio_eur": 40.74
   },
   {
    "indice": "IBEX 35",
@@ -10075,12 +10075,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 32.04,
-   "cierre": 32.3,
-   "cierre_anterior": 32.06,
-   "fecha": "2026-12-10",
-   "precio_usd": 34.7611,
-   "precio_eur": 32.3
+   "apertura": 32.06,
+   "cierre": 31.5,
+   "cierre_anterior": 32.3,
+   "fecha": "2026-12-11",
+   "precio_usd": 33.9001,
+   "precio_eur": 31.5
   },
   {
    "indice": "IBEX 35",
@@ -10094,12 +10094,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 23.0,
-   "cierre": 22.3,
-   "cierre_anterior": 22.82,
-   "fecha": "2026-12-10",
-   "precio_usd": 23.9991,
-   "precio_eur": 22.3
+   "apertura": 22.14,
+   "cierre": 22.32,
+   "cierre_anterior": 22.3,
+   "fecha": "2026-12-11",
+   "precio_usd": 24.0207,
+   "precio_eur": 22.32
   },
   {
    "indice": "IBEX 35",
@@ -10113,12 +10113,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 16.99,
-   "cierre": 17.0,
-   "cierre_anterior": 16.95,
-   "fecha": "2026-12-10",
-   "precio_usd": 18.2953,
-   "precio_eur": 17.0
+   "apertura": 16.9,
+   "cierre": 17.09,
+   "cierre_anterior": 17.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 18.3922,
+   "precio_eur": 17.09
   },
   {
    "indice": "IBEX 35",
@@ -10151,12 +10151,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 64.0,
-   "cierre": 64.4,
-   "cierre_anterior": 64.7,
-   "fecha": "2026-12-10",
-   "precio_usd": 69.3069,
-   "precio_eur": 64.4
+   "apertura": 63.5,
+   "cierre": 64.3,
+   "cierre_anterior": 64.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 69.1993,
+   "precio_eur": 64.3
   },
   {
    "indice": "IBEX 35",
@@ -10170,12 +10170,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 4.362,
-   "cierre": 4.368,
-   "cierre_anterior": 4.374,
-   "fecha": "2026-12-10",
-   "precio_usd": 4.7008,
-   "precio_eur": 4.368
+   "apertura": 4.3,
+   "cierre": 4.364,
+   "cierre_anterior": 4.368,
+   "fecha": "2026-12-11",
+   "precio_usd": 4.6965,
+   "precio_eur": 4.364
   },
   {
    "indice": "IBEX 35",
@@ -10189,12 +10189,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 13.64,
-   "cierre": 14.31,
-   "cierre_anterior": 13.64,
-   "fecha": "2026-12-10",
-   "precio_usd": 15.4003,
-   "precio_eur": 14.31
+   "apertura": 14.02,
+   "cierre": 13.715,
+   "cierre_anterior": 14.31,
+   "fecha": "2026-12-11",
+   "precio_usd": 14.76,
+   "precio_eur": 13.715
   },
   {
    "indice": "IBEX 35",
@@ -10227,12 +10227,12 @@
     "IBEX 35"
    ],
    "moneda_lista": "EUR",
-   "apertura": 3.286,
-   "cierre": 3.262,
-   "cierre_anterior": 3.3,
-   "fecha": "2026-12-10",
-   "precio_usd": 3.5105,
-   "precio_eur": 3.262
+   "apertura": 3.2,
+   "cierre": 3.18,
+   "cierre_anterior": 3.262,
+   "fecha": "2026-12-11",
+   "precio_usd": 3.4223,
+   "precio_eur": 3.18
   },
   {
    "indice": "CAC 40",
@@ -10246,12 +10246,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 50.72,
-   "cierre": 50.4,
-   "cierre_anterior": 50.68,
-   "fecha": "2026-12-10",
-   "precio_usd": 54.2402,
-   "precio_eur": 50.4
+   "apertura": 49.59,
+   "cierre": 51.7,
+   "cierre_anterior": 50.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 55.6393,
+   "precio_eur": 51.7
   },
   {
    "indice": "CAC 40",
@@ -10265,12 +10265,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 193.0,
-   "cierre": 186.62,
-   "cierre_anterior": 192.96,
-   "fecha": "2026-12-10",
-   "precio_usd": 200.8394,
-   "precio_eur": 186.62
+   "apertura": 185.5,
+   "cierre": 184.84,
+   "cierre_anterior": 186.62,
+   "fecha": "2026-12-11",
+   "precio_usd": 198.9238,
+   "precio_eur": 184.84
   },
   {
    "indice": "CAC 40",
@@ -10284,12 +10284,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 202.0,
-   "cierre": 201.15,
-   "cierre_anterior": 201.7,
-   "fecha": "2026-12-10",
-   "precio_usd": 216.4765,
-   "precio_eur": 201.15
+   "apertura": 196.52,
+   "cierre": 202.6,
+   "cierre_anterior": 201.15,
+   "fecha": "2026-12-11",
+   "precio_usd": 218.037,
+   "precio_eur": 202.6
   },
   {
    "indice": "CAC 40",
@@ -10303,12 +10303,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 47.48,
-   "cierre": 46.9,
-   "cierre_anterior": 47.54,
-   "fecha": "2026-12-10",
-   "precio_usd": 50.4735,
-   "precio_eur": 46.9
+   "apertura": 46.05,
+   "cierre": 46.34,
+   "cierre_anterior": 46.9,
+   "fecha": "2026-12-11",
+   "precio_usd": 49.8709,
+   "precio_eur": 46.34
   },
   {
    "indice": "CAC 40",
@@ -10322,12 +10322,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 94.34,
-   "cierre": 92.97,
-   "cierre_anterior": 94.79,
-   "fecha": "2026-12-10",
-   "precio_usd": 100.0538,
-   "precio_eur": 92.97
+   "apertura": 90.79,
+   "cierre": 91.5,
+   "cierre_anterior": 92.97,
+   "fecha": "2026-12-11",
+   "precio_usd": 98.4718,
+   "precio_eur": 91.5
   },
   {
    "indice": "CAC 40",
@@ -10341,12 +10341,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 45.8,
-   "cierre": 45.45,
-   "cierre_anterior": 45.79,
-   "fecha": "2026-12-10",
-   "precio_usd": 48.913,
-   "precio_eur": 45.45
+   "apertura": 44.77,
+   "cierre": 45.64,
+   "cierre_anterior": 45.45,
+   "fecha": "2026-12-11",
+   "precio_usd": 49.1175,
+   "precio_eur": 45.64
   },
   {
    "indice": "CAC 40",
@@ -10360,12 +10360,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 32.65,
-   "cierre": 32.6,
-   "cierre_anterior": 32.57,
-   "fecha": "2026-12-10",
-   "precio_usd": 35.0839,
-   "precio_eur": 32.6
+   "apertura": 32.37,
+   "cierre": 32.72,
+   "cierre_anterior": 32.6,
+   "fecha": "2026-12-11",
+   "precio_usd": 35.2131,
+   "precio_eur": 32.72
   },
   {
    "indice": "CAC 40",
@@ -10379,12 +10379,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 129.15,
-   "cierre": 125.6,
-   "cierre_anterior": 130.1,
-   "fecha": "2026-12-10",
-   "precio_usd": 135.17,
-   "precio_eur": 125.6
+   "apertura": 124.5,
+   "cierre": 124.95,
+   "cierre_anterior": 125.6,
+   "fecha": "2026-12-11",
+   "precio_usd": 134.4705,
+   "precio_eur": 124.95
   },
   {
    "indice": "CAC 40",
@@ -10398,12 +10398,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 13.73,
-   "cierre": 13.47,
-   "cierre_anterior": 13.72,
-   "fecha": "2026-12-10",
-   "precio_usd": 14.4963,
-   "precio_eur": 13.47
+   "apertura": 13.425,
+   "cierre": 13.55,
+   "cierre_anterior": 13.47,
+   "fecha": "2026-12-11",
+   "precio_usd": 14.5824,
+   "precio_eur": 13.55
   },
   {
    "indice": "CAC 40",
@@ -10417,12 +10417,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 15.76,
-   "cierre": 15.64,
-   "cierre_anterior": 15.835,
-   "fecha": "2026-12-10",
-   "precio_usd": 16.8317,
-   "precio_eur": 15.64
+   "apertura": 15.39,
+   "cierre": 15.49,
+   "cierre_anterior": 15.64,
+   "fecha": "2026-12-11",
+   "precio_usd": 16.6703,
+   "precio_eur": 15.49
   },
   {
    "indice": "CAC 40",
@@ -10436,12 +10436,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 68.68,
-   "cierre": 67.04,
-   "cierre_anterior": 68.34,
-   "fecha": "2026-12-10",
-   "precio_usd": 72.1481,
-   "precio_eur": 67.04
+   "apertura": 67.14,
+   "cierre": 67.9,
+   "cierre_anterior": 67.04,
+   "fecha": "2026-12-11",
+   "precio_usd": 73.0736,
+   "precio_eur": 67.9
   },
   {
    "indice": "CAC 40",
@@ -10455,12 +10455,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 23.43,
-   "cierre": 22.78,
-   "cierre_anterior": 23.53,
-   "fecha": "2026-12-10",
-   "precio_usd": 24.5157,
-   "precio_eur": 22.78
+   "apertura": 22.59,
+   "cierre": 22.52,
+   "cierre_anterior": 22.78,
+   "fecha": "2026-12-11",
+   "precio_usd": 24.2359,
+   "precio_eur": 22.52
   },
   {
    "indice": "CAC 40",
@@ -10474,12 +10474,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 24.9,
-   "cierre": 24.34,
-   "cierre_anterior": 25.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 26.1946,
-   "precio_eur": 24.34
+   "apertura": 24.11,
+   "cierre": 24.24,
+   "cierre_anterior": 24.34,
+   "fecha": "2026-12-11",
+   "precio_usd": 26.087,
+   "precio_eur": 24.24
   },
   {
    "indice": "CAC 40",
@@ -10493,12 +10493,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 26.19,
-   "cierre": 26.17,
-   "cierre_anterior": 26.23,
-   "fecha": "2026-12-10",
-   "precio_usd": 28.164,
-   "precio_eur": 26.17
+   "apertura": 25.95,
+   "cierre": 25.94,
+   "cierre_anterior": 26.17,
+   "fecha": "2026-12-11",
+   "precio_usd": 27.9165,
+   "precio_eur": 25.94
   },
   {
    "indice": "CAC 40",
@@ -10512,12 +10512,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 172.2,
-   "cierre": 170.45,
-   "cierre_anterior": 173.4,
-   "fecha": "2026-12-10",
-   "precio_usd": 183.4374,
-   "precio_eur": 170.45
+   "apertura": 168.5,
+   "cierre": 169.95,
+   "cierre_anterior": 170.45,
+   "fecha": "2026-12-11",
+   "precio_usd": 182.8993,
+   "precio_eur": 169.95
   },
   {
    "indice": "CAC 40",
@@ -10531,12 +10531,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 92.2,
-   "cierre": 90.24,
-   "cierre_anterior": 92.36,
-   "fecha": "2026-12-10",
-   "precio_usd": 97.1158,
-   "precio_eur": 90.24
+   "apertura": 89.24,
+   "cierre": 90.34,
+   "cierre_anterior": 90.24,
+   "fecha": "2026-12-11",
+   "precio_usd": 97.2234,
+   "precio_eur": 90.34
   },
   {
    "indice": "CAC 40",
@@ -10550,12 +10550,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 1254.0,
-   "cierre": 1234.5,
-   "cierre_anterior": 1247.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 1328.5621,
-   "precio_eur": 1234.5
+   "apertura": 1202.0,
+   "cierre": 1230.0,
+   "cierre_anterior": 1234.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 1323.7193,
+   "precio_eur": 1230.0
   },
   {
    "indice": "CAC 40",
@@ -10569,12 +10569,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 172.66,
-   "cierre": 168.1,
-   "cierre_anterior": 171.92,
-   "fecha": "2026-12-10",
-   "precio_usd": 180.9083,
-   "precio_eur": 168.1
+   "apertura": 165.18,
+   "cierre": 167.52,
+   "cierre_anterior": 168.1,
+   "fecha": "2026-12-11",
+   "precio_usd": 180.2841,
+   "precio_eur": 167.52
   },
   {
    "indice": "CAC 40",
@@ -10588,12 +10588,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 466.65,
-   "cierre": 457.75,
-   "cierre_anterior": 464.45,
-   "fecha": "2026-12-10",
-   "precio_usd": 492.628,
-   "precio_eur": 457.75
+   "apertura": 454.1,
+   "cierre": 461.25,
+   "cierre_anterior": 457.75,
+   "fecha": "2026-12-11",
+   "precio_usd": 496.3947,
+   "precio_eur": 461.25
   },
   {
    "indice": "CAC 40",
@@ -10607,12 +10607,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 132.0,
-   "cierre": 132.0,
-   "cierre_anterior": 133.1,
-   "fecha": "2026-12-10",
-   "precio_usd": 142.0577,
-   "precio_eur": 132.0
+   "apertura": 128.9,
+   "cierre": 131.25,
+   "cierre_anterior": 132.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 141.2505,
+   "precio_eur": 131.25
   },
   {
    "indice": "CAC 40",
@@ -10626,12 +10626,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 396.75,
-   "cierre": 386.7,
-   "cierre_anterior": 395.85,
-   "fecha": "2026-12-10",
-   "precio_usd": 416.1644,
-   "precio_eur": 386.7
+   "apertura": 382.15,
+   "cierre": 388.0,
+   "cierre_anterior": 386.7,
+   "fecha": "2026-12-11",
+   "precio_usd": 417.5635,
+   "precio_eur": 388.0
   },
   {
    "indice": "CAC 40",
@@ -10645,12 +10645,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 32.47,
-   "cierre": 31.92,
-   "cierre_anterior": 32.83,
-   "fecha": "2026-12-10",
-   "precio_usd": 34.3521,
-   "precio_eur": 31.92
+   "apertura": 31.77,
+   "cierre": 32.09,
+   "cierre_anterior": 31.92,
+   "fecha": "2026-12-11",
+   "precio_usd": 34.5351,
+   "precio_eur": 32.09
   },
   {
    "indice": "CAC 40",
@@ -10664,12 +10664,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 15.535,
-   "cierre": 15.575,
-   "cierre_anterior": 15.495,
-   "fecha": "2026-12-10",
-   "precio_usd": 16.7617,
-   "precio_eur": 15.575
+   "apertura": 15.57,
+   "cierre": 15.825,
+   "cierre_anterior": 15.575,
+   "fecha": "2026-12-11",
+   "precio_usd": 17.0308,
+   "precio_eur": 15.825
   },
   {
    "indice": "CAC 40",
@@ -10683,12 +10683,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 72.68,
-   "cierre": 71.44,
-   "cierre_anterior": 72.16,
-   "fecha": "2026-12-10",
-   "precio_usd": 76.8833,
-   "precio_eur": 71.44
+   "apertura": 71.28,
+   "cierre": 71.12,
+   "cierre_anterior": 71.44,
+   "fecha": "2026-12-11",
+   "precio_usd": 76.539,
+   "precio_eur": 71.12
   },
   {
    "indice": "CAC 40",
@@ -10702,12 +10702,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 108.4,
-   "cierre": 105.4,
-   "cierre_anterior": 108.9,
-   "fecha": "2026-12-10",
-   "precio_usd": 113.4309,
-   "precio_eur": 105.4
+   "apertura": 104.35,
+   "cierre": 105.6,
+   "cierre_anterior": 105.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 113.6461,
+   "precio_eur": 105.6
   },
   {
    "indice": "CAC 40",
@@ -10721,12 +10721,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 26.06,
-   "cierre": 25.9,
-   "cierre_anterior": 26.04,
-   "fecha": "2026-12-10",
-   "precio_usd": 27.8734,
-   "precio_eur": 25.9
+   "apertura": 25.65,
+   "cierre": 26.6,
+   "cierre_anterior": 25.9,
+   "fecha": "2026-12-11",
+   "precio_usd": 28.6268,
+   "precio_eur": 26.6
   },
   {
    "indice": "CAC 40",
@@ -10740,12 +10740,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 316.9,
-   "cierre": 317.1,
-   "cierre_anterior": 317.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 341.2613,
-   "precio_eur": 317.1
+   "apertura": 310.0,
+   "cierre": 325.4,
+   "cierre_anterior": 317.1,
+   "fecha": "2026-12-11",
+   "precio_usd": 350.1937,
+   "precio_eur": 325.4
   },
   {
    "indice": "CAC 40",
@@ -10759,12 +10759,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 75.9,
-   "cierre": 73.82,
-   "cierre_anterior": 75.92,
-   "fecha": "2026-12-10",
-   "precio_usd": 79.4447,
-   "precio_eur": 73.82
+   "apertura": 72.66,
+   "cierre": 74.56,
+   "cierre_anterior": 73.82,
+   "fecha": "2026-12-11",
+   "precio_usd": 80.2411,
+   "precio_eur": 74.56
   },
   {
    "indice": "CAC 40",
@@ -10778,12 +10778,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 98.84,
-   "cierre": 97.3,
-   "cierre_anterior": 98.89,
-   "fecha": "2026-12-10",
-   "precio_usd": 104.7137,
-   "precio_eur": 97.3
+   "apertura": 96.66,
+   "cierre": 98.33,
+   "cierre_anterior": 97.3,
+   "fecha": "2026-12-11",
+   "precio_usd": 105.8222,
+   "precio_eur": 98.33
   },
   {
    "indice": "CAC 40",
@@ -10797,12 +10797,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 228.1,
-   "cierre": 228.55,
-   "cierre_anterior": 229.9,
-   "fecha": "2026-12-10",
-   "precio_usd": 245.9643,
-   "precio_eur": 228.55
+   "apertura": 222.5,
+   "cierre": 226.0,
+   "cierre_anterior": 228.55,
+   "fecha": "2026-12-11",
+   "precio_usd": 243.22,
+   "precio_eur": 226.0
   },
   {
    "indice": "CAC 40",
@@ -10816,12 +10816,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 67.65,
-   "cierre": 67.31,
-   "cierre_anterior": 68.55,
-   "fecha": "2026-12-10",
-   "precio_usd": 72.4387,
-   "precio_eur": 67.31
+   "apertura": 65.36,
+   "cierre": 66.0,
+   "cierre_anterior": 67.31,
+   "fecha": "2026-12-11",
+   "precio_usd": 71.0288,
+   "precio_eur": 66.0
   },
   {
    "indice": "CAC 40",
@@ -10835,12 +10835,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 37.37,
-   "cierre": 37.455,
-   "cierre_anterior": 37.815,
-   "fecha": "2026-12-10",
-   "precio_usd": 40.3089,
-   "precio_eur": 37.455
+   "apertura": 36.125,
+   "cierre": 38.17,
+   "cierre_anterior": 37.455,
+   "fecha": "2026-12-11",
+   "precio_usd": 41.0783,
+   "precio_eur": 38.17
   },
   {
    "indice": "CAC 40",
@@ -10854,12 +10854,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 3.0115,
-   "cierre": 2.9935,
-   "cierre_anterior": 2.994,
-   "fecha": "2026-12-10",
-   "precio_usd": 3.2216,
-   "precio_eur": 2.9935
+   "apertura": 2.9835,
+   "cierre": 3.1015,
+   "cierre_anterior": 2.9935,
+   "fecha": "2026-12-11",
+   "precio_usd": 3.3378,
+   "precio_eur": 3.1015
   },
   {
    "indice": "CAC 40",
@@ -10873,12 +10873,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 65.86,
-   "cierre": 62.98,
-   "cierre_anterior": 65.88,
-   "fecha": "2026-12-10",
-   "precio_usd": 67.7787,
-   "precio_eur": 62.98
+   "apertura": 62.78,
+   "cierre": 61.94,
+   "cierre_anterior": 62.98,
+   "fecha": "2026-12-11",
+   "precio_usd": 66.6595,
+   "precio_eur": 61.94
   },
   {
    "indice": "CAC 40",
@@ -10892,12 +10892,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 265.5,
-   "cierre": 272.0,
-   "cierre_anterior": 266.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 292.7249,
-   "precio_eur": 272.0
+   "apertura": 269.3,
+   "cierre": 273.5,
+   "cierre_anterior": 272.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 294.3392,
+   "precio_eur": 273.5
   },
   {
    "indice": "CAC 40",
@@ -10911,12 +10911,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 80.01,
-   "cierre": 79.77,
-   "cierre_anterior": 80.89,
-   "fecha": "2026-12-10",
-   "precio_usd": 85.848,
-   "precio_eur": 79.77
+   "apertura": 78.57,
+   "cierre": 76.13,
+   "cierre_anterior": 79.77,
+   "fecha": "2026-12-11",
+   "precio_usd": 81.9307,
+   "precio_eur": 76.13
   },
   {
    "indice": "CAC 40",
@@ -10930,12 +10930,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 94.28,
-   "cierre": 93.44,
-   "cierre_anterior": 94.42,
-   "fecha": "2026-12-10",
-   "precio_usd": 100.5596,
-   "precio_eur": 93.44
+   "apertura": 92.68,
+   "cierre": 94.68,
+   "cierre_anterior": 93.44,
+   "fecha": "2026-12-11",
+   "precio_usd": 101.8941,
+   "precio_eur": 94.68
   },
   {
    "indice": "CAC 40",
@@ -10949,12 +10949,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 36.34,
-   "cierre": 36.06,
-   "cierre_anterior": 36.4,
-   "fecha": "2026-12-10",
-   "precio_usd": 38.8076,
-   "precio_eur": 36.06
+   "apertura": 35.7,
+   "cierre": 35.96,
+   "cierre_anterior": 36.06,
+   "fecha": "2026-12-11",
+   "precio_usd": 38.7,
+   "precio_eur": 35.96
   },
   {
    "indice": "CAC 40",
@@ -10968,12 +10968,12 @@
     "CAC 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 119.5,
-   "cierre": 118.25,
-   "cierre_anterior": 118.8,
-   "fecha": "2026-12-10",
-   "precio_usd": 127.26,
-   "precio_eur": 118.25
+   "apertura": 116.3,
+   "cierre": 118.7,
+   "cierre_anterior": 118.25,
+   "fecha": "2026-12-11",
+   "precio_usd": 127.7443,
+   "precio_eur": 118.7
   },
   {
    "indice": "DAX 40",
@@ -10987,12 +10987,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 171.3,
-   "cierre": 164.95,
-   "cierre_anterior": 170.05,
-   "fecha": "2026-12-10",
-   "precio_usd": 177.5183,
-   "precio_eur": 164.95
+   "apertura": 161.9,
+   "cierre": 164.85,
+   "cierre_anterior": 164.95,
+   "fecha": "2026-12-11",
+   "precio_usd": 177.4107,
+   "precio_eur": 164.85
   },
   {
    "indice": "DAX 40",
@@ -11006,12 +11006,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 201.75,
-   "cierre": 201.2,
-   "cierre_anterior": 201.75,
-   "fecha": "2026-12-10",
-   "precio_usd": 216.5303,
-   "precio_eur": 201.2
+   "apertura": 196.6,
+   "cierre": 202.5,
+   "cierre_anterior": 201.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 217.9294,
+   "precio_eur": 202.5
   },
   {
    "indice": "DAX 40",
@@ -11025,12 +11025,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 470.5,
-   "cierre": 462.4,
-   "cierre_anterior": 472.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 497.6323,
-   "precio_eur": 462.4
+   "apertura": 455.2,
+   "cierre": 451.9,
+   "cierre_anterior": 462.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 486.3323,
+   "precio_eur": 451.9
   },
   {
    "indice": "DAX 40",
@@ -11044,12 +11044,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 52.26,
-   "cierre": 50.61,
-   "cierre_anterior": 52.15,
-   "fecha": "2026-12-10",
-   "precio_usd": 54.4662,
-   "precio_eur": 50.61
+   "apertura": 49.995,
+   "cierre": 49.275,
+   "cierre_anterior": 50.61,
+   "fecha": "2026-12-11",
+   "precio_usd": 53.0295,
+   "precio_eur": 49.275
   },
   {
    "indice": "DAX 40",
@@ -11063,12 +11063,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 54.64,
-   "cierre": 53.86,
-   "cierre_anterior": 54.9,
-   "fecha": "2026-12-10",
-   "precio_usd": 57.9638,
-   "precio_eur": 53.86
+   "apertura": 52.92,
+   "cierre": 53.36,
+   "cierre_anterior": 53.86,
+   "fecha": "2026-12-11",
+   "precio_usd": 57.4257,
+   "precio_eur": 53.36
   },
   {
    "indice": "DAX 40",
@@ -11082,12 +11082,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 80.84,
-   "cierre": 79.18,
-   "cierre_anterior": 80.36,
-   "fecha": "2026-12-10",
-   "precio_usd": 85.2131,
-   "precio_eur": 79.18
+   "apertura": 78.52,
+   "cierre": 79.92,
+   "cierre_anterior": 79.18,
+   "fecha": "2026-12-11",
+   "precio_usd": 86.0095,
+   "precio_eur": 79.92
   },
   {
    "indice": "DAX 40",
@@ -11101,12 +11101,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 56.66,
-   "cierre": 55.82,
-   "cierre_anterior": 56.92,
-   "fecha": "2026-12-10",
-   "precio_usd": 60.0732,
-   "precio_eur": 55.82
+   "apertura": 55.7,
+   "cierre": 57.4,
+   "cierre_anterior": 55.82,
+   "fecha": "2026-12-11",
+   "precio_usd": 61.7736,
+   "precio_eur": 57.4
   },
   {
    "indice": "DAX 40",
@@ -11120,12 +11120,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 56.56,
-   "cierre": 54.86,
-   "cierre_anterior": 56.8,
-   "fecha": "2026-12-10",
-   "precio_usd": 59.04,
-   "precio_eur": 54.86
+   "apertura": 54.16,
+   "cierre": 53.92,
+   "cierre_anterior": 54.86,
+   "fecha": "2026-12-11",
+   "precio_usd": 58.0284,
+   "precio_eur": 53.92
   },
   {
    "indice": "DAX 40",
@@ -11139,12 +11139,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 31.72,
-   "cierre": 31.67,
-   "cierre_anterior": 31.39,
-   "fecha": "2026-12-10",
-   "precio_usd": 34.0831,
-   "precio_eur": 31.67
+   "apertura": 30.95,
+   "cierre": 31.3,
+   "cierre_anterior": 31.67,
+   "fecha": "2026-12-11",
+   "precio_usd": 33.6849,
+   "precio_eur": 31.3
   },
   {
    "indice": "DAX 40",
@@ -11158,12 +11158,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 75.8,
-   "cierre": 74.42,
-   "cierre_anterior": 75.94,
-   "fecha": "2026-12-10",
-   "precio_usd": 80.0904,
-   "precio_eur": 74.42
+   "apertura": 73.5,
+   "cierre": 75.12,
+   "cierre_anterior": 74.42,
+   "fecha": "2026-12-11",
+   "precio_usd": 80.8437,
+   "precio_eur": 75.12
   },
   {
    "indice": "DAX 40",
@@ -11177,12 +11177,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 45.9,
-   "cierre": 44.89,
-   "cierre_anterior": 46.01,
-   "fecha": "2026-12-10",
-   "precio_usd": 48.3104,
-   "precio_eur": 44.89
+   "apertura": 44.04,
+   "cierre": 45.2,
+   "cierre_anterior": 44.89,
+   "fecha": "2026-12-11",
+   "precio_usd": 48.644,
+   "precio_eur": 45.2
   },
   {
    "indice": "DAX 40",
@@ -11196,12 +11196,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 30.7,
-   "cierre": 30.285,
-   "cierre_anterior": 30.82,
-   "fecha": "2026-12-10",
-   "precio_usd": 32.5926,
-   "precio_eur": 30.285
+   "apertura": 29.51,
+   "cierre": 29.54,
+   "cierre_anterior": 30.285,
+   "fecha": "2026-12-11",
+   "precio_usd": 31.7908,
+   "precio_eur": 29.54
   },
   {
    "indice": "DAX 40",
@@ -11215,12 +11215,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 320.4,
-   "cierre": 317.2,
-   "cierre_anterior": 322.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 341.3689,
-   "precio_eur": 317.2
+   "apertura": 308.6,
+   "cierre": 308.4,
+   "cierre_anterior": 317.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 331.8984,
+   "precio_eur": 308.4
   },
   {
    "indice": "DAX 40",
@@ -11234,12 +11234,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 60.58,
-   "cierre": 59.64,
-   "cierre_anterior": 60.84,
-   "fecha": "2026-12-10",
-   "precio_usd": 64.1842,
-   "precio_eur": 59.64
+   "apertura": 58.6,
+   "cierre": 58.06,
+   "cierre_anterior": 59.64,
+   "fecha": "2026-12-11",
+   "precio_usd": 62.4839,
+   "precio_eur": 58.06
   },
   {
    "indice": "DAX 40",
@@ -11253,12 +11253,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 27.01,
-   "cierre": 26.83,
-   "cierre_anterior": 26.96,
-   "fecha": "2026-12-10",
-   "precio_usd": 28.8743,
-   "precio_eur": 26.83
+   "apertura": 26.82,
+   "cierre": 26.96,
+   "cierre_anterior": 26.83,
+   "fecha": "2026-12-11",
+   "precio_usd": 29.0142,
+   "precio_eur": 26.96
   },
   {
    "indice": "DAX 40",
@@ -11272,12 +11272,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 19.665,
-   "cierre": 19.61,
-   "cierre_anterior": 19.55,
-   "fecha": "2026-12-10",
-   "precio_usd": 21.1042,
-   "precio_eur": 19.61
+   "apertura": 19.415,
+   "cierre": 19.245,
+   "cierre_anterior": 19.61,
+   "fecha": "2026-12-11",
+   "precio_usd": 20.7114,
+   "precio_eur": 19.245
   },
   {
    "indice": "DAX 40",
@@ -11291,12 +11291,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 52.5,
-   "cierre": 50.88,
-   "cierre_anterior": 52.54,
-   "fecha": "2026-12-10",
-   "precio_usd": 54.7568,
-   "precio_eur": 50.88
+   "apertura": 50.6,
+   "cierre": 51.38,
+   "cierre_anterior": 50.88,
+   "fecha": "2026-12-11",
+   "precio_usd": 55.2949,
+   "precio_eur": 51.38
   },
   {
    "indice": "DAX 40",
@@ -11310,12 +11310,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 37.98,
-   "cierre": 37.25,
-   "cierre_anterior": 37.75,
-   "fecha": "2026-12-10",
-   "precio_usd": 40.0882,
-   "precio_eur": 37.25
+   "apertura": 37.07,
+   "cierre": 37.37,
+   "cierre_anterior": 37.25,
+   "fecha": "2026-12-11",
+   "precio_usd": 40.2174,
+   "precio_eur": 37.37
   },
   {
    "indice": "DAX 40",
@@ -11329,12 +11329,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 72.15,
-   "cierre": 70.8,
-   "cierre_anterior": 72.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 76.1946,
-   "precio_eur": 70.8
+   "apertura": 69.65,
+   "cierre": 71.05,
+   "cierre_anterior": 70.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 76.4636,
+   "precio_eur": 71.05
   },
   {
    "indice": "DAX 40",
@@ -11348,12 +11348,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 298.4,
-   "cierre": 296.8,
-   "cierre_anterior": 299.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 319.4145,
-   "precio_eur": 296.8
+   "apertura": 294.8,
+   "cierre": 293.4,
+   "cierre_anterior": 296.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 315.7555,
+   "precio_eur": 293.4
   },
   {
    "indice": "DAX 40",
@@ -11367,12 +11367,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 188.85,
-   "cierre": 184.85,
-   "cierre_anterior": 188.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 198.9346,
-   "precio_eur": 184.85
+   "apertura": 182.0,
+   "cierre": 187.5,
+   "cierre_anterior": 184.85,
+   "fecha": "2026-12-11",
+   "precio_usd": 201.7865,
+   "precio_eur": 187.5
   },
   {
    "indice": "DAX 40",
@@ -11386,12 +11386,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 89.08,
-   "cierre": 87.9,
-   "cierre_anterior": 88.92,
-   "fecha": "2026-12-10",
-   "precio_usd": 94.5975,
-   "precio_eur": 87.9
+   "apertura": 87.1,
+   "cierre": 87.96,
+   "cierre_anterior": 87.9,
+   "fecha": "2026-12-11",
+   "precio_usd": 94.6621,
+   "precio_eur": 87.96
   },
   {
    "indice": "DAX 40",
@@ -11405,12 +11405,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 45.61,
-   "cierre": 45.595,
-   "cierre_anterior": 46.225,
-   "fecha": "2026-12-10",
-   "precio_usd": 49.0691,
-   "precio_eur": 45.595
+   "apertura": 44.14,
+   "cierre": 45.415,
+   "cierre_anterior": 45.595,
+   "fecha": "2026-12-11",
+   "precio_usd": 48.8754,
+   "precio_eur": 45.415
   },
   {
    "indice": "DAX 40",
@@ -11424,12 +11424,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 36.8,
-   "cierre": 36.115,
-   "cierre_anterior": 36.81,
-   "fecha": "2026-12-10",
-   "precio_usd": 38.8668,
-   "precio_eur": 36.115
+   "apertura": 36.1,
+   "cierre": 36.72,
+   "cierre_anterior": 36.115,
+   "fecha": "2026-12-11",
+   "precio_usd": 39.5179,
+   "precio_eur": 36.72
   },
   {
    "indice": "DAX 40",
@@ -11443,12 +11443,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 156.6,
-   "cierre": 154.45,
-   "cierre_anterior": 157.1,
-   "fecha": "2026-12-10",
-   "precio_usd": 166.2182,
-   "precio_eur": 154.45
+   "apertura": 152.0,
+   "cierre": 153.65,
+   "cierre_anterior": 154.45,
+   "fecha": "2026-12-11",
+   "precio_usd": 165.3573,
+   "precio_eur": 153.65
   },
   {
    "indice": "DAX 40",
@@ -11462,12 +11462,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 352.0,
-   "cierre": 353.2,
-   "cierre_anterior": 352.3,
-   "fecha": "2026-12-10",
-   "precio_usd": 380.1119,
-   "precio_eur": 353.2
+   "apertura": 346.3,
+   "cierre": 360.4,
+   "cierre_anterior": 353.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 387.8605,
+   "precio_eur": 360.4
   },
   {
    "indice": "DAX 40",
@@ -11481,12 +11481,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 587.4,
-   "cierre": 587.2,
-   "cierre_anterior": 585.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 631.9414,
-   "precio_eur": 587.2
+   "apertura": 583.0,
+   "cierre": 577.8,
+   "cierre_anterior": 587.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 621.8252,
+   "precio_eur": 577.8
   },
   {
    "indice": "DAX 40",
@@ -11500,12 +11500,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 23.19,
-   "cierre": 22.63,
-   "cierre_anterior": 23.3,
-   "fecha": "2026-12-10",
-   "precio_usd": 24.3543,
-   "precio_eur": 22.63
+   "apertura": 22.55,
+   "cierre": 22.97,
+   "cierre_anterior": 22.63,
+   "fecha": "2026-12-11",
+   "precio_usd": 24.7202,
+   "precio_eur": 22.97
   },
   {
    "indice": "DAX 40",
@@ -11519,12 +11519,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 45.35,
-   "cierre": 45.185,
-   "cierre_anterior": 45.34,
-   "fecha": "2026-12-10",
-   "precio_usd": 48.6278,
-   "precio_eur": 45.185
+   "apertura": 45.15,
+   "cierre": 45.25,
+   "cierre_anterior": 45.185,
+   "fecha": "2026-12-11",
+   "precio_usd": 48.6978,
+   "precio_eur": 45.25
   },
   {
    "indice": "DAX 40",
@@ -11538,12 +11538,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 791.9,
-   "cierre": 814.0,
-   "cierre_anterior": 789.6,
-   "fecha": "2026-12-10",
-   "precio_usd": 876.0223,
-   "precio_eur": 814.0
+   "apertura": 808.6,
+   "cierre": 811.0,
+   "cierre_anterior": 814.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 872.7938,
+   "precio_eur": 811.0
   },
   {
    "indice": "DAX 40",
@@ -11557,12 +11557,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 59.48,
-   "cierre": 59.88,
-   "cierre_anterior": 59.62,
-   "fecha": "2026-12-10",
-   "precio_usd": 64.4425,
-   "precio_eur": 59.88
+   "apertura": 59.02,
+   "cierre": 58.36,
+   "cierre_anterior": 59.88,
+   "fecha": "2026-12-11",
+   "precio_usd": 62.8067,
+   "precio_eur": 58.36
   },
   {
    "indice": "DAX 40",
@@ -11576,12 +11576,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 191.02,
-   "cierre": 186.6,
-   "cierre_anterior": 193.22,
-   "fecha": "2026-12-10",
-   "precio_usd": 200.8179,
-   "precio_eur": 186.6
+   "apertura": 183.1,
+   "cierre": 183.12,
+   "cierre_anterior": 186.6,
+   "fecha": "2026-12-11",
+   "precio_usd": 197.0727,
+   "precio_eur": 183.12
   },
   {
    "indice": "DAX 40",
@@ -11595,12 +11595,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 90.2,
-   "cierre": 89.25,
-   "cierre_anterior": 90.8,
-   "fecha": "2026-12-10",
-   "precio_usd": 96.0504,
-   "precio_eur": 89.25
+   "apertura": 88.0,
+   "cierre": 88.65,
+   "cierre_anterior": 89.25,
+   "fecha": "2026-12-11",
+   "precio_usd": 95.4046,
+   "precio_eur": 88.65
   },
   {
    "indice": "DAX 40",
@@ -11614,12 +11614,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 264.95,
-   "cierre": 265.8,
-   "cierre_anterior": 267.05,
-   "fecha": "2026-12-10",
-   "precio_usd": 286.0525,
-   "precio_eur": 265.8
+   "apertura": 258.0,
+   "cierre": 260.1,
+   "cierre_anterior": 265.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 279.9182,
+   "precio_eur": 260.1
   },
   {
    "indice": "DAX 40",
@@ -11633,12 +11633,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 128.34,
-   "cierre": 125.34,
-   "cierre_anterior": 128.7,
-   "fecha": "2026-12-10",
-   "precio_usd": 134.8902,
-   "precio_eur": 125.34
+   "apertura": 121.82,
+   "cierre": 123.02,
+   "cierre_anterior": 125.34,
+   "fecha": "2026-12-11",
+   "precio_usd": 132.3934,
+   "precio_eur": 123.02
   },
   {
    "indice": "DAX 40",
@@ -11652,12 +11652,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 44.13,
-   "cierre": 43.45,
-   "cierre_anterior": 44.28,
-   "fecha": "2026-12-10",
-   "precio_usd": 46.7607,
-   "precio_eur": 43.45
+   "apertura": 42.9,
+   "cierre": 43.59,
+   "cierre_anterior": 43.45,
+   "fecha": "2026-12-11",
+   "precio_usd": 46.9113,
+   "precio_eur": 43.59
   },
   {
    "indice": "DAX 40",
@@ -11671,12 +11671,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 97.86,
-   "cierre": 96.5,
-   "cierre_anterior": 97.38,
-   "fecha": "2026-12-10",
-   "precio_usd": 103.8528,
-   "precio_eur": 96.5
+   "apertura": 95.52,
+   "cierre": 98.84,
+   "cierre_anterior": 96.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 106.3711,
+   "precio_eur": 98.84
   },
   {
    "indice": "DAX 40",
@@ -11690,12 +11690,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 64.2,
-   "cierre": 63.26,
-   "cierre_anterior": 64.58,
-   "fecha": "2026-12-10",
-   "precio_usd": 68.0801,
-   "precio_eur": 63.26
+   "apertura": 63.0,
+   "cierre": 64.42,
+   "cierre_anterior": 63.26,
+   "fecha": "2026-12-11",
+   "precio_usd": 69.3285,
+   "precio_eur": 64.42
   },
   {
    "indice": "DAX 40",
@@ -11709,12 +11709,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 18.425,
-   "cierre": 18.205,
-   "cierre_anterior": 18.375,
-   "fecha": "2026-12-10",
-   "precio_usd": 19.5921,
-   "precio_eur": 18.205
+   "apertura": 18.19,
+   "cierre": 18.345,
+   "cierre_anterior": 18.205,
+   "fecha": "2026-12-11",
+   "precio_usd": 19.7428,
+   "precio_eur": 18.345
   },
   {
    "indice": "DAX 40",
@@ -11728,12 +11728,12 @@
     "DAX 40"
    ],
    "moneda_lista": "EUR",
-   "apertura": 29.06,
-   "cierre": 28.13,
-   "cierre_anterior": 28.65,
-   "fecha": "2026-12-10",
-   "precio_usd": 30.2734,
-   "precio_eur": 28.13
+   "apertura": 27.9,
+   "cierre": 28.22,
+   "cierre_anterior": 28.13,
+   "fecha": "2026-12-11",
+   "precio_usd": 30.3702,
+   "precio_eur": 28.22
   },
   {
    "indice": "FTSE 100",
@@ -11747,12 +11747,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2632.0,
-   "cierre": 2635.0,
-   "cierre_anterior": 2634.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 34.0118,
-   "precio_eur": 31.6038
+   "apertura": 2590.0,
+   "cierre": 2627.0,
+   "cierre_anterior": 2635.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 33.9086,
+   "precio_eur": 31.5079
   },
   {
    "indice": "FTSE 100",
@@ -11766,12 +11766,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 4120.0,
-   "cierre": 4056.0,
-   "cierre_anterior": 4098.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 52.3537,
-   "precio_eur": 48.6471
+   "apertura": 3998.0,
+   "cierre": 3992.0,
+   "cierre_anterior": 4056.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 51.5276,
+   "precio_eur": 47.8795
   },
   {
    "indice": "FTSE 100",
@@ -11785,12 +11785,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 286.2,
-   "cierre": 278.4,
-   "cierre_anterior": 284.8,
-   "fecha": "2026-12-10",
-   "precio_usd": 3.5935,
-   "precio_eur": 3.3391
+   "apertura": 276.0,
+   "cierre": 283.8,
+   "cierre_anterior": 278.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 3.6632,
+   "precio_eur": 3.4039
   },
   {
    "indice": "FTSE 100",
@@ -11804,12 +11804,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3582.0,
-   "cierre": 3478.0,
-   "cierre_anterior": 3565.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 44.8931,
-   "precio_eur": 41.7146
+   "apertura": 3368.0,
+   "cierre": 3480.0,
+   "cierre_anterior": 3478.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 44.9189,
+   "precio_eur": 41.7386
   },
   {
    "indice": "FTSE 100",
@@ -11823,12 +11823,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2967.0,
-   "cierre": 2886.0,
-   "cierre_anterior": 2965.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 37.2517,
-   "precio_eur": 34.6143
+   "apertura": 2789.0,
+   "cierre": 2883.0,
+   "cierre_anterior": 2886.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 37.213,
+   "precio_eur": 34.5783
   },
   {
    "indice": "FTSE 100",
@@ -11861,12 +11861,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1864.5,
-   "cierre": 1843.0,
-   "cierre_anterior": 1900.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 23.7889,
-   "precio_eur": 22.1047
+   "apertura": 1824.0,
+   "cierre": 1885.0,
+   "cierre_anterior": 1843.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 24.3311,
+   "precio_eur": 22.6084
   },
   {
    "indice": "FTSE 100",
@@ -11880,12 +11880,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 14580.0,
-   "cierre": 14294.0,
-   "cierre_anterior": 14458.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 184.503,
-   "precio_eur": 171.4402
+   "apertura": 14190.0,
+   "cierre": 14388.0,
+   "cierre_anterior": 14294.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 185.7163,
+   "precio_eur": 172.5676
   },
   {
    "indice": "FTSE 100",
@@ -11899,12 +11899,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 578.2,
-   "cierre": 571.8,
-   "cierre_anterior": 578.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 7.3806,
-   "precio_eur": 6.8581
+   "apertura": 566.6,
+   "cierre": 570.4,
+   "cierre_anterior": 571.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 7.3626,
+   "precio_eur": 6.8413
   },
   {
    "indice": "FTSE 100",
@@ -11918,12 +11918,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 760.8,
-   "cierre": 745.6,
-   "cierre_anterior": 760.4,
-   "fecha": "2026-12-10",
-   "precio_usd": 9.624,
-   "precio_eur": 8.9426
+   "apertura": 732.8,
+   "cierre": 727.4,
+   "cierre_anterior": 745.6,
+   "fecha": "2026-12-11",
+   "precio_usd": 9.3891,
+   "precio_eur": 8.7243
   },
   {
    "indice": "FTSE 100",
@@ -11937,12 +11937,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2119.0,
-   "cierre": 2152.0,
-   "cierre_anterior": 2127.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 27.7774,
-   "precio_eur": 25.8108
+   "apertura": 2122.0,
+   "cierre": 2130.0,
+   "cierre_anterior": 2152.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 27.4934,
+   "precio_eur": 25.5469
   },
   {
    "indice": "FTSE 100",
@@ -11956,12 +11956,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 415.3,
-   "cierre": 409.55,
-   "cierre_anterior": 417.6,
-   "fecha": "2026-12-10",
-   "precio_usd": 5.2864,
-   "precio_eur": 4.9121
+   "apertura": 397.3,
+   "cierre": 402.2,
+   "cierre_anterior": 409.55,
+   "fecha": "2026-12-11",
+   "precio_usd": 5.1915,
+   "precio_eur": 4.8239
   },
   {
    "indice": "FTSE 100",
@@ -11975,12 +11975,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 297.7,
-   "cierre": 285.4,
-   "cierre_anterior": 297.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 3.6839,
-   "precio_eur": 3.423
+   "apertura": 282.1,
+   "cierre": 289.0,
+   "cierre_anterior": 285.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 3.7303,
+   "precio_eur": 3.4662
   },
   {
    "indice": "FTSE 100",
@@ -11994,12 +11994,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 573.0,
-   "cierre": 570.1,
-   "cierre_anterior": 575.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 7.3587,
-   "precio_eur": 6.8377
+   "apertura": 560.0,
+   "cierre": 541.3,
+   "cierre_anterior": 570.1,
+   "fecha": "2026-12-11",
+   "precio_usd": 6.9869,
+   "precio_eur": 6.4923
   },
   {
    "indice": "FTSE 100",
@@ -12013,12 +12013,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 4594.0,
-   "cierre": 4540.0,
-   "cierre_anterior": 4550.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 58.6011,
-   "precio_eur": 54.4521
+   "apertura": 4540.0,
+   "cierre": 4504.0,
+   "cierre_anterior": 4540.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 58.1364,
+   "precio_eur": 54.0203
   },
   {
    "indice": "FTSE 100",
@@ -12032,12 +12032,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 214.7,
-   "cierre": 216.0,
-   "cierre_anterior": 213.6,
-   "fecha": "2026-12-10",
-   "precio_usd": 2.7881,
-   "precio_eur": 2.5907
+   "apertura": 216.0,
+   "cierre": 220.3,
+   "cierre_anterior": 216.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 2.8436,
+   "precio_eur": 2.6422
   },
   {
    "indice": "FTSE 100",
@@ -12051,12 +12051,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3016.0,
-   "cierre": 2960.0,
-   "cierre_anterior": 3006.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 38.2069,
-   "precio_eur": 35.5018
+   "apertura": 2942.0,
+   "cierre": 2948.0,
+   "cierre_anterior": 2960.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 38.052,
+   "precio_eur": 35.3579
   },
   {
    "indice": "FTSE 100",
@@ -12070,12 +12070,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1175.0,
-   "cierre": 1125.0,
-   "cierre_anterior": 1164.5,
-   "fecha": "2026-12-10",
-   "precio_usd": 14.5212,
-   "precio_eur": 13.4931
+   "apertura": 1104.0,
+   "cierre": 1122.5,
+   "cierre_anterior": 1125.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 14.4889,
+   "precio_eur": 13.4631
   },
   {
    "indice": "FTSE 100",
@@ -12089,12 +12089,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 161.1,
-   "cierre": 164.25,
-   "cierre_anterior": 160.8,
-   "fecha": "2026-12-10",
-   "precio_usd": 2.1201,
-   "precio_eur": 1.97
+   "apertura": 162.6,
+   "cierre": 159.5,
+   "cierre_anterior": 164.25,
+   "fecha": "2026-12-11",
+   "precio_usd": 2.0588,
+   "precio_eur": 1.913
   },
   {
    "indice": "FTSE 100",
@@ -12108,12 +12108,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 4440.0,
-   "cierre": 4584.0,
-   "cierre_anterior": 4398.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 59.169,
-   "precio_eur": 54.9798
+   "apertura": 4570.0,
+   "cierre": 4588.0,
+   "cierre_anterior": 4584.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 59.2206,
+   "precio_eur": 55.0278
   },
   {
    "indice": "FTSE 100",
@@ -12127,12 +12127,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 36.92,
-   "cierre": 36.33,
-   "cierre_anterior": 36.67,
-   "fecha": "2026-12-10",
-   "precio_usd": 36.33,
-   "precio_eur": 33.7578
+   "apertura": 36.19,
+   "cierre": 36.53,
+   "cierre_anterior": 36.33,
+   "fecha": "2026-12-11",
+   "precio_usd": 36.53,
+   "precio_eur": 33.9437
   },
   {
    "indice": "FTSE 100",
@@ -12146,12 +12146,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 293.0,
-   "cierre": 283.6,
-   "cierre_anterior": 293.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 3.6606,
-   "precio_eur": 3.4015
+   "apertura": 281.8,
+   "cierre": 289.4,
+   "cierre_anterior": 283.6,
+   "fecha": "2026-12-11",
+   "precio_usd": 3.7355,
+   "precio_eur": 3.471
   },
   {
    "indice": "FTSE 100",
@@ -12165,12 +12165,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 4029.0,
-   "cierre": 3972.0,
-   "cierre_anterior": 4041.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 51.2695,
-   "precio_eur": 47.6396
+   "apertura": 3917.0,
+   "cierre": 4009.0,
+   "cierre_anterior": 3972.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 51.7471,
+   "precio_eur": 48.0834
   },
   {
    "indice": "FTSE 100",
@@ -12184,10 +12184,10 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 6480.0,
+   "apertura": 6475.0,
    "cierre": 6470.0,
    "cierre_anterior": 6470.0,
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-11",
    "precio_usd": 83.513,
    "precio_eur": 77.6002
   },
@@ -12203,12 +12203,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2017.0,
-   "cierre": 1980.0,
-   "cierre_anterior": 2002.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 25.5573,
-   "precio_eur": 23.7478
+   "apertura": 1972.5,
+   "cierre": 1989.0,
+   "cierre_anterior": 1980.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 25.6735,
+   "precio_eur": 23.8558
   },
   {
    "indice": "FTSE 100",
@@ -12222,12 +12222,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 492.5,
-   "cierre": 494.7,
-   "cierre_anterior": 496.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 6.3855,
-   "precio_eur": 5.9334
+   "apertura": 488.4,
+   "cierre": 485.5,
+   "cierre_anterior": 494.7,
+   "fecha": "2026-12-11",
+   "precio_usd": 6.2667,
+   "precio_eur": 5.823
   },
   {
    "indice": "FTSE 100",
@@ -12241,12 +12241,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 694.6,
-   "cierre": 693.2,
-   "cierre_anterior": 693.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 8.9476,
-   "precio_eur": 8.3141
+   "apertura": 693.0,
+   "cierre": 698.4,
+   "cierre_anterior": 693.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 9.0148,
+   "precio_eur": 8.3765
   },
   {
    "indice": "FTSE 100",
@@ -12260,12 +12260,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3787.0,
-   "cierre": 3672.0,
-   "cierre_anterior": 3765.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 47.3972,
-   "precio_eur": 44.0414
+   "apertura": 3600.0,
+   "cierre": 3656.0,
+   "cierre_anterior": 3672.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 47.1906,
+   "precio_eur": 43.8495
   },
   {
    "indice": "FTSE 100",
@@ -12279,12 +12279,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3260.0,
-   "cierre": 3161.0,
-   "cierre_anterior": 3318.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 40.8013,
-   "precio_eur": 37.9126
+   "apertura": 3116.0,
+   "cierre": 3173.0,
+   "cierre_anterior": 3161.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 40.9562,
+   "precio_eur": 38.0565
   },
   {
    "indice": "FTSE 100",
@@ -12317,12 +12317,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2457.0,
-   "cierre": 2384.0,
-   "cierre_anterior": 2454.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 30.772,
-   "precio_eur": 28.5934
+   "apertura": 2334.0,
+   "cierre": 2386.0,
+   "cierre_anterior": 2384.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 30.7978,
+   "precio_eur": 28.6173
   },
   {
    "indice": "FTSE 100",
@@ -12336,12 +12336,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1975.5,
-   "cierre": 1966.0,
-   "cierre_anterior": 1997.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 25.3766,
-   "precio_eur": 23.5799
+   "apertura": 1943.5,
+   "cierre": 1970.0,
+   "cierre_anterior": 1966.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 25.4282,
+   "precio_eur": 23.6279
   },
   {
    "indice": "FTSE 100",
@@ -12355,12 +12355,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 487.25,
-   "cierre": 478.5,
-   "cierre_anterior": 485.75,
-   "fecha": "2026-12-10",
-   "precio_usd": 6.1763,
-   "precio_eur": 5.7391
+   "apertura": 468.75,
+   "cierre": 474.2,
+   "cierre_anterior": 478.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 6.1208,
+   "precio_eur": 5.6875
   },
   {
    "indice": "FTSE 100",
@@ -12374,12 +12374,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3584.0,
-   "cierre": 3534.0,
-   "cierre_anterior": 3622.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 45.6159,
-   "precio_eur": 42.3863
+   "apertura": 3456.0,
+   "cierre": 3512.0,
+   "cierre_anterior": 3534.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 45.3319,
+   "precio_eur": 42.1224
   },
   {
    "indice": "FTSE 100",
@@ -12393,12 +12393,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1660.0,
-   "cierre": 1656.0,
-   "cierre_anterior": 1688.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 21.3752,
-   "precio_eur": 19.8618
+   "apertura": 1672.0,
+   "cierre": 1637.0,
+   "cierre_anterior": 1656.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 21.1299,
+   "precio_eur": 19.6339
   },
   {
    "indice": "FTSE 100",
@@ -12412,12 +12412,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 798.5,
-   "cierre": 784.5,
-   "cierre_anterior": 797.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 10.1261,
-   "precio_eur": 9.4092
+   "apertura": 774.5,
+   "cierre": 794.0,
+   "cierre_anterior": 784.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 10.2487,
+   "precio_eur": 9.5231
   },
   {
    "indice": "FTSE 100",
@@ -12431,12 +12431,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1247.0,
-   "cierre": 1245.0,
-   "cierre_anterior": 1253.4,
-   "fecha": "2026-12-10",
-   "precio_usd": 16.0701,
-   "precio_eur": 14.9324
+   "apertura": 1211.2,
+   "cierre": 1218.4,
+   "cierre_anterior": 1245.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 15.7268,
+   "precio_eur": 14.6133
   },
   {
    "indice": "FTSE 100",
@@ -12450,12 +12450,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 458.3,
-   "cierre": 455.2,
-   "cierre_anterior": 456.5,
-   "fecha": "2026-12-10",
-   "precio_usd": 5.8756,
-   "precio_eur": 5.4596
+   "apertura": 450.6,
+   "cierre": 470.6,
+   "cierre_anterior": 455.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 6.0744,
+   "precio_eur": 5.6443
   },
   {
    "indice": "FTSE 100",
@@ -12469,12 +12469,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3556.0,
-   "cierre": 3552.0,
-   "cierre_anterior": 3519.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 45.8482,
-   "precio_eur": 42.6022
+   "apertura": 3552.0,
+   "cierre": 3666.0,
+   "cierre_anterior": 3552.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 47.3197,
+   "precio_eur": 43.9695
   },
   {
    "indice": "FTSE 100",
@@ -12488,12 +12488,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 902.6,
-   "cierre": 889.6,
-   "cierre_anterior": 905.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 11.4827,
-   "precio_eur": 10.6697
+   "apertura": 875.4,
+   "cierre": 901.2,
+   "cierre_anterior": 889.6,
+   "fecha": "2026-12-11",
+   "precio_usd": 11.6324,
+   "precio_eur": 10.8089
   },
   {
    "indice": "FTSE 100",
@@ -12507,12 +12507,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 182.85,
-   "cierre": 180.25,
-   "cierre_anterior": 182.15,
-   "fecha": "2026-12-10",
-   "precio_usd": 180.25,
-   "precio_eur": 167.4883
+   "apertura": 175.75,
+   "cierre": 181.3,
+   "cierre_anterior": 180.25,
+   "fecha": "2026-12-11",
+   "precio_usd": 181.3,
+   "precio_eur": 168.464
   },
   {
    "indice": "FTSE 100",
@@ -12526,12 +12526,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 5910.0,
-   "cierre": 5895.0,
-   "cierre_anterior": 5905.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 76.091,
-   "precio_eur": 70.7038
+   "apertura": 5905.0,
+   "cierre": 5900.0,
+   "cierre_anterior": 5895.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 76.1556,
+   "precio_eur": 70.7637
   },
   {
    "indice": "FTSE 100",
@@ -12545,12 +12545,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 81.62,
-   "cierre": 80.04,
-   "cierre_anterior": 81.26,
-   "fecha": "2026-12-10",
-   "precio_usd": 1.0331,
-   "precio_eur": 0.96
+   "apertura": 79.04,
+   "cierre": 81.36,
+   "cierre_anterior": 80.04,
+   "fecha": "2026-12-11",
+   "precio_usd": 1.0502,
+   "precio_eur": 0.9758
   },
   {
    "indice": "FTSE 100",
@@ -12564,12 +12564,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 367.7,
-   "cierre": 366.2,
-   "cierre_anterior": 364.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 4.7268,
-   "precio_eur": 4.3922
+   "apertura": 362.0,
+   "cierre": 367.3,
+   "cierre_anterior": 366.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 4.741,
+   "precio_eur": 4.4053
   },
   {
    "indice": "FTSE 100",
@@ -12583,12 +12583,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 701.5,
-   "cierre": 695.5,
-   "cierre_anterior": 700.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 8.9773,
-   "precio_eur": 8.3417
+   "apertura": 691.5,
+   "cierre": 708.5,
+   "cierre_anterior": 695.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 9.1451,
+   "precio_eur": 8.4976
   },
   {
    "indice": "FTSE 100",
@@ -12602,12 +12602,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 303.7,
-   "cierre": 298.8,
-   "cierre_anterior": 303.8,
-   "fecha": "2026-12-10",
-   "precio_usd": 3.8568,
-   "precio_eur": 3.5838
+   "apertura": 295.0,
+   "cierre": 292.1,
+   "cierre_anterior": 298.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 3.7703,
+   "precio_eur": 3.5034
   },
   {
    "indice": "FTSE 100",
@@ -12621,12 +12621,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 94.76,
-   "cierre": 93.42,
-   "cierre_anterior": 95.18,
-   "fecha": "2026-12-10",
-   "precio_usd": 1.2058,
-   "precio_eur": 1.1205
+   "apertura": 91.14,
+   "cierre": 91.86,
+   "cierre_anterior": 93.42,
+   "fecha": "2026-12-11",
+   "precio_usd": 1.1857,
+   "precio_eur": 1.1018
   },
   {
    "indice": "FTSE 100",
@@ -12640,12 +12640,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 10595.0,
-   "cierre": 10450.0,
-   "cierre_anterior": 10615.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 134.8857,
-   "precio_eur": 125.3358
+   "apertura": 10335.0,
+   "cierre": 10440.0,
+   "cierre_anterior": 10450.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 134.7566,
+   "precio_eur": 125.2159
   },
   {
    "indice": "FTSE 100",
@@ -12659,12 +12659,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 328.2,
-   "cierre": 321.2,
-   "cierre_anterior": 328.7,
-   "fecha": "2026-12-10",
-   "precio_usd": 4.146,
-   "precio_eur": 3.8524
+   "apertura": 315.6,
+   "cierre": 309.0,
+   "cierre_anterior": 321.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 3.9885,
+   "precio_eur": 3.7061
   },
   {
    "indice": "FTSE 100",
@@ -12678,12 +12678,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 431.6,
-   "cierre": 423.8,
-   "cierre_anterior": 428.4,
-   "fecha": "2026-12-10",
-   "precio_usd": 5.4703,
-   "precio_eur": 5.083
+   "apertura": 418.7,
+   "cierre": 422.2,
+   "cierre_anterior": 423.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 5.4496,
+   "precio_eur": 5.0638
   },
   {
    "indice": "FTSE 100",
@@ -12697,12 +12697,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 655.0,
-   "cierre": 666.0,
-   "cierre_anterior": 655.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 8.5965,
-   "precio_eur": 7.9879
+   "apertura": 661.2,
+   "cierre": 684.2,
+   "cierre_anterior": 666.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 8.8315,
+   "precio_eur": 8.2062
   },
   {
    "indice": "FTSE 100",
@@ -12716,12 +12716,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 734.2,
-   "cierre": 728.0,
-   "cierre_anterior": 735.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 9.3968,
-   "precio_eur": 8.7315
+   "apertura": 726.4,
+   "cierre": 733.2,
+   "cierre_anterior": 728.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 9.4639,
+   "precio_eur": 8.7939
   },
   {
    "indice": "FTSE 100",
@@ -12735,12 +12735,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1264.0,
-   "cierre": 1263.5,
-   "cierre_anterior": 1255.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 16.3089,
-   "precio_eur": 15.1542
+   "apertura": 1254.0,
+   "cierre": 1257.5,
+   "cierre_anterior": 1263.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 16.2315,
+   "precio_eur": 15.0823
   },
   {
    "indice": "FTSE 100",
@@ -12754,12 +12754,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 592.4,
-   "cierre": 587.2,
-   "cierre_anterior": 595.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 7.5794,
-   "precio_eur": 7.0428
+   "apertura": 576.0,
+   "cierre": 582.0,
+   "cierre_anterior": 587.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 7.5123,
+   "precio_eur": 6.9804
   },
   {
    "indice": "FTSE 100",
@@ -12773,12 +12773,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 15800.0,
-   "cierre": 15515.0,
-   "cierre_anterior": 15700.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 200.2633,
-   "precio_eur": 186.0847
+   "apertura": 15330.0,
+   "cierre": 15605.0,
+   "cierre_anterior": 15515.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 201.425,
+   "precio_eur": 187.1641
   },
   {
    "indice": "FTSE 100",
@@ -12792,12 +12792,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1298.0,
-   "cierre": 1263.0,
-   "cierre_anterior": 1300.5,
-   "fecha": "2026-12-10",
-   "precio_usd": 16.3025,
-   "precio_eur": 15.1482
+   "apertura": 1254.0,
+   "cierre": 1290.0,
+   "cierre_anterior": 1263.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 16.651,
+   "precio_eur": 15.4721
   },
   {
    "indice": "FTSE 100",
@@ -12811,12 +12811,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1193.5,
-   "cierre": 1172.0,
-   "cierre_anterior": 1199.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 15.1279,
-   "precio_eur": 14.0568
+   "apertura": 1155.0,
+   "cierre": 1186.0,
+   "cierre_anterior": 1172.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 15.3086,
+   "precio_eur": 14.2247
   },
   {
    "indice": "FTSE 100",
@@ -12830,12 +12830,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 892.0,
-   "cierre": 866.5,
-   "cierre_anterior": 891.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 11.1845,
-   "precio_eur": 10.3927
+   "apertura": 853.0,
+   "cierre": 841.0,
+   "cierre_anterior": 866.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 10.8554,
+   "precio_eur": 10.0868
   },
   {
    "indice": "FTSE 100",
@@ -12849,12 +12849,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 982.2,
-   "cierre": 958.8,
-   "cierre_anterior": 988.4,
-   "fecha": "2026-12-10",
-   "precio_usd": 12.3759,
-   "precio_eur": 11.4997
+   "apertura": 934.6,
+   "cierre": 920.2,
+   "cierre_anterior": 958.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 11.8777,
+   "precio_eur": 11.0367
   },
   {
    "indice": "FTSE 100",
@@ -12868,12 +12868,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 5616.0,
-   "cierre": 5530.0,
-   "cierre_anterior": 5558.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 71.3797,
-   "precio_eur": 66.326
+   "apertura": 5502.0,
+   "cierre": 5544.0,
+   "cierre_anterior": 5530.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 71.5604,
+   "precio_eur": 66.4939
   },
   {
    "indice": "FTSE 100",
@@ -12887,12 +12887,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3322.0,
-   "cierre": 3275.0,
-   "cierre_anterior": 3332.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 42.2728,
-   "precio_eur": 39.2799
+   "apertura": 3248.0,
+   "cierre": 3255.0,
+   "cierre_anterior": 3275.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 42.0146,
+   "precio_eur": 39.04
   },
   {
    "indice": "FTSE 100",
@@ -12906,12 +12906,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 380.0,
-   "cierre": 375.7,
-   "cierre_anterior": 380.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 4.8494,
-   "precio_eur": 4.5061
+   "apertura": 374.4,
+   "cierre": 380.0,
+   "cierre_anterior": 375.7,
+   "fecha": "2026-12-11",
+   "precio_usd": 4.9049,
+   "precio_eur": 4.5577
   },
   {
    "indice": "FTSE 100",
@@ -12925,12 +12925,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 575.2,
-   "cierre": 565.0,
-   "cierre_anterior": 575.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 7.2929,
-   "precio_eur": 6.7765
+   "apertura": 560.4,
+   "cierre": 564.6,
+   "cierre_anterior": 565.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 7.2877,
+   "precio_eur": 6.7717
   },
   {
    "indice": "FTSE 100",
@@ -12944,12 +12944,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 6223.0,
-   "cierre": 6141.0,
-   "cierre_anterior": 6194.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 79.2663,
-   "precio_eur": 73.6543
+   "apertura": 6016.0,
+   "cierre": 6121.0,
+   "cierre_anterior": 6141.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 79.0082,
+   "precio_eur": 73.4144
   },
   {
    "indice": "FTSE 100",
@@ -12963,12 +12963,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1415.0,
-   "cierre": 1413.8,
-   "cierre_anterior": 1415.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 18.2489,
-   "precio_eur": 16.9569
+   "apertura": 1378.0,
+   "cierre": 1424.6,
+   "cierre_anterior": 1413.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 18.3883,
+   "precio_eur": 17.0864
   },
   {
    "indice": "FTSE 100",
@@ -12982,12 +12982,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1182.0,
-   "cierre": 1151.5,
-   "cierre_anterior": 1184.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 14.8632,
-   "precio_eur": 13.8109
+   "apertura": 1138.5,
+   "cierre": 1142.5,
+   "cierre_anterior": 1151.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 14.7471,
+   "precio_eur": 13.703
   },
   {
    "indice": "FTSE 100",
@@ -13001,12 +13001,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 324.4,
-   "cierre": 317.6,
-   "cierre_anterior": 321.7,
-   "fecha": "2026-12-10",
-   "precio_usd": 4.0995,
-   "precio_eur": 3.8092
+   "apertura": 316.0,
+   "cierre": 323.3,
+   "cierre_anterior": 317.6,
+   "fecha": "2026-12-11",
+   "precio_usd": 4.1731,
+   "precio_eur": 3.8776
   },
   {
    "indice": "FTSE 100",
@@ -13020,12 +13020,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 929.6,
-   "cierre": 919.4,
-   "cierre_anterior": 928.2,
-   "fecha": "2026-12-10",
-   "precio_usd": 11.8674,
-   "precio_eur": 11.0272
+   "apertura": 921.8,
+   "cierre": 925.0,
+   "cierre_anterior": 919.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 11.9396,
+   "precio_eur": 11.0943
   },
   {
    "indice": "FTSE 100",
@@ -13039,12 +13039,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3310.0,
-   "cierre": 3272.0,
-   "cierre_anterior": 3298.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 42.2341,
-   "precio_eur": 39.2439
+   "apertura": 3256.0,
+   "cierre": 3280.0,
+   "cierre_anterior": 3272.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 42.3373,
+   "precio_eur": 39.3398
   },
   {
    "indice": "FTSE 100",
@@ -13058,12 +13058,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 3807.0,
-   "cierre": 3778.0,
-   "cierre_anterior": 3820.5,
-   "fecha": "2026-12-10",
-   "precio_usd": 48.7654,
-   "precio_eur": 45.3128
+   "apertura": 3721.5,
+   "cierre": 3591.5,
+   "cierre_anterior": 3778.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 46.3581,
+   "precio_eur": 43.0759
   },
   {
    "indice": "FTSE 100",
@@ -13077,12 +13077,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1202.5,
-   "cierre": 1186.5,
-   "cierre_anterior": 1198.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 15.315,
-   "precio_eur": 14.2307
+   "apertura": 1207.0,
+   "cierre": 1236.0,
+   "cierre_anterior": 1186.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 15.9539,
+   "precio_eur": 14.8244
   },
   {
    "indice": "FTSE 100",
@@ -13096,12 +13096,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2827.0,
-   "cierre": 2783.0,
-   "cierre_anterior": 2825.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 35.9222,
-   "precio_eur": 33.3789
+   "apertura": 2724.0,
+   "cierre": 2770.0,
+   "cierre_anterior": 2783.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 35.7544,
+   "precio_eur": 33.223
   },
   {
    "indice": "FTSE 100",
@@ -13115,12 +13115,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 7745.0,
-   "cierre": 7635.0,
-   "cierre_anterior": 7750.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 98.5505,
-   "precio_eur": 91.5731
+   "apertura": 7495.0,
+   "cierre": 7600.0,
+   "cierre_anterior": 7635.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 98.0987,
+   "precio_eur": 91.1533
   },
   {
    "indice": "FTSE 100",
@@ -13134,12 +13134,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2703.0,
-   "cierre": 2723.0,
-   "cierre_anterior": 2722.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 35.1477,
-   "precio_eur": 32.6593
+   "apertura": 2686.0,
+   "cierre": 2679.0,
+   "cierre_anterior": 2723.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 34.5798,
+   "precio_eur": 32.1315
   },
   {
    "indice": "FTSE 100",
@@ -13153,12 +13153,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1956.0,
-   "cierre": 1948.5,
-   "cierre_anterior": 1962.5,
-   "fecha": "2026-12-10",
-   "precio_usd": 25.1507,
-   "precio_eur": 23.37
+   "apertura": 1866.0,
+   "cierre": 1888.5,
+   "cierre_anterior": 1948.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 24.3762,
+   "precio_eur": 22.6504
   },
   {
    "indice": "FTSE 100",
@@ -13172,12 +13172,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 70.44,
-   "cierre": 69.54,
-   "cierre_anterior": 71.28,
-   "fecha": "2026-12-10",
-   "precio_usd": 0.8976,
-   "precio_eur": 0.8341
+   "apertura": 69.1,
+   "cierre": 69.9,
+   "cierre_anterior": 69.54,
+   "fecha": "2026-12-11",
+   "precio_usd": 0.9022,
+   "precio_eur": 0.8384
   },
   {
    "indice": "FTSE 100",
@@ -13191,12 +13191,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 549.4,
-   "cierre": 540.0,
-   "cierre_anterior": 543.6,
-   "fecha": "2026-12-10",
-   "precio_usd": 6.9702,
-   "precio_eur": 6.4767
+   "apertura": 537.4,
+   "cierre": 544.4,
+   "cierre_anterior": 540.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 7.027,
+   "precio_eur": 6.5295
   },
   {
    "indice": "FTSE 100",
@@ -13210,12 +13210,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 5131.0,
-   "cierre": 5045.0,
-   "cierre_anterior": 5078.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 65.1195,
-   "precio_eur": 60.509
+   "apertura": 5032.0,
+   "cierre": 5098.0,
+   "cierre_anterior": 5045.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 65.8036,
+   "precio_eur": 61.1447
   },
   {
    "indice": "FTSE 100",
@@ -13229,10 +13229,10 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1597.0,
+   "apertura": 1560.0,
    "cierre": 1571.0,
-   "cierre_anterior": 1595.0,
-   "fecha": "2026-12-10",
+   "cierre_anterior": 1571.0,
+   "fecha": "2026-12-11",
    "precio_usd": 20.278,
    "precio_eur": 18.8423
   },
@@ -13248,12 +13248,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 110.5,
-   "cierre": 111.4,
-   "cierre_anterior": 109.95,
-   "fecha": "2026-12-10",
-   "precio_usd": 1.4379,
-   "precio_eur": 1.3361
+   "apertura": 112.0,
+   "cierre": 115.5,
+   "cierre_anterior": 111.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 1.4908,
+   "precio_eur": 1.3853
   },
   {
    "indice": "FTSE 100",
@@ -13267,12 +13267,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2384.0,
-   "cierre": 2342.0,
-   "cierre_anterior": 2380.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 30.2299,
-   "precio_eur": 28.0896
+   "apertura": 2286.0,
+   "cierre": 2338.0,
+   "cierre_anterior": 2342.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 30.1783,
+   "precio_eur": 28.0416
   },
   {
    "indice": "FTSE 100",
@@ -13286,12 +13286,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2764.0,
-   "cierre": 2739.0,
-   "cierre_anterior": 2744.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 35.3543,
-   "precio_eur": 32.8512
+   "apertura": 2750.0,
+   "cierre": 2800.0,
+   "cierre_anterior": 2739.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 36.1416,
+   "precio_eur": 33.5828
   },
   {
    "indice": "FTSE 100",
@@ -13305,12 +13305,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 432.2,
-   "cierre": 411.5,
-   "cierre_anterior": 433.6,
-   "fecha": "2026-12-10",
-   "precio_usd": 5.3115,
-   "precio_eur": 4.9355
+   "apertura": 406.5,
+   "cierre": 404.7,
+   "cierre_anterior": 411.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 5.2238,
+   "precio_eur": 4.8539
   },
   {
    "indice": "FTSE 100",
@@ -13324,12 +13324,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 919.2,
-   "cierre": 907.2,
-   "cierre_anterior": 926.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 11.7099,
-   "precio_eur": 10.8808
+   "apertura": 891.0,
+   "cierre": 905.6,
+   "cierre_anterior": 907.2,
+   "fecha": "2026-12-11",
+   "precio_usd": 11.6892,
+   "precio_eur": 10.8616
   },
   {
    "indice": "FTSE 100",
@@ -13343,12 +13343,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 14890.0,
-   "cierre": 14710.0,
-   "cierre_anterior": 14870.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 189.8726,
-   "precio_eur": 176.4296
+   "apertura": 14550.0,
+   "cierre": 14610.0,
+   "cierre_anterior": 14710.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 188.5818,
+   "precio_eur": 175.2302
   },
   {
    "indice": "FTSE 100",
@@ -13362,12 +13362,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1190.5,
-   "cierre": 1210.0,
-   "cierre_anterior": 1189.5,
-   "fecha": "2026-12-10",
-   "precio_usd": 15.6183,
-   "precio_eur": 14.5126
+   "apertura": 1200.0,
+   "cierre": 1225.0,
+   "cierre_anterior": 1210.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 15.812,
+   "precio_eur": 14.6925
   },
   {
    "indice": "FTSE 100",
@@ -13381,12 +13381,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1788.0,
-   "cierre": 1749.0,
-   "cierre_anterior": 1795.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 22.5756,
-   "precio_eur": 20.9773
+   "apertura": 1716.0,
+   "cierre": 1726.0,
+   "cierre_anterior": 1749.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 22.2787,
+   "precio_eur": 20.7014
   },
   {
    "indice": "FTSE 100",
@@ -13400,12 +13400,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 40.68,
-   "cierre": 40.48,
-   "cierre_anterior": 40.68,
-   "fecha": "2026-12-10",
-   "precio_usd": 43.5644,
-   "precio_eur": 40.48
+   "apertura": 40.28,
+   "cierre": 40.36,
+   "cierre_anterior": 40.48,
+   "fecha": "2026-12-11",
+   "precio_usd": 43.4352,
+   "precio_eur": 40.36
   },
   {
    "indice": "FTSE 100",
@@ -13419,12 +13419,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1526.5,
-   "cierre": 1502.5,
-   "cierre_anterior": 1526.5,
-   "fecha": "2026-12-10",
-   "precio_usd": 19.3939,
-   "precio_eur": 18.0208
+   "apertura": 1484.5,
+   "cierre": 1519.5,
+   "cierre_anterior": 1502.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 19.6133,
+   "precio_eur": 18.2247
   },
   {
    "indice": "FTSE 100",
@@ -13438,12 +13438,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2026.0,
-   "cierre": 2008.0,
-   "cierre_anterior": 2022.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 25.9187,
-   "precio_eur": 24.0837
+   "apertura": 1990.0,
+   "cierre": 1989.0,
+   "cierre_anterior": 2008.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 25.6735,
+   "precio_eur": 23.8558
   },
   {
    "indice": "FTSE 100",
@@ -13457,12 +13457,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 7190.0,
-   "cierre": 7175.0,
-   "cierre_anterior": 7190.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 92.6129,
-   "precio_eur": 86.0559
+   "apertura": 7010.0,
+   "cierre": 7220.0,
+   "cierre_anterior": 7175.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 93.1938,
+   "precio_eur": 86.5956
   },
   {
    "indice": "FTSE 100",
@@ -13476,12 +13476,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 363.9,
-   "cierre": 361.8,
-   "cierre_anterior": 361.6,
-   "fecha": "2026-12-10",
-   "precio_usd": 4.67,
-   "precio_eur": 4.3394
+   "apertura": 362.5,
+   "cierre": 365.9,
+   "cierre_anterior": 361.8,
+   "fecha": "2026-12-11",
+   "precio_usd": 4.7229,
+   "precio_eur": 4.3886
   },
   {
    "indice": "FTSE 100",
@@ -13495,12 +13495,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 1096.0,
-   "cierre": 1076.5,
-   "cierre_anterior": 1101.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 13.8952,
-   "precio_eur": 12.9114
+   "apertura": 1054.0,
+   "cierre": 1069.5,
+   "cierre_anterior": 1076.5,
+   "fecha": "2026-12-11",
+   "precio_usd": 13.8048,
+   "precio_eur": 12.8274
   },
   {
    "indice": "FTSE 100",
@@ -13514,12 +13514,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2996.0,
-   "cierre": 2900.0,
-   "cierre_anterior": 3002.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 37.4324,
-   "precio_eur": 34.7822
+   "apertura": 2852.0,
+   "cierre": 2972.0,
+   "cierre_anterior": 2900.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 38.3617,
+   "precio_eur": 35.6457
   },
   {
    "indice": "FTSE 100",
@@ -13533,12 +13533,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 460.0,
-   "cierre": 457.4,
-   "cierre_anterior": 465.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 5.904,
-   "precio_eur": 5.486
+   "apertura": 462.0,
+   "cierre": 461.0,
+   "cierre_anterior": 457.4,
+   "fecha": "2026-12-11",
+   "precio_usd": 5.9505,
+   "precio_eur": 5.5292
   },
   {
    "indice": "FTSE 100",
@@ -13552,10 +13552,10 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2652.0,
+   "apertura": 2538.0,
    "cierre": 2588.0,
-   "cierre_anterior": 2664.0,
-   "fecha": "2026-12-10",
+   "cierre_anterior": 2588.0,
+   "fecha": "2026-12-11",
    "precio_usd": 33.4052,
    "precio_eur": 31.0401
   },
@@ -13571,12 +13571,12 @@
     "FTSE 100"
    ],
    "moneda_lista": "GBp",
-   "apertura": 2982.0,
-   "cierre": 2944.0,
-   "cierre_anterior": 2988.0,
-   "fecha": "2026-12-10",
-   "precio_usd": 38.0003,
-   "precio_eur": 35.3099
+   "apertura": 2878.0,
+   "cierre": 2932.0,
+   "cierre_anterior": 2944.0,
+   "fecha": "2026-12-11",
+   "precio_usd": 37.8454,
+   "precio_eur": 35.166
   },
   {
    "indice": "Nikkei 225",
