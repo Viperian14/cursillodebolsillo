@@ -1,0 +1,30 @@
+name: datos-swing
+on: push
+permissions:
+  contents: write
+jobs:
+  bajar:
+    if: github.ref == 'refs/heads/datos-swing-13dic'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p datos_swing
+          python3 - <<'PY'
+          import json,urllib.request,csv
+          S={'NQ_F':'NQ=F','ES_F':'ES=F','YM_F':'YM=F','NKD_F':'NKD=F','GC_F':'GC=F','SI_F':'SI=F','CL_F':'CL=F','NG_F':'NG=F','KC_F':'KC=F','CC_F':'CC=F','6E_F':'6E=F','BTC_F':'BTC=F','XRP_F':'XRP-USD','IBEX':'^IBEX','DAX':'^GDAXI'}
+          for k,s in S.items():
+            try:
+              u=f'https://query1.finance.yahoo.com/v8/finance/chart/{s}?interval=5m&range=1mo'
+              r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30))['chart']['result'][0]
+              q=r['indicators']['quote'][0]
+              with open(f'datos_swing/{k}_5m.csv','w',newline='') as f:
+                w=csv.writer(f); w.writerow(['ts','o','h','l','c','v'])
+                for i,t in enumerate(r['timestamp']):
+                  if q['close'][i] is None: continue
+                  w.writerow([t,q['open'][i],q['high'][i],q['low'][i],q['close'][i],q['volume'][i] or 0])
+              print(k,'ok',len(r['timestamp']))
+            except Exception as e: print(k,'ERR',e)
+          PY
+          git config user.name bot; git config user.email bot@example.com
+          git add datos_swing && git commit -m datos && git push
