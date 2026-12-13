@@ -19,6 +19,13 @@ from zoneinfo import ZoneInfo
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def leer_web():
+    """index.html sin cifrar (la web va cifrada en el repositorio; la llave está en el secreto CDB_LLAVE)."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import web_clave
+    return web_clave.leer(os.path.join(ROOT, 'index.html'))
+
 TZ = ZoneInfo('Europe/Madrid')
 TOKEN = os.environ.get('TELEGRAM_TOKEN', '').strip()
 CHAT = os.environ.get('TELEGRAM_CHAT_ID', '').strip()
@@ -97,7 +104,7 @@ def _js_objeto(s, i):
 
 
 def leer_calendario():
-    html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    html = leer_web()
     cal, earn, dest = [], [], None
     for line in html.splitlines():
         t = line.strip()
@@ -119,7 +126,7 @@ def leer_calendario():
 
 def leer_explicaciones():
     """KIND_X de la web: la explicación corta de cada tipo de dato (la misma que sale en el Calendario)."""
-    html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    html = leer_web()
     i = html.find('var KIND_X = {')
     if i < 0:
         return {}

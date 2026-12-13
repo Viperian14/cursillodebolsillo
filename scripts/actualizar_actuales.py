@@ -11,6 +11,13 @@ from zoneinfo import ZoneInfo
 import urllib.request, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def leer_web():
+    """index.html sin cifrar (la web va cifrada en el repositorio; la llave está en el secreto CDB_LLAVE)."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import web_clave
+    return web_clave.leer(os.path.join(ROOT, 'index.html'))
+
 BLS_KEY = os.environ.get('BLS_KEY', '')
 FRED_KEY = os.environ.get('FRED_KEY', '')
 MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
@@ -681,7 +688,7 @@ def intentar_earn(e):
 
 
 def barrido_earn(cur):
-    html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    html = leer_web()
     hoy = dt.datetime.now(dt.timezone.utc).date().isoformat()
     nuevos = 0
     for e in earn_pendientes(html, cur, hoy)[:AV_MAX]:
@@ -838,7 +845,7 @@ def calc_banco_canada(ev, d):
 
 def gate():
     """Código 0 solo si hoy hay subasta de letras de EE. UU. o decisión de la Fed en el calendario."""
-    html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    html = leer_web()
     today = dt.datetime.now(dt.timezone.utc).date().isoformat()
     for line in html.splitlines():
         if line.lstrip().startswith("{ d: '%s'" % today) and ', p:' not in line and ("k: 'auction'" in line or "k: 'fed'" in line):
@@ -1091,7 +1098,7 @@ def subir():
 
 
 def eventos_pendientes(cur, hoy=None):
-    html = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+    html = leer_web()
     today = hoy or dt.datetime.now(dt.timezone.utc).date().isoformat()
     have = {(i['d'], i['match']) for i in cur.get('items', []) if 'match' in i}
     return [e for e in pending_events(html, today) if (e['d'], e['ev']) not in have]

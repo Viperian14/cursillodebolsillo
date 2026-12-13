@@ -1,10 +1,12 @@
 name: Operativas para el bot
 
-# Genera operativas.json (lo lee el bot de NinjaTrader, ViperBot) cada vez que cambia index.html en main.
+# Genera las operativas cada vez que cambia index.html en main.
+# operativas_nt.json: cifradas para NinjaTrader (su llave sale de CDB_LLAVE: python3 scripts/web_clave.py llave-nt).
+# operativas.json (sin cifrar) solo se guarda mientras la web no esté cifrada; con la web cifrada se quita del repositorio.
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'scripts/generar_operativas.js', 'scripts/telegram_codigos.py']
+    paths: ['index.html', 'accesos.json', 'scripts/generar_operativas.js', 'scripts/telegram_codigos.py', 'scripts/web_clave.py']
   workflow_dispatch:
 
 permissions:
@@ -17,11 +19,18 @@ concurrency:
 jobs:
   generar:
     runs-on: ubuntu-latest
+    env:
+      CDB_LLAVE: ${{ secrets.CDB_LLAVE }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: '20' }
-      - run: node scripts/generar_operativas.js index.html operativas.json
+      - run: pip install -q cryptography
+      - name: Generar operativas
+        run: |
+          python3 scripts/web_clave.py leer index.html > "$RUNNER_TEMP/web.html"
+          node scripts/generar_operativas.js "$RUNNER_TEMP/web.html" operativas.json
+          if [ -n "$CDB_LLAVE" ]; then python3 scripts/web_clave.py nt operativas.json operativas_nt.json; fi
       - name: Códigos del indicador a Telegram
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
@@ -31,7 +40,12 @@ jobs:
         run: |
           git config user.name "bot-operativas"
           git config user.email "bot@users.noreply.github.com"
-          git add operativas.json
+          [ -f operativas_nt.json ] && git add operativas_nt.json
+          if python3 scripts/web_clave.py estado | grep -q '^index.html cifrada'; then
+            git rm -q --cached --ignore-unmatch operativas.json
+          else
+            git add operativas.json
+          fi
           [ -f telegram_estado.json ] && git add telegram_estado.json
           if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
           git commit -q -m "Operativas para el bot $(date -u +%F\ %H:%M)"

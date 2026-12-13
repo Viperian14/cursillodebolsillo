@@ -28,13 +28,15 @@ concurrency:
 jobs:
   agenda:
     runs-on: ubuntu-latest
+    env:
+      CDB_LLAVE: ${{ secrets.CDB_LLAVE }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q pillow
+      - run: pip install -q pillow cryptography
       - name: Mandar la agenda
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
