@@ -94256,7 +94256,27 @@ var KEYLV = { "NQ-2026-11-14": [29145.25, 28729.75, 28240.25, 27950, 27831, 2735
       plan: 'Retroceso a 3.762‑3.770 con vela de gatillo alcista en M5/M15; entro al cierre de esa vela. Stop bajo 3.750. Objetivos 3.785 y 3.800.',
       goals: [['3.785', 'miss'], ['3.800', 'miss']],
       pasa: 'Llegó a la zona a las 16:00. A las 16:40 la vela verde con mecha de rechazo hasta ≈3.765 cerró en ≈3.770,3 (entrada). No pasó de ≈3.775,4 y la vela M15 de las 16:45 cerró en ≈3.759, bajo 3.762: salida por el filtro. Después bajó a ≈3.740 (19:00).',
-      res: 'Fallo parcial: salida por el filtro M15 (≈3.759), ≈11 puntos de pérdida.' }
+      res: 'Fallo parcial: salida por el filtro M15 (≈3.759), ≈11 puntos de pérdida.' },
+    { asset: 'NQ', date: '2026-12-11', mode: 'intra', dir: 'Corto', setup: 'Corto de rebote (25.870‑25.900)', out: 'loss', match: 'Exacta',
+      plan: 'Rechazo en 25.870‑25.900 con vela de gatillo bajista en M5/M15; entro al cierre de esa vela. Stop sobre 25.950. Objetivos 25.800 y 25.700.',
+      goals: [['25.800', 'miss'], ['25.700', 'miss']],
+      pasa: 'A las 11:00 la vela rosa oscuro con mecha hasta ≈25.918 cerró en ≈25.877 (entrada). A las 11:05‑11:10 la subida pasó por 25.950 y tocó el stop. Después siguió hasta ≈26.190 (13:00) y ≈26.520 (17:30).',
+      res: 'Fallo: stop en 25.950, ≈73 puntos de pérdida.' },
+    { asset: 'NQ', date: '2026-12-11', mode: 'intra', dir: 'Largo', setup: 'Largo de ruptura (sobre 26.030)', out: 'win', match: 'Exacta',
+      plan: 'Cierre M15 sobre 26.030; entro en el retesteo 26.020‑26.040. Stop bajo 25.965. Objetivos 26.130 y 26.200.',
+      goals: [['26.130', 'hit'], ['26.200', 'near']],
+      pasa: 'La vela M15 de las 11:45 cerró en ≈26.050, sobre 26.030. A las 12:00 retesteó con mecha hasta ≈26.030 y cerró en ≈26.054 (entrada). Llegó a 26.130 hacia las 12:40 y a las 13:00 se quedó en ≈26.198, a 2 puntos de 26.200; el SL+ (75 %, va contra H4 y H1) la cerró en la bajada de las 13:15. El stop no se tocó.',
+      res: 'Ganadora en el 1.er objetivo: de ≈26.054 a 26.130, ≈76 puntos; después la cerró el SL+.' },
+    { asset: 'ES', date: '2026-12-11', mode: 'intra', dir: 'Largo', setup: 'Largo de ruptura (sobre 7.052)', out: 'win', match: 'Exacta',
+      plan: 'Cierre M15 sobre 7.052; entro en el retesteo 7.050‑7.054. Stop bajo 7.042. Objetivos 7.065 y 7.098.',
+      goals: [['7.065', 'hit'], ['7.098', 'miss']],
+      pasa: 'La vela M15 de las 11:15 cerró en ≈7.053,50, pero el primer retesteo (11:30) cerró por debajo de 7.052. Segunda ruptura: la vela M15 de las 11:30 cerró en ≈7.055,50 y a las 11:45 la vela roja volvió a ≈7.054 y cerró en ≈7.054 (entrada). Subió a ≈7.062,50 (≈77 % del camino) y a las 12:30 la mecha hasta ≈7.053 tocó el SL+ (≈7.055). Esa misma vela cerró en ≈7.061 tras volver a la zona: reentrada. Llegó a 7.065 a las 12:35 (máximo ≈7.083 a las 12:55) y el SL+ (75 %) la cerró en la bajada de las 13:30. 7.098 llegó por la tarde, ya sin la operativa. El stop no se tocó.',
+      res: 'Ganadora en el 1.er objetivo con la reentrada: la primera entrada salió por el SL+ (≈+1 punto) y la reentrada fue de ≈7.061 a 7.065 (≈+4 puntos).' },
+    { asset: 'GC', date: '2026-12-11', mode: 'intra', dir: 'Corto', setup: 'Corto de rebote (3.762‑3.772)', out: 'win', match: 'Exacta', doble: true,
+      plan: 'Rechazo en 3.762‑3.772 con vela de gatillo bajista en M5/M15; entro al cierre de esa vela. Stop sobre 3.782. Objetivos 3.745 y 3.730.',
+      goals: [['3.745', 'hit'], ['3.730', 'hit']],
+      pasa: 'A las 12:45 la vela roja con mecha hasta ≈3.763,3 cerró en ≈3.759,7 (entrada). Llegó a 3.745 hacia las 13:40 (mínimo ≈3.743,5) y a 3.730 con la mecha de las 14:00 (≈3.729,4), sin que el SL+ se tocara entre medias. El stop no se tocó.',
+      res: 'Ganadora: de ≈3.759,7 a 3.730, ≈29,7 puntos.' }
   ];
   var NOACT = [
     ['GC', '2026-10-12', 'Largo de rebote (4.197‑4.193)', 'El precio atravesó la zona sin rechazo alcista y siguió cayendo.'],
@@ -94495,7 +94515,15 @@ var KEYLV = { "NQ-2026-11-14": [29145.25, 28729.75, 28240.25, 27950, 27831, 2735
     ['NQ', '2026-12-10', 'Largo de ruptura (sobre 26.730)', 'La vela M15 de las 15:15 cerró en ≈26.970, pero el retesteo no llegó (la vela de las 16:00 bajó a ≈26.748 y la siguiente cerró por debajo) y la vela M15 de las 16:00 cerró bajo 26.670 (anulada).'],
     ['ES', '2026-12-10', 'Largo de pullback (7.180‑7.188)', 'Tocó la zona a las 15:15‑15:20 y a las 16:05 sin vela de gatillo válida (la cian de las 16:05 cerró en ≈7.207, por encima del objetivo 7.200); la vela M15 de las 16:15 cerró bajo 7.170 (anulada).'],
     ['ES', '2026-12-10', 'Largo de ruptura (sobre 7.244)', 'La vela M15 de las 15:30 cerró en ≈7.253, pero el primer retesteo (15:45) cerró en ≈7.241,50, por debajo, y la vela M15 de las 15:45 cerró en ≈7.233,50, bajo 7.234 (anulada).'],
-    ['GC', '2026-12-10', 'Largo de ruptura (sobre 3.823)', 'Sin cierre M15 por encima: antes del IPC llegó a ≈3.832 con mecha, pero la vela M15 de las 14:15 cerró en ≈3.819.']
+    ['GC', '2026-12-10', 'Largo de ruptura (sobre 3.823)', 'Sin cierre M15 por encima: antes del IPC llegó a ≈3.832 con mecha, pero la vela M15 de las 14:15 cerró en ≈3.819.'],
+    ['NQ', '2026-12-11', 'Corto de ruptura (bajo 25.650)', 'No llegó: el mínimo después del análisis fue ≈25.700 (10:30) y luego subió.'],
+    ['NQ', '2026-12-11', 'Largo de pullback (25.470‑25.500)', 'No llegó: el mínimo del día fue ≈25.660 (09:15).'],
+    ['ES', '2026-12-11', 'Corto de rebote (7.032‑7.040)', 'Atravesó la zona a las 11:05‑11:10 sin vela de gatillo y la vela M15 de las 11:15 cerró en ≈7.053,50, sobre 7.050 (anulada).'],
+    ['ES', '2026-12-11', 'Corto de ruptura (bajo 6.990)', 'No llegó: el mínimo del día (≈6.991) fue antes del análisis y después subió.'],
+    ['ES', '2026-12-11', 'Largo de pullback (6.955‑6.962)', 'No llegó: mínimo del día ≈6.991.'],
+    ['GC', '2026-12-11', 'Largo de pullback (3.719‑3.725)', 'A las 15:50 atravesó la zona sin vela de gatillo (la vela verde cerró en ≈3.717,5, bajo la zona) y la vela M15 de las 15:45 cerró en ≈3.710,6, bajo 3.712 (anulada).'],
+    ['GC', '2026-12-11', 'Corto de ruptura (bajo 3.712)', 'La vela M15 de las 15:45 cerró en ≈3.710,6, pero el primer retesteo (16:00) cerró en ≈3.717, por encima, y no volvió a cerrar en M15 bajo 3.712.'],
+    ['GC', '2026-12-11', 'Largo de ruptura (sobre 3.783)', 'No llegó: máximo del día ≈3.763.']
   ];
   var SWING = [
     { asset: 'NQ', date: '2026-10-11', mode: 'swing', dir: 'Corto', setup: 'Corto de ruptura y retesteo', out: 'win', match: 'Exacta', doble: true,
