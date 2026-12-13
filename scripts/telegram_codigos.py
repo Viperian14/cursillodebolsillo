@@ -67,6 +67,13 @@ def main():
             print('No he podido quitar el intradía fijado antiguo:', e)
         estado = {'v': 2}
     sw, it = codigos(hoy)
+    # fin de semana: el swing nuevo empieza el lunes; si hoy no hay ninguno vigente, mando el de los próximos días
+    if not sw:
+        from datetime import timedelta
+        for k in (1, 2, 3):
+            sw = codigos((ahora + timedelta(days=k)).strftime('%Y-%m-%d'))[0]
+            if sw:
+                break
     enviados = []
     for clave, cod, titulo in (('intradia', it, f'📈 Código INTRADÍA · {fecha}'),
                                ('swing', sw, '📊 Código SWING (semana)')):
