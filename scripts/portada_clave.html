@@ -1,0 +1,140 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+__MARCA__
+<title>CdB · Cursillo de Bolsillo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0e1620">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CdB"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+html, body { margin: 0; background: #0a0f0c; color: #e8efe9; font-family: 'IBM Plex Sans', system-ui, sans-serif; }
+#home { position: fixed; inset: 0; overflow: hidden; background: #0a0f0c; --hero: url(__HERO__); }
+#home .bg { position: absolute; inset: -6%; background: var(--hero) center / cover; filter: blur(40px) brightness(.5) saturate(1.1); }
+#home .stage { position: absolute; inset: 0; container-type: inline-size; }
+#home .pic { position: absolute; inset: 0; background: var(--hero) center 18% / cover; }
+#home .bubble { position: absolute; left: 50%; bottom: 14%; transform: translateX(-50%); width: 36%; max-width: 520px; font: inherit; font-weight: 600; text-align: center; cursor: pointer;
+  color: #e1d3a8; background: rgba(10,15,12,0.62); border: 2px solid #e1d3a8; border-radius: 999px; padding: 1.4cqw 1cqw; line-height: 1.15;
+  font-size: clamp(12px, 3.1cqw, 30px); letter-spacing: 0.02em; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+#home .estado { position: absolute; left: 50%; bottom: 7%; transform: translateX(-50%); font-size: clamp(12px, 1.6cqw, 18px); color: #e1d3a8; opacity: .85; white-space: nowrap; }
+@media (max-aspect-ratio: 4/5) {
+  #home .stage { inset: auto; left: -30%; right: -30%; top: 50%; transform: translateY(-50%); aspect-ratio: 3 / 2; }
+  #home .pic { background-position: center; background-size: 100% 100%; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(to bottom, transparent, #000 14%, #000 86%, transparent); }
+  #home .stage .bubble { width: 30%; font-size: 2.1cqw; padding: 1.1cqw .6cqw; bottom: 15%; border-width: 1.5px; }
+  #home .stage .estado { font-size: 1.6cqw; bottom: 8%; }
+}
+#home .bubble:hover, #home .bubble:focus-visible { background: #e1d3a8; color: #0a0f0c; outline: none; }
+#acceso { position: fixed; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 16px; }
+#acceso[hidden], #home .bubble[hidden], #home .estado[hidden] { display: none; }
+#acceso form { width: 100%; max-width: 340px; background: #131b15; border: 1px solid #e1d3a8; border-radius: 12px; padding: 22px 22px 18px; box-shadow: 0 10px 30px rgba(0,0,0,.6); display: grid; gap: 12px; }
+#acceso h2 { margin: 0 0 4px; font-size: 20px; font-weight: 600; color: #e1d3a8; text-align: center; }
+#acceso label { display: grid; gap: 5px; font-size: 13px; color: #a9b8ad; }
+#acceso input[type=text], #acceso input[type=password] { font: inherit; font-size: 16px; color: #e8efe9; background: #0a0f0c; border: 1px solid #3a4a3e; border-radius: 8px; padding: 10px 12px; }
+#acceso input:focus { outline: none; border-color: #e1d3a8; }
+#acceso .rec { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #e8efe9; cursor: pointer; }
+#acceso .rec input { width: 18px; height: 18px; accent-color: #e1d3a8; margin: 0; }
+#acceso button { font: inherit; font-weight: 600; font-size: 16px; color: #0a0f0c; background: #e1d3a8; border: 0; border-radius: 999px; padding: 11px; cursor: pointer; }
+#acceso button:disabled { opacity: .6; cursor: wait; }
+#acceso .err { min-height: 18px; margin: 0; font-size: 13px; color: #e07a6a; text-align: center; }
+#acceso .x { position: absolute; top: 14px; right: 18px; background: none; color: #e1d3a8; font-size: 28px; padding: 0 6px; }
+</style>
+</head><body>
+<div id="home"><div class="bg"></div><div class="stage"><div class="pic" role="img" aria-label="Cursillo de Bolsillo: un toro verde y un oso rojo frente a frente"></div>
+<button type="button" class="bubble" id="entrar" hidden>Bienvenido · Bienvenida</button>
+<div class="estado" id="estado">Abriendo…</div></div></div>
+
+<div id="acceso" hidden>
+<button type="button" class="x" id="cerrar" aria-label="Cerrar">×</button>
+<form id="form" method="post" action="#" autocomplete="on">
+  <h2>Entrar</h2>
+  <label>Usuario<input type="text" id="usuario" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required></label>
+  <label>Clave<input type="password" id="clave" name="password" autocomplete="current-password" required></label>
+  <label class="rec"><input type="checkbox" id="recordar" checked><span id="rectxt">Recordarme hoy</span></label>
+  <button type="submit" id="boton">Entrar</button>
+  <p class="err" id="err" role="alert"></p>
+</form>
+</div>
+
+<script id="cdb-sobres" type="application/octet-stream">
+__SOBRES__
+</script>
+<script>
+(function () {
+  var ITER = __ITER__, ACCESOS = __ACCESOS__, SIEMPRE = __SIEMPRE__, K = 'cdb-acceso';
+  var $ = function (id) { return document.getElementById(id); };
+  function bytes(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
+  function b64(u) { var s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
+  function hoy() { return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Madrid', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); }
+  function leer(st) { try { return JSON.parse(st.getItem(K) || 'null'); } catch (e) { return null; } }
+  function borrar() { try { localStorage.removeItem(K); } catch (e) {} try { sessionStorage.removeItem(K); } catch (e) {} }
+
+  async function abrir(llaveRaw) {
+    var llave = await crypto.subtle.importKey('raw', llaveRaw, 'AES-GCM', false, ['decrypt']);
+    var lineas = $('cdb-sobres').textContent.trim().split('\n');
+    var partes = await Promise.all(lineas.map(async function (l) {
+      var b = await (await fetch('data:application/octet-stream;base64,' + l.trim())).arrayBuffer();
+      var gz = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, llave, b.slice(12));
+      return new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    }));
+    return partes.join('');
+  }
+  function mostrar(html) {
+    var salir = '<script>(function(){var b=document.createElement("button");b.type="button";b.textContent="Salir";b.setAttribute("aria-label","Cerrar sesión");' +
+      'b.style.cssText="position:absolute;top:max(14px,env(safe-area-inset-top));right:16px;z-index:11;font:inherit;font-size:14px;font-weight:600;color:#e1d3a8;background:rgba(10,15,12,.62);border:1.5px solid #e1d3a8;border-radius:999px;padding:6px 14px;cursor:pointer";' +
+      'b.onclick=function(){try{localStorage.removeItem("' + K + '")}catch(e){}try{sessionStorage.removeItem("' + K + '")}catch(e){}location.hash="";location.reload()};' +
+      'var h=document.getElementById("home");if(h)h.appendChild(b);})();<\/script>';
+    var i = html.lastIndexOf('</html>');
+    html = i < 0 ? html + salir : html.slice(0, i) + salir + html.slice(i);
+    document.open(); document.write(html); document.close();
+  }
+  function portada(msg) {
+    $('estado').hidden = !msg; $('estado').textContent = msg || '';
+    $('entrar').hidden = false;
+  }
+
+  if (!window.crypto || !crypto.subtle || typeof DecompressionStream === 'undefined') {
+    $('estado').textContent = 'Este navegador es demasiado antiguo. Actualízalo para entrar.';
+    return;
+  }
+
+  // ¿Ya había entrado en este aparato?
+  (async function () {
+    var s = leer(sessionStorage) || leer(localStorage);
+    if (s && s.k && (!s.d || s.d === 'siempre' || s.d === hoy())) {
+      try { mostrar(await abrir(bytes(s.k))); return; } catch (e) { borrar(); }
+    } else if (s) { borrar(); }
+    portada('');
+  })();
+
+  $('entrar').onclick = function () { $('acceso').hidden = false; $('err').textContent = ''; setTimeout(function () { $('usuario').focus(); }, 50); };
+  $('cerrar').onclick = function () { $('acceso').hidden = true; };
+  ['input', 'change'].forEach(function (ev) { $('usuario').addEventListener(ev, function () {
+    var fijo = SIEMPRE.indexOf($('usuario').value.trim().toLowerCase()) >= 0;
+    $('rectxt').textContent = fijo ? 'Recordarme siempre' : 'Recordarme hoy';
+    if (fijo) $('recordar').checked = true;
+    $('recordar').disabled = fijo;
+  }); });
+
+  $('form').addEventListener('submit', async function (ev) {
+    ev.preventDefault();
+    var u = $('usuario').value.trim().toLowerCase(), c = $('clave').value, a = ACCESOS[u];
+    $('err').textContent = ''; $('boton').disabled = true; $('boton').textContent = 'Entrando…';
+    try {
+      if (!a) throw 0;
+      var base = await crypto.subtle.importKey('raw', new TextEncoder().encode(c), 'PBKDF2', false, ['deriveKey']);
+      var kc = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: bytes(a[0]), iterations: ITER, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+      var raw = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(a[1]) }, kc, bytes(a[2])));
+    } catch (e) {
+      $('err').textContent = 'Usuario o clave incorrectos.'; $('boton').disabled = false; $('boton').textContent = 'Entrar'; return;
+    }
+    $('boton').textContent = 'Abriendo…';
+    var reg = JSON.stringify({ u: u, k: b64(raw), d: SIEMPRE.indexOf(u) >= 0 ? 'siempre' : ($('recordar').checked ? hoy() : null) });
+    borrar();
+    try { ((SIEMPRE.indexOf(u) >= 0 || $('recordar').checked) ? localStorage : sessionStorage).setItem(K, reg); } catch (e) {}
+    try { if (window.PasswordCredential) await navigator.credentials.store(new PasswordCredential({ id: u, password: c })); } catch (e) {}
+    try { mostrar(await abrir(raw)); } catch (e) { $('err').textContent = 'No se pudo abrir la web. Recarga la página.'; $('boton').disabled = false; $('boton').textContent = 'Entrar'; }
+  });
+})();
+</script>
+</body></html>

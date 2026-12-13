@@ -34,12 +34,14 @@ concurrency:
 jobs:
   dato:
     runs-on: ubuntu-latest
+    env:
+      CDB_LLAVE: ${{ secrets.CDB_LLAVE }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q pillow
+      - run: pip install -q pillow cryptography
       - name: Guardar el dato y mandar el aviso
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}

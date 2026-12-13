@@ -1,0 +1,39 @@
+name: Comprobar que la web va cifrada
+
+# Red de seguridad: si alguna vez llega a main index.html o acciones.html sin cifrar, los cifra al momento.
+# (Lo normal es que lleguen ya cifradas: «python3 scripts/web_clave.py cerrar» antes del commit.)
+on:
+  push:
+    branches: [main]
+    paths: ['index.html', 'acciones.html']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cifrar-web
+  cancel-in-progress: false
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    env:
+      CDB_LLAVE: ${{ secrets.CDB_LLAVE }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cifrar si hace falta
+        run: |
+          [ -f accesos.json ] || { echo "Web sin clave todavía (no hay accesos.json)"; exit 0; }
+          pip install -q cryptography
+          if python3 scripts/web_clave.py estado | grep -q ABIERTA; then
+            python3 scripts/web_clave.py cerrar
+            git config user.name "bot-cifrado"
+            git config user.email "bot@users.noreply.github.com"
+            git add index.html acciones.html
+            git commit -q -m "Cifrar la web (había llegado sin cifrar)"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
+            exit 1
+          else
+            echo "Todo cifrado"
+          fi
