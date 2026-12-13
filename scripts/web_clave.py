@@ -214,7 +214,10 @@ def cmd_abrir(km):
 
 
 def cmd_cerrar(km):
-    a = leer_accesos(); kc = llave_contenido(km, crear=True)
+    a = leer_accesos()
+    if not a.get('usuarios'):
+        print('La web todavía no tiene usuarios (accesos.json): no se cifra.'); return
+    kc = llave_contenido(km)
     textos = {f: open(os.path.join(ROOT, f), encoding='utf-8').read() for f in PAGINAS}
     img = hero(list(textos.values()))
     for f, t in textos.items():
