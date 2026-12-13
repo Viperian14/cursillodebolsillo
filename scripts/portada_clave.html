@@ -61,7 +61,7 @@ __SOBRES__
 </script>
 <script>
 (function () {
-  var ITER = __ITER__, ACCESOS = __ACCESOS__, K = 'cdb-acceso';
+  var ITER = __ITER__, ACCESOS = __ACCESOS__, SIEMPRE = __SIEMPRE__, K = 'cdb-acceso';
   var $ = function (id) { return document.getElementById(id); };
   function bytes(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
   function b64(u) { var s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
@@ -101,7 +101,7 @@ __SOBRES__
   // ¿Ya había entrado en este aparato?
   (async function () {
     var s = leer(sessionStorage) || leer(localStorage);
-    if (s && s.k && (!s.d || s.d === hoy())) {
+    if (s && s.k && (!s.d || s.d === 'siempre' || s.d === hoy())) {
       try { mostrar(await abrir(bytes(s.k))); return; } catch (e) { borrar(); }
     } else if (s) { borrar(); }
     portada('');
@@ -123,7 +123,7 @@ __SOBRES__
       $('err').textContent = 'Usuario o clave incorrectos.'; $('boton').disabled = false; $('boton').textContent = 'Entrar'; return;
     }
     $('boton').textContent = 'Abriendo…';
-    var reg = JSON.stringify({ u: u, k: b64(raw), d: $('recordar').checked ? hoy() : null });
+    var reg = JSON.stringify({ u: u, k: b64(raw), d: $('recordar').checked ? (SIEMPRE.indexOf(u) >= 0 ? 'siempre' : hoy()) : null });
     borrar();
     try { ($('recordar').checked ? localStorage : sessionStorage).setItem(K, reg); } catch (e) {}
     try { if (window.PasswordCredential) await navigator.credentials.store(new PasswordCredential({ id: u, password: c })); } catch (e) {}

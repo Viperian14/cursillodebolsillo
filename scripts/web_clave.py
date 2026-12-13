@@ -16,7 +16,8 @@ Uso:
   python3 scripts/web_clave.py abrir                 # descifra index.html y acciones.html para editarlos
   python3 scripts/web_clave.py cerrar                # vuelve a cifrarlos (obligatorio antes del commit)
   python3 scripts/web_clave.py leer index.html       # escribe la página descifrada en la salida (bots)
-  python3 scripts/web_clave.py alta NOMBRE           # da de alta un usuario e imprime su clave (una sola vez)
+  python3 scripts/web_clave.py alta NOMBRE [--siempre]   # alta de un usuario; imprime su clave (una sola vez).
+                                                     #   --siempre: con «Recordarme» no caduca nunca (cuenta de Ian)
   python3 scripts/web_clave.py baja NOMBRE           # quita el usuario de accesos.json
   python3 scripts/web_clave.py nueva-llave CLAVES.json   # cambia la llave del contenido; CLAVES.json = {usuario: clave}
   python3 scripts/web_clave.py nt operativas.json operativas_nt.json   # cifra las operativas para NinjaTrader
@@ -127,10 +128,11 @@ def hero(textos):
 def cifrar_pagina(texto, kc, usuarios, img):
     lineas = '\n'.join(sobre(kc, t) for t in trozos(texto))
     accesos = {u: v for u, v in usuarios.items()}
+    siempre = sorted(leer_accesos().get('siempre', []))
     p = open(PLANTILLA, encoding='utf-8').read()
     return (p.replace('__MARCA__', MARCA).replace('__HERO__', img).replace('__ITER__', str(ITER))
              .replace('__ACCESOS__', json.dumps(accesos, separators=(',', ':'), sort_keys=True))
-             .replace('__SOBRES__', lineas))
+             .replace('__SIEMPRE__', json.dumps(siempre)).replace('__SOBRES__', lineas))
 
 
 def descifrar_pagina(texto, kc):
@@ -241,7 +243,7 @@ def recifrar_todo(km, kc_vieja, kc_nueva, usuarios):
         open(os.path.join(ROOT, f), 'w', encoding='utf-8').write(cifrar_pagina(t, kc_nueva, usuarios, img))
 
 
-def cmd_alta(km, nombre):
+def cmd_alta(km, nombre, siempre=False):
     u = nombre.strip().lower()
     if not re.fullmatch(r'[a-z0-9áéíóúñü._-]{2,30}', u): sys.exit('Nombre de usuario no válido (letras, números, punto o guion).')
     a = leer_accesos(); kc = llave_contenido(km, crear=True); a = leer_accesos()
@@ -249,6 +251,7 @@ def cmd_alta(km, nombre):
     clave = '-'.join(''.join(secrets.choice(abc) for _ in range(4)) for _ in range(3))
     sal = os.urandom(16)
     a['usuarios'][u] = [b64(sal)] + cerrar_con(derivar(clave, sal), kc)
+    if siempre: a['siempre'] = sorted(set(a.get('siempre', [])) | {u})
     guardar_accesos(a)
     recifrar_todo(km, kc, kc, a['usuarios'])
     print('Alta: %s\nClave: %s\n(Apúntala ahora: no se puede recuperar.)' % (u, clave))
@@ -257,7 +260,7 @@ def cmd_alta(km, nombre):
 def cmd_baja(km, nombre):
     u = nombre.strip().lower(); a = leer_accesos()
     if u not in a['usuarios']: sys.exit('No existe el usuario %s' % u)
-    del a['usuarios'][u]; guardar_accesos(a)
+    del a['usuarios'][u]; a['siempre'] = [x for x in a.get('siempre', []) if x != u]; guardar_accesos(a)
     kc = llave_contenido(km); recifrar_todo(km, kc, kc, a['usuarios'])
     print('Baja: %s. Para que su aparato deje de abrir la web, cambia la llave: nueva-llave CLAVES.json' % u)
 
@@ -292,7 +295,7 @@ def main():
     if c == 'abrir': cmd_abrir(km)
     elif c == 'cerrar': cmd_cerrar(km)
     elif c == 'leer': sys.stdout.write(leer(args[1], km))
-    elif c == 'alta': cmd_alta(km, args[1])
+    elif c == 'alta': cmd_alta(km, args[1], '--siempre' in args)
     elif c == 'baja': cmd_baja(km, args[1])
     elif c == 'nueva-llave': cmd_nueva_llave(km, args[1])
     elif c == 'nt':
