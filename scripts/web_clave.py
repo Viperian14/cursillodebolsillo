@@ -17,7 +17,7 @@ Uso:
   python3 scripts/web_clave.py cerrar                # vuelve a cifrarlos (obligatorio antes del commit)
   python3 scripts/web_clave.py leer index.html       # escribe la página descifrada en la salida (bots)
   python3 scripts/web_clave.py alta NOMBRE [--siempre]   # alta de un usuario; imprime su clave (una sola vez).
-                                                     #   --siempre: con «Recordarme» no caduca nunca (cuenta de Ian)
+                                                     #   --siempre: no caduca nunca (cuenta de Ian). Clave elegida: variable CDB_CLAVE_NUEVA
   python3 scripts/web_clave.py baja NOMBRE           # quita el usuario de accesos.json
   python3 scripts/web_clave.py nueva-llave CLAVES.json   # cambia la llave del contenido; CLAVES.json = {usuario: clave}
   python3 scripts/web_clave.py nt operativas.json operativas_nt.json   # cifra las operativas para NinjaTrader
@@ -248,7 +248,7 @@ def cmd_alta(km, nombre, siempre=False):
     if not re.fullmatch(r'[a-z0-9áéíóúñü._-]{2,30}', u): sys.exit('Nombre de usuario no válido (letras, números, punto o guion).')
     a = leer_accesos(); kc = llave_contenido(km, crear=True); a = leer_accesos()
     abc = 'abcdefghjkmnpqrstuvwxyz23456789'
-    clave = '-'.join(''.join(secrets.choice(abc) for _ in range(4)) for _ in range(3))
+    clave = os.environ.get('CDB_CLAVE_NUEVA') or '-'.join(''.join(secrets.choice(abc) for _ in range(4)) for _ in range(3))
     sal = os.urandom(16)
     a['usuarios'][u] = [b64(sal)] + cerrar_con(derivar(clave, sal), kc)
     if siempre: a['siempre'] = sorted(set(a.get('siempre', [])) | {u})

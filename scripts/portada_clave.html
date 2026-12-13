@@ -50,7 +50,7 @@ html, body { margin: 0; background: #0a0f0c; color: #e8efe9; font-family: 'IBM P
   <h2>Entrar</h2>
   <label>Usuario<input type="text" id="usuario" name="username" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" required></label>
   <label>Clave<input type="password" id="clave" name="password" autocomplete="current-password" required></label>
-  <label class="rec"><input type="checkbox" id="recordar" checked>Recordarme hoy</label>
+  <label class="rec"><input type="checkbox" id="recordar" checked><span id="rectxt">Recordarme hoy</span></label>
   <button type="submit" id="boton">Entrar</button>
   <p class="err" id="err" role="alert"></p>
 </form>
@@ -109,6 +109,12 @@ __SOBRES__
 
   $('entrar').onclick = function () { $('acceso').hidden = false; $('err').textContent = ''; setTimeout(function () { $('usuario').focus(); }, 50); };
   $('cerrar').onclick = function () { $('acceso').hidden = true; };
+  ['input', 'change'].forEach(function (ev) { $('usuario').addEventListener(ev, function () {
+    var fijo = SIEMPRE.indexOf($('usuario').value.trim().toLowerCase()) >= 0;
+    $('rectxt').textContent = fijo ? 'Recordarme siempre' : 'Recordarme hoy';
+    if (fijo) $('recordar').checked = true;
+    $('recordar').disabled = fijo;
+  }); });
 
   $('form').addEventListener('submit', async function (ev) {
     ev.preventDefault();
@@ -123,9 +129,9 @@ __SOBRES__
       $('err').textContent = 'Usuario o clave incorrectos.'; $('boton').disabled = false; $('boton').textContent = 'Entrar'; return;
     }
     $('boton').textContent = 'Abriendo…';
-    var reg = JSON.stringify({ u: u, k: b64(raw), d: $('recordar').checked ? (SIEMPRE.indexOf(u) >= 0 ? 'siempre' : hoy()) : null });
+    var reg = JSON.stringify({ u: u, k: b64(raw), d: SIEMPRE.indexOf(u) >= 0 ? 'siempre' : ($('recordar').checked ? hoy() : null) });
     borrar();
-    try { ($('recordar').checked ? localStorage : sessionStorage).setItem(K, reg); } catch (e) {}
+    try { ((SIEMPRE.indexOf(u) >= 0 || $('recordar').checked) ? localStorage : sessionStorage).setItem(K, reg); } catch (e) {}
     try { if (window.PasswordCredential) await navigator.credentials.store(new PasswordCredential({ id: u, password: c })); } catch (e) {}
     try { mostrar(await abrir(raw)); } catch (e) { $('err').textContent = 'No se pudo abrir la web. Recarga la página.'; $('boton').disabled = false; $('boton').textContent = 'Entrar'; }
   });
