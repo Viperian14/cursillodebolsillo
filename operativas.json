@@ -23919,6 +23919,1754 @@
    "niveles": [],
    "desde": "2026-12-11T10:37",
    "hasta": "2026-12-11T22:00"
+  },
+  {
+   "id": "BTC-2026-12-13-S1",
+   "activo": "BTC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    49545,
+    50500
+   ],
+   "stop": 51800,
+   "objetivos": [
+    46500,
+    44525
+   ],
+   "tick": 5,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 50500
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 51800
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de D y contra H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "BTC-2026-12-13-S2",
+   "activo": "BTC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    46000,
+    46700
+   ],
+   "stop": 47900,
+   "objetivos": [
+    44525,
+    42000
+   ],
+   "tick": 5,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 46000
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 46000
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 47900
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 45012,
+     "lbl": "≈44.525‑45.500"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "BTC-2026-12-13-S3",
+   "activo": "BTC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    44525,
+    45500
+   ],
+   "stop": 43000,
+   "objetivos": [
+    47700,
+    49545
+   ],
+   "tick": 5,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 44525
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 43000
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote técnico).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 46350,
+     "lbl": "≈46.000‑46.700"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "CC-2026-12-13-S1",
+   "activo": "CC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    5300,
+    5362
+   ],
+   "stop": 5480,
+   "objetivos": [
+    5000,
+    4860
+   ],
+   "tick": 1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 5362
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 5480
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D, H4 y H1.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 5030,
+     "lbl": "≈5.000‑5.060"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "CC-2026-12-13-S2",
+   "activo": "CC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    5000,
+    5060
+   ],
+   "stop": 5150,
+   "objetivos": [
+    4860,
+    4700
+   ],
+   "tick": 1,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 5000
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 5000
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 5150
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 4905,
+     "lbl": "≈4.860‑4.950"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "CC-2026-12-13-S3",
+   "activo": "CC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    4860,
+    4950
+   ],
+   "stop": 4740,
+   "objetivos": [
+    5150,
+    5362
+   ],
+   "tick": 1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 4860
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 4740
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote estirado).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 5030,
+     "lbl": "≈5.000‑5.060"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "DAX-2026-12-13-S1",
+   "activo": "DAX",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    25454.28,
+    25650
+   ],
+   "stop": 25860,
+   "objetivos": [
+    25058.13,
+    24702.96
+   ],
+   "tick": 0.01,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 25650
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 25860
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "DAX-2026-12-13-S2",
+   "activo": "DAX",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    25058.13,
+    25180
+   ],
+   "stop": 25320,
+   "objetivos": [
+    24702.96,
+    24400
+   ],
+   "tick": 0.01,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 25058.13
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 25058.13
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 25320
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 24801,
+     "lbl": "≈24.702,96‑24.900"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "DAX-2026-12-13-S3",
+   "activo": "DAX",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    24702.96,
+    24900
+   ],
+   "stop": 24550,
+   "objetivos": [
+    25058.13,
+    25454.28
+   ],
+   "tick": 0.01,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 24702.96
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 24550
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote estirado).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "ES-2026-12-13-S1",
+   "activo": "ES",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    7134,
+    7180
+   ],
+   "stop": 7240,
+   "objetivos": [
+    7040.75,
+    6953
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 7180
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 7240
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "ES-2026-12-13-S2",
+   "activo": "ES",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    6953,
+    6980
+   ],
+   "stop": 7045,
+   "objetivos": [
+    6884.75,
+    6768.25
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 6953
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 6953
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 7045
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "ES-2026-12-13-S3",
+   "activo": "ES",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    6953,
+    6990
+   ],
+   "stop": 6880,
+   "objetivos": [
+    7134,
+    7233
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 6953
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 6880
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote estirado).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 7040.75,
+     "lbl": "7.040,75"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "EURUSD-2026-12-13-S1",
+   "activo": "EURUSD",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    1.0875,
+    1.08995
+   ],
+   "stop": 1.0935,
+   "objetivos": [
+    1.08125,
+    1.0756
+   ],
+   "tick": 0.00005,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 1.08995
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 1.0935
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de D y contra H4.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 1.0835,
+     "lbl": "1,08350"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "EURUSD-2026-12-13-S2",
+   "activo": "EURUSD",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    1.08,
+    1.08125
+   ],
+   "stop": 1.085,
+   "objetivos": [
+    1.0756,
+    1.072
+   ],
+   "tick": 0.00005,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 1.08
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 1.08
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 1.085
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "EURUSD-2026-12-13-S3",
+   "activo": "EURUSD",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    1.075,
+    1.076
+   ],
+   "stop": 1.0715,
+   "objetivos": [
+    1.0835,
+    1.0875
+   ],
+   "tick": 0.00005,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 1.075
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 1.0715
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote técnico).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 1.08063,
+     "lbl": "≈1,08000‑1,08125"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "GC-2026-12-13-S1",
+   "activo": "GC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    3716.5,
+    3735
+   ],
+   "stop": 3660,
+   "objetivos": [
+    3800,
+    3835.9
+   ],
+   "tick": 0.1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3716.5
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3660
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de H1 y contra H4 (rebote técnico); el diario está en su Genial.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 3788,
+     "lbl": "≈3.776‑3.800"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "GC-2026-12-13-S2",
+   "activo": "GC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 2 · ruptura",
+   "dir": "largo",
+   "zona": [
+    3800,
+    3815
+   ],
+   "stop": 3755,
+   "objetivos": [
+    3835.9,
+    3962.6
+   ],
+   "tick": 0.1,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 3800
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3800
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3755
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de H1 y del H4 tras la ruptura.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "GC-2026-12-13-S3",
+   "activo": "GC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · ruptura",
+   "dir": "corto",
+   "zona": [
+    3716.5,
+    3730
+   ],
+   "stop": 3770,
+   "objetivos": [
+    3640,
+    3594.7
+   ],
+   "tick": 0.1,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3716.5
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 3716.5
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 3770
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de H4 y contra D (en su Genial).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 3662.3,
+     "lbl": "3.662,3"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "IBEX-2026-12-13-S1",
+   "activo": "IBEX",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    19211.54,
+    19432.42
+   ],
+   "stop": 19600,
+   "objetivos": [
+    18970.59,
+    18589.08
+   ],
+   "tick": 0.01,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 19432.42
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 19600
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "IBEX-2026-12-13-S2",
+   "activo": "IBEX",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    18970.59,
+    19050
+   ],
+   "stop": 19220,
+   "objetivos": [
+    18810,
+    18589.08
+   ],
+   "tick": 0.01,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 18970.59
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 18970.59
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 19220
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "IBEX-2026-12-13-S3",
+   "activo": "IBEX",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    18589.08,
+    18700
+   ],
+   "stop": 18450,
+   "objetivos": [
+    18970.59,
+    19211.54
+   ],
+   "tick": 0.01,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 18589.08
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 18450
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote estirado).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "KC-2026-12-13-S1",
+   "activo": "KC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    263,
+    266
+   ],
+   "stop": 258.5,
+   "objetivos": [
+    275,
+    280
+   ],
+   "tick": 0.05,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 263
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 258.5
+   },
+   "slplus": "escalera",
+   "favor": "Va contra H4 y D (rango).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 269.85,
+     "lbl": "269,85"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "KC-2026-12-13-S2",
+   "activo": "KC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    278,
+    281
+   ],
+   "stop": 285.5,
+   "objetivos": [
+    270,
+    265
+   ],
+   "tick": 0.05,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 281
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 285.5
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de D y contra H4 (rango).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "KC-2026-12-13-S3",
+   "activo": "KC",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 2 · ruptura",
+   "dir": "largo",
+   "zona": [
+    281,
+    283
+   ],
+   "stop": 276.5,
+   "objetivos": [
+    285.45,
+    295
+   ],
+   "tick": 0.05,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 281
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 281
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 276.5
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4 tras la ruptura.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NG-2026-12-13-S1",
+   "activo": "NG",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · pullback",
+   "dir": "largo",
+   "zona": [
+    3.85,
+    3.906
+   ],
+   "stop": 3.74,
+   "objetivos": [
+    4.1,
+    4.308
+   ],
+   "tick": 0.001,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3.85
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3.74
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D, H4 y H1.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NG-2026-12-13-S2",
+   "activo": "NG",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 2 · ruptura",
+   "dir": "largo",
+   "zona": [
+    4.1,
+    4.15
+   ],
+   "stop": 3.96,
+   "objetivos": [
+    4.308,
+    4.5
+   ],
+   "tick": 0.001,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 4.1
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 4.1
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3.96
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D, H4 y H1.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NG-2026-12-13-S3",
+   "activo": "NG",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · ruptura",
+   "dir": "corto",
+   "zona": [
+    3.7,
+    3.76
+   ],
+   "stop": 3.86,
+   "objetivos": [
+    3.535,
+    3.305
+   ],
+   "tick": 0.001,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 3.7
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 3.7
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 3.86
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y a favor del H4 tras la ruptura.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NKD-2026-12-13-S1",
+   "activo": "NKD",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    59000,
+    59450
+   ],
+   "stop": 60000,
+   "objetivos": [
+    57425,
+    56570
+   ],
+   "tick": 5,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 59450
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 60000
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 58400,
+     "lbl": "≈58.300‑58.500"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NKD-2026-12-13-S2",
+   "activo": "NKD",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    58300,
+    58600
+   ],
+   "stop": 59000,
+   "objetivos": [
+    57425,
+    56570
+   ],
+   "tick": 5,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 58300
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 58300
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 59000
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NKD-2026-12-13-S3",
+   "activo": "NKD",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · pullback",
+   "dir": "largo",
+   "zona": [
+    58300,
+    58500
+   ],
+   "stop": 57700,
+   "objetivos": [
+    59450,
+    60220
+   ],
+   "tick": 5,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 58300
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 57700
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de H1 y contra D y H4 (rebote técnico).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 59225,
+     "lbl": "≈59.000‑59.450"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NQ-2026-12-13-S1",
+   "activo": "NQ",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    26560,
+    26725.25
+   ],
+   "stop": 27050,
+   "objetivos": [
+    26026.25,
+    25453.5
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 26725.25
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 27050
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4 y contra H1.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 26088,
+     "lbl": "≈26.026,25‑26.150"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NQ-2026-12-13-S2",
+   "activo": "NQ",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    26026.25,
+    26150
+   ],
+   "stop": 26450,
+   "objetivos": [
+    25453.5,
+    24838.5
+   ],
+   "tick": 0.25,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 26026.25
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 26026.25
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 26450
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "NQ-2026-12-13-S3",
+   "activo": "NQ",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · pullback",
+   "dir": "largo",
+   "zona": [
+    26026.25,
+    26150
+   ],
+   "stop": 25750,
+   "objetivos": [
+    26725.25,
+    27206
+   ],
+   "tick": 0.25,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 26026.25
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 25750
+   },
+   "slplus": "escalera",
+   "favor": "Va a favor de H1 y contra D y H4 (rebote técnico).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 26642.6,
+     "lbl": "≈26.560‑26.725,25"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "SI-2026-12-13-S1",
+   "activo": "SI",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    45.06,
+    45.6
+   ],
+   "stop": 46.3,
+   "objetivos": [
+    43,
+    42
+   ],
+   "tick": 0.005,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 45.6
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 46.3
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "SI-2026-12-13-S2",
+   "activo": "SI",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    42.5,
+    42.9
+   ],
+   "stop": 43.6,
+   "objetivos": [
+    41,
+    39.8
+   ],
+   "tick": 0.005,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 42.5
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 42.5
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 43.6
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 41.25,
+     "lbl": "≈41,000‑41,500"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "SI-2026-12-13-S3",
+   "activo": "SI",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    41,
+    41.5
+   ],
+   "stop": 40.3,
+   "objetivos": [
+    42.9,
+    45.06
+   ],
+   "tick": 0.005,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 41
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 40.3
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote estirado).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 42.7,
+     "lbl": "≈42,500‑42,900"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "WTI-2026-12-13-S1",
+   "activo": "WTI",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    79,
+    80
+   ],
+   "stop": 81.3,
+   "objetivos": [
+    76,
+    74.43
+   ],
+   "tick": 0.01,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 80
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 81.3
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D, H4 y H1.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "WTI-2026-12-13-S2",
+   "activo": "WTI",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    74.43,
+    75.3
+   ],
+   "stop": 76.4,
+   "objetivos": [
+    71,
+    67.4
+   ],
+   "tick": 0.01,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 74.43
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 74.43
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 76.4
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "WTI-2026-12-13-S3",
+   "activo": "WTI",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    74.43,
+    75.2
+   ],
+   "stop": 73.4,
+   "objetivos": [
+    77.5,
+    80
+   ],
+   "tick": 0.01,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 74.43
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 73.4
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote estirado).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "XRP-2026-12-13-S1",
+   "activo": "XRP",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    0.8,
+    0.82
+   ],
+   "stop": 0.845,
+   "objetivos": [
+    0.75,
+    0.72
+   ],
+   "tick": 0.0001,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 0.82
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 0.845
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 0.7575,
+     "lbl": "≈0,7500‑0,7650"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "XRP-2026-12-13-S2",
+   "activo": "XRP",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    0.75,
+    0.765
+   ],
+   "stop": 0.785,
+   "objetivos": [
+    0.72,
+    0.652
+   ],
+   "tick": 0.0001,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 0.75
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 0.75
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 0.785
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "XRP-2026-12-13-S3",
+   "activo": "XRP",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    0.71,
+    0.73
+   ],
+   "stop": 0.69,
+   "objetivos": [
+    0.774,
+    0.8
+   ],
+   "tick": 0.0001,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 0.71
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 0.69
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote estirado).",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 0.7575,
+     "lbl": "≈0,7500‑0,7650"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "YM-2026-12-13-S1",
+   "activo": "YM",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 1 · rebote",
+   "dir": "corto",
+   "zona": [
+    49686,
+    50000
+   ],
+   "stop": 50400,
+   "objetivos": [
+    48600,
+    48024
+   ],
+   "tick": 1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 50000
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 50400
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D, H4 y H1.",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "YM-2026-12-13-S2",
+   "activo": "YM",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Corto 2 · ruptura",
+   "dir": "corto",
+   "zona": [
+    48024,
+    48250
+   ],
+   "stop": 48700,
+   "objetivos": [
+    47100,
+    46414
+   ],
+   "tick": 1,
+   "ruptura": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 48024
+   },
+   "filtro": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 48024
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "sobre",
+    "nivel": 48700
+   },
+   "slplus": "estructural",
+   "favor": "Va a favor de D y H4.",
+   "reducido": false,
+   "niveles": [
+    {
+     "p": 47350,
+     "lbl": "≈47.100‑47.600"
+    }
+   ],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
+  },
+  {
+   "id": "YM-2026-12-13-S3",
+   "activo": "YM",
+   "fecha": "2026-12-13",
+   "modo": "swing",
+   "nombre": "Largo 1 · rebote",
+   "dir": "largo",
+   "zona": [
+    48024,
+    48300
+   ],
+   "stop": 47700,
+   "objetivos": [
+    49102,
+    49686
+   ],
+   "tick": 1,
+   "ruptura": null,
+   "filtro": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 48024
+   },
+   "anula": {
+    "tf": "H4",
+    "lado": "bajo",
+    "nivel": 47700
+   },
+   "slplus": "escalera",
+   "favor": "Va contra D y H4 (rebote estirado).",
+   "reducido": false,
+   "niveles": [],
+   "desde": "2026-12-14T00:00",
+   "hasta": "2026-12-18T23:00"
   }
  ],
  "datos": [
