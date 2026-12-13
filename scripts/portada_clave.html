@@ -1,5 +1,6 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
+__MARCA__
 <title>CdB · Cursillo de Bolsillo</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0e1620">
@@ -55,10 +56,12 @@ html, body { margin: 0; background: #0a0f0c; color: #e8efe9; font-family: 'IBM P
 </form>
 </div>
 
-<script id="cdb-cif" type="application/octet-stream">__CONTENIDO__</script>
+<script id="cdb-sobres" type="application/octet-stream">
+__SOBRES__
+</script>
 <script>
 (function () {
-  var ITER = __ITER__, ACCESOS = __ACCESOS__, IV = '__IV__', K = 'cdb-acceso';
+  var ITER = __ITER__, ACCESOS = __ACCESOS__, K = 'cdb-acceso';
   var $ = function (id) { return document.getElementById(id); };
   function bytes(s) { var b = atob(s), u = new Uint8Array(b.length); for (var i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); return u; }
   function b64(u) { var s = ''; for (var i = 0; i < u.length; i++) s += String.fromCharCode(u[i]); return btoa(s); }
@@ -68,10 +71,13 @@ html, body { margin: 0; background: #0a0f0c; color: #e8efe9; font-family: 'IBM P
 
   async function abrir(llaveRaw) {
     var llave = await crypto.subtle.importKey('raw', llaveRaw, 'AES-GCM', false, ['decrypt']);
-    var datos = await (await fetch('data:application/octet-stream;base64,' + $('cdb-cif').textContent.trim())).arrayBuffer();
-    var gz = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(IV) }, llave, datos);
-    var html = await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
-    return html;
+    var lineas = $('cdb-sobres').textContent.trim().split('\n');
+    var partes = await Promise.all(lineas.map(async function (l) {
+      var b = await (await fetch('data:application/octet-stream;base64,' + l.trim())).arrayBuffer();
+      var gz = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, llave, b.slice(12));
+      return new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+    }));
+    return partes.join('');
   }
   function mostrar(html) {
     var salir = '<script>(function(){var b=document.createElement("button");b.type="button";b.textContent="Salir";b.setAttribute("aria-label","Cerrar sesión");' +
