@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:05:17Z",
+ "updated": "2026-12-14T13:35:23Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -414,6 +414,13 @@
    "res": "up",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-11T21:05Z"
+  },
+  {
+   "d": "2026-12-14",
+   "match": "IPC de Canadá, noviembre",
+   "act": "General −0,6% m/m · 2,4% a/a",
+   "res": "",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -430,7 +437,8 @@
    "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)",
    "2026-12-11|PIB del Reino Unido, octubre",
    "2026-12-09|Decisión de tipos del Banco de Canadá",
-   "2026-12-10|Costco"
+   "2026-12-10|Costco",
+   "2026-12-14|IPC de Canadá, noviembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -441,7 +449,8 @@
    "2026-12-10|Subasta de notas y bonos del Tesoro a 30 años (Bono a 30 años)": 14,
    "2026-12-11|PIB del Reino Unido, octubre": 15,
    "2026-12-09|Decisión de tipos del Banco de Canadá": 17,
-   "2026-12-10|Costco": 18
+   "2026-12-10|Costco": 18,
+   "2026-12-14|IPC de Canadá, noviembre": 23
   }
  }
 }
