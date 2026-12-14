@@ -45,6 +45,7 @@ jobs:
       - name: Buscar datos publicados
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          OILPRICEAPI_KEY: ${{ secrets.OILPRICEAPI_KEY }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BLS_KEY: ${{ secrets.BLS_KEY }}
           FRED_KEY: ${{ secrets.FRED_KEY }}

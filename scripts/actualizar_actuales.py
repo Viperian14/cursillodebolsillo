@@ -843,6 +843,21 @@ def calc_banco_canada(ev, d):
     return act, None
 
 
+def calc_baker_oilprice(ev, d):
+    """Baker Hughes, total de EE. UU., vía OilPriceAPI (plan gratuito, secreto OILPRICEAPI_KEY). Respaldo: el plan
+    gratuito lo recoge ≈ 1 día tarde y sin el desglose de petróleo; el aviso al momento va por Telegram (/dato)."""
+    k = os.environ.get('OILPRICEAPI_KEY', '').strip()
+    if not k:
+        return None
+    req = urllib.request.Request('https://api.oilpriceapi.com/v1/rig-counts/latest',
+                                 headers={'Authorization': 'Token ' + k, 'User-Agent': 'cdb-actuales (cursillodebolsillo.com)'})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        j = json.loads(r.read().decode('utf-8')).get('data') or {}
+    if j.get('source_date') != d.isoformat() or j.get('count') is None:
+        return None
+    return 'Total %d' % int(j['count']), None
+
+
 def gate():
     """Código 0 solo si hoy hay subasta de letras de EE. UU. o decisión de la Fed en el calendario."""
     html = leer_web()
@@ -907,6 +922,8 @@ HANDLERS = [
     ('Empire State', calc_fed_regional('GACDISA066MSFRBNY'), 'ev', 0.5),
     ('Fed de Filadelfia', calc_fed_regional('GACDFSA066MSFRBPHI'), 'ev', 0.5),
     ('Decisión de tipos del Banco de Canadá', calc_banco_canada, 'ev', 0.0),
+    # Baker Hughes por OilPriceAPI (respaldo, llega ≈ 1 día tarde), 14-12-2026.
+    ('Baker Hughes', calc_baker_oilprice, 'ev', 0.0),
 ]
 
 
