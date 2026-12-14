@@ -6,7 +6,8 @@ Se queda en marcha dentro de GitHub Actions y, a su hora (de España, de lunes a
     datos del Calendario (los que salen a la misma hora se leen juntos en una sola lectura). Cuentan los datos que
     el bot de datos sabe rellenar y los que tienen aviso en Telegram;
   - lanza «Telegram · agenda del día» a las 08:58 (el script la manda a las 09:00 en punto);
-  - lanza dos barridos de «Datos reales del calendario» (08:05 y 22:05).
+  - lanza dos barridos de «Datos reales del calendario» (08:05 y 22:05);
+  - Baker Hughes (viernes): lecturas cada 15 min de 19:00 a 20:30 y el sábado a las 00:00, 01:30, 02:30, 03:30 y 17:30.
 Cada minuto vuelve a leer el Calendario de main, así que los cambios del Calendario se notan al momento.
 
 Datos a mano por Telegram (para los que no tienen fuente gratuita): el administrador escribe al bot en privado
@@ -40,6 +41,10 @@ TZ = ZoneInfo('Europe/Madrid')
 UTC = dt.timezone.utc
 REPO = 'Viperian14/cursillodebolsillo'
 LECTURAS_MIN = (1, 5, 15)
+# Baker Hughes (viernes): lecturas cada 15 min de 19:00 a 20:30 (lo pidió el usuario) y la madrugada y la tarde del
+# sábado, que es cuando OilPriceAPI suele tenerlo (historial: entre la 01:00 y las 02:20 de España; a veces por la tarde).
+BAKER_VIERNES = [(19, 0), (19, 15), (19, 30), (19, 45), (20, 0), (20, 15), (20, 30)]
+BAKER_SABADO = [(0, 0), (1, 30), (2, 30), (3, 30), (17, 30)]
 AGENDA = (8, 58)
 BARRIDOS = ((8, 5), (22, 5))
 TG_TOKEN = os.environ.get('TELEGRAM_TOKEN', '').strip()
@@ -51,7 +56,7 @@ MARGEN = dt.timedelta(minutes=3)               # un lanzamiento vale si llega ha
 def plan(desde, hasta):
     """Lanzamientos entre dos instantes UTC: [(instante, workflow, entradas, motivo)]."""
     cal, _ = tc.leer_calendario()
-    horas = {}
+    horas, baker = {}, []
     for e in cal:
         if e.get('k') == 'hol' or not e.get('d'):
             continue
@@ -61,7 +66,16 @@ def plan(desde, hasta):
         if t is None or t.astimezone(TZ).weekday() >= 5:
             continue
         horas.setdefault(t, []).append(e['ev'])
+        if 'Baker Hughes' in e.get('ev', ''):
+            baker.append(e)
     out = []
+    for e in baker:
+        v = dt.date.fromisoformat(e['d'])
+        sab = v + dt.timedelta(days=1)
+        for dia, horas_b, cuando in ((v, BAKER_VIERNES, 'viernes'), (sab, BAKER_SABADO, 'sábado')):
+            for h, m in horas_b:
+                out.append((dt.datetime(dia.year, dia.month, dia.day, h, m, tzinfo=TZ).astimezone(UTC), 'actuales.yml',
+                            {'ventana': 'true'}, 'Baker Hughes, lectura del %s %02d:%02d' % (cuando, h, m)))
     for t, evs in horas.items():
         for m in LECTURAS_MIN:
             out.append((t + dt.timedelta(minutes=m), 'actuales.yml', {'ventana': 'true'},
