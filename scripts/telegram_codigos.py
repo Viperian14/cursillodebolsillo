@@ -8,7 +8,7 @@ scripts/codigo_tradingview.py y solo envía el que haya cambiado desde el últim
 no se fija y, al mandar uno nuevo, borra el anterior. Necesita los secretos TELEGRAM_TOKEN y TELEGRAM_CHAT_ID;
 si faltan, no hace nada.
 """
-import html, json, os, subprocess, sys, urllib.parse, urllib.request
+import html, json, os, subprocess, sys, urllib.parse, urllib.error, urllib.request
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -22,11 +22,20 @@ MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto
 def api(metodo, datos):
     req = urllib.request.Request(f'https://api.telegram.org/bot{TOKEN}/{metodo}',
                                  data=urllib.parse.urlencode(datos).encode())
-    with urllib.request.urlopen(req, timeout=30) as r:
-        j = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            j = json.load(r)
+    except urllib.error.HTTPError as ex:      # Telegram explica el error en el cuerpo (p. ej. «message is not modified»)
+        j = json.load(ex)
     if not j.get('ok'):
         raise RuntimeError(f'{metodo}: {j}')
     return j['result']
+
+
+def periodo(cod):
+    """«CDB|I|20261214|20261214|1145;…» → ('I', '20261214', '20261214'): tipo y fechas de vigencia del código."""
+    p = (cod or '').split(';', 1)[0].split('|')
+    return tuple(p[1:4]) if len(p) >= 4 else None
 
 
 def codigos(hoy):
@@ -74,15 +83,32 @@ def main():
             sw = codigos((ahora + timedelta(days=k)).strftime('%Y-%m-%d'))[0]
             if sw:
                 break
-    enviados = []
+    enviados, cambio = [], False
     for clave, cod, titulo in (('intradia', it, f'📈 Código INTRADÍA · {fecha}'),
                                ('swing', sw, '📊 Código SWING (semana)')):
         if not cod or estado.get(clave) == cod:
             continue
         texto = (f'<b>{titulo}</b>\nCópialo entero y pégalo en «Código {"INTRADÍA" if clave == "intradia" else "SWING"}» '
                  f'del indicador Señales CdB · Zona (sustituye al anterior).\n<pre>{html.escape(cod)}</pre>')
-        msg = api('sendMessage', {'chat_id': CHAT, 'text': texto, 'parse_mode': 'HTML', 'disable_web_page_preview': 'true'})
         viejo = estado.get(clave + '_id')
+        # Mismo día (intradía) o misma semana (swing): el código ya se publicó una vez. Si cambia después (otro chat
+        # retoca el análisis o el Calendario añade una ventana de datos), se edita ese mismo mensaje: nunca se publica
+        # dos veces (lo pidió el usuario el 14/12).
+        if viejo and periodo(cod) == periodo(estado.get(clave, '')):
+            try:
+                api('editMessageText', {'chat_id': CHAT, 'message_id': viejo, 'text': texto, 'parse_mode': 'HTML',
+                                        'disable_web_page_preview': 'true'})
+                estado[clave] = cod
+                enviados.append(clave + ' (editado)')
+                continue
+            except Exception as e:
+                if 'not modified' in str(e):
+                    estado[clave] = cod
+                    cambio = True
+                    continue
+                print(f'No he podido editar el {clave} (mensaje {viejo}): {e}. No publico otro.')
+                continue
+        msg = api('sendMessage', {'chat_id': CHAT, 'text': texto, 'parse_mode': 'HTML', 'disable_web_page_preview': 'true'})
         try:
             if clave == 'swing':
                 # el swing queda fijado; el de la semana anterior se desfija (el mensaje se queda)
@@ -97,7 +123,7 @@ def main():
         estado[clave] = cod
         estado[clave + '_id'] = msg['message_id']
         enviados.append(clave)
-    if enviados:
+    if enviados or cambio:
         estado['ultimo'] = ahora.strftime('%Y-%m-%d %H:%M')
         json.dump(estado, open(ESTADO, 'w'), ensure_ascii=False, indent=1)
     print('Enviados:', ', '.join(enviados) or 'ninguno (sin cambios)')
