@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:01:20Z",
+ "updated": "2026-12-15T13:35:18Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -463,6 +463,20 @@
    "act": "+0,2% m/m · −0,2% a/a",
    "res": "up",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-15",
+   "match": "Precios de producción (PPI), noviembre",
+   "act": "General −0,1% m/m · 5,7% a/a\nSubyacente +0,4% m/m · 4,9% a/a",
+   "res": "down",
+   "dir": "bajo"
+  },
+  {
+   "d": "2026-12-15",
+   "match": "Índice manufacturero Empire State (Nueva York), diciembre",
+   "act": "+15,9",
+   "res": "up",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -486,7 +500,9 @@
    "2026-12-14|Subasta de letras del Tesoro a 6 meses",
    "2026-12-15|IPC final de España, noviembre",
    "2026-12-15|Mercado laboral del Reino Unido",
-   "2026-12-15|Producción industrial de la zona euro, octubre"
+   "2026-12-15|Producción industrial de la zona euro, octubre",
+   "2026-12-15|Precios de producción (PPI), noviembre",
+   "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -504,7 +520,9 @@
    "2026-12-14|Subasta de letras del Tesoro a 6 meses": 27,
    "2026-12-15|IPC final de España, noviembre": 28,
    "2026-12-15|Mercado laboral del Reino Unido": 29,
-   "2026-12-15|Producción industrial de la zona euro, octubre": 32
+   "2026-12-15|Producción industrial de la zona euro, octubre": 32,
+   "2026-12-15|Precios de producción (PPI), noviembre": 33,
+   "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre": 34
   }
  }
 }
