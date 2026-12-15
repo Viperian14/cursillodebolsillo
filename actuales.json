@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:35:18Z",
+ "updated": "2026-12-15T21:05:25Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -477,6 +477,14 @@
    "act": "+15,9",
    "res": "up",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-14",
+   "co": "Oracle",
+   "epsA": "2,04 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-15T21:05Z"
   }
  ],
  "telegram": {
@@ -503,7 +511,8 @@
    "2026-12-15|Producción industrial de la zona euro, octubre",
    "2026-12-15|Precios de producción (PPI), noviembre",
    "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre",
-   "2026-12-15|Cambio semanal del empleo ADP"
+   "2026-12-15|Cambio semanal del empleo ADP",
+   "2026-12-14|Oracle"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -524,7 +533,8 @@
    "2026-12-15|Producción industrial de la zona euro, octubre": 32,
    "2026-12-15|Precios de producción (PPI), noviembre": 33,
    "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre": 34,
-   "2026-12-15|Cambio semanal del empleo ADP": 35
+   "2026-12-15|Cambio semanal del empleo ADP": 35,
+   "2026-12-14|Oracle": 36
   }
  }
 }
