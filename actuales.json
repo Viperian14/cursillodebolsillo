@@ -502,7 +502,8 @@
    "2026-12-15|Mercado laboral del Reino Unido",
    "2026-12-15|Producción industrial de la zona euro, octubre",
    "2026-12-15|Precios de producción (PPI), noviembre",
-   "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre"
+   "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre",
+   "2026-12-15|Cambio semanal del empleo ADP"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -522,7 +523,8 @@
    "2026-12-15|Mercado laboral del Reino Unido": 29,
    "2026-12-15|Producción industrial de la zona euro, octubre": 32,
    "2026-12-15|Precios de producción (PPI), noviembre": 33,
-   "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre": 34
+   "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre": 34,
+   "2026-12-15|Cambio semanal del empleo ADP": 35
   }
  }
 }
