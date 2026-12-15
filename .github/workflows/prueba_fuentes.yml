@@ -1,0 +1,29 @@
+name: Prueba de fuentes (temporal)
+on:
+  push:
+    branches: [prueba-fuentes]
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    env:
+      CDB_LLAVE: ${{ secrets.CDB_LLAVE }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q pillow cryptography
+      - run: |
+          python3 - <<'PY'
+          import sys; sys.path.insert(0,'scripts')
+          import telegram_calendario as tc, actualizar_actuales as aa
+          cal,earn=tc.leer_calendario()
+          print('TOTAL CAL', len(cal), 'EARN', len(earn))
+          for e in cal:
+              if e.get('d') in ('2026-12-15',):
+                  print('CAL', e.get('h'), 's=%s'%e.get('s'), 'k=%s'%e.get('k'), 'imp=%s'%tc.importante(e), 'man=%s'%bool(aa.manejador(e.get('ev',''))), '|', e.get('ev'), '| claves:', sorted(e.keys()))
+          for e in earn:
+              if e.get('d')=='2026-12-15': print('EARN', e.get('s'), e.get('co'))
+          PY
