@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:01:17Z",
+ "updated": "2026-12-15T10:01:20Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -456,6 +456,13 @@
    "act": "Paro 4,7% (3 meses a octubre)",
    "res": "down",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-15",
+   "match": "Producción industrial de la zona euro, octubre",
+   "act": "+0,2% m/m · −0,2% a/a",
+   "res": "up",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -478,7 +485,8 @@
    "2026-12-14|Subasta de letras del Tesoro a 3 meses",
    "2026-12-14|Subasta de letras del Tesoro a 6 meses",
    "2026-12-15|IPC final de España, noviembre",
-   "2026-12-15|Mercado laboral del Reino Unido"
+   "2026-12-15|Mercado laboral del Reino Unido",
+   "2026-12-15|Producción industrial de la zona euro, octubre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -495,7 +503,8 @@
    "2026-12-14|Subasta de letras del Tesoro a 3 meses": 26,
    "2026-12-14|Subasta de letras del Tesoro a 6 meses": 27,
    "2026-12-15|IPC final de España, noviembre": 28,
-   "2026-12-15|Mercado laboral del Reino Unido": 29
+   "2026-12-15|Mercado laboral del Reino Unido": 29,
+   "2026-12-15|Producción industrial de la zona euro, octubre": 32
   }
  }
 }
