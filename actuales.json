@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:05:25Z",
+ "updated": "2026-12-15T03:27:35Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -442,6 +442,13 @@
    "act": "4,435%",
    "res": "",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-15",
+   "match": "IPC final de España, noviembre",
+   "act": "IPC −0,6% m/m · 4,1% a/a\nSubyacente 2,6% a/a",
+   "res": "",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -462,7 +469,8 @@
    "2026-12-14|IPC de Canadá, noviembre",
    "2026-12-14|Encuesta Tankan del BoJ, 4.º trimestre",
    "2026-12-14|Subasta de letras del Tesoro a 3 meses",
-   "2026-12-14|Subasta de letras del Tesoro a 6 meses"
+   "2026-12-14|Subasta de letras del Tesoro a 6 meses",
+   "2026-12-15|IPC final de España, noviembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -477,7 +485,8 @@
    "2026-12-14|IPC de Canadá, noviembre": 23,
    "2026-12-14|Encuesta Tankan del BoJ, 4.º trimestre": 25,
    "2026-12-14|Subasta de letras del Tesoro a 3 meses": 26,
-   "2026-12-14|Subasta de letras del Tesoro a 6 meses": 27
+   "2026-12-14|Subasta de letras del Tesoro a 6 meses": 27,
+   "2026-12-15|IPC final de España, noviembre": 28
   }
  }
 }
