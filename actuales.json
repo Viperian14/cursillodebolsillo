@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:01:17Z",
+ "updated": "2026-12-16T13:45:27Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -492,6 +492,13 @@
    "act": "General 3,6% a/a\nSubyacente 2,8% a/a",
    "res": "up",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-16",
+   "match": "Ventas minoristas de EE. UU., noviembre",
+   "act": "+0,0% m/m · 6,2% a/a",
+   "res": "",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -520,7 +527,8 @@
    "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre",
    "2026-12-15|Cambio semanal del empleo ADP",
    "2026-12-14|Oracle",
-   "2026-12-16|IPC del Reino Unido, noviembre"
+   "2026-12-16|IPC del Reino Unido, noviembre",
+   "2026-12-16|Ventas minoristas de EE. UU., noviembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -543,7 +551,8 @@
    "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre": 34,
    "2026-12-15|Cambio semanal del empleo ADP": 35,
    "2026-12-14|Oracle": 36,
-   "2026-12-16|IPC del Reino Unido, noviembre": 37
+   "2026-12-16|IPC del Reino Unido, noviembre": 37,
+   "2026-12-16|Ventas minoristas de EE. UU., noviembre": 41
   }
  }
 }
