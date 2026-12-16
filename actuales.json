@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:45:27Z",
+ "updated": "2026-12-16T14:30:22Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -499,6 +499,13 @@
    "act": "+0,0% m/m · 6,2% a/a",
    "res": "",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-16",
+   "match": "Producción industrial de EE. UU., noviembre",
+   "act": "−0,1% m/m · 1,8% a/a",
+   "res": "down",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -528,7 +535,8 @@
    "2026-12-15|Cambio semanal del empleo ADP",
    "2026-12-14|Oracle",
    "2026-12-16|IPC del Reino Unido, noviembre",
-   "2026-12-16|Ventas minoristas de EE. UU., noviembre"
+   "2026-12-16|Ventas minoristas de EE. UU., noviembre",
+   "2026-12-16|Producción industrial de EE. UU., noviembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -552,7 +560,8 @@
    "2026-12-15|Cambio semanal del empleo ADP": 35,
    "2026-12-14|Oracle": 36,
    "2026-12-16|IPC del Reino Unido, noviembre": 37,
-   "2026-12-16|Ventas minoristas de EE. UU., noviembre": 41
+   "2026-12-16|Ventas minoristas de EE. UU., noviembre": 41,
+   "2026-12-16|Producción industrial de EE. UU., noviembre": 42
   }
  }
 }
