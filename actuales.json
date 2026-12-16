@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:05:25Z",
+ "updated": "2026-12-16T07:01:17Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -485,6 +485,13 @@
    "res": "up",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-15T21:05Z"
+  },
+  {
+   "d": "2026-12-16",
+   "match": "IPC del Reino Unido, noviembre",
+   "act": "General 3,6% a/a\nSubyacente 2,8% a/a",
+   "res": "up",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -512,7 +519,8 @@
    "2026-12-15|Precios de producción (PPI), noviembre",
    "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre",
    "2026-12-15|Cambio semanal del empleo ADP",
-   "2026-12-14|Oracle"
+   "2026-12-14|Oracle",
+   "2026-12-16|IPC del Reino Unido, noviembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -534,7 +542,8 @@
    "2026-12-15|Precios de producción (PPI), noviembre": 33,
    "2026-12-15|Índice manufacturero Empire State (Nueva York), diciembre": 34,
    "2026-12-15|Cambio semanal del empleo ADP": 35,
-   "2026-12-14|Oracle": 36
+   "2026-12-14|Oracle": 36,
+   "2026-12-16|IPC del Reino Unido, noviembre": 37
   }
  }
 }
