@@ -1072,6 +1072,79 @@ def empleo_australia_web(ev, d):
     return 'Empleo %s%s mil\nParo %s%%' % ('+' if ch >= 0 else '−', es_num(abs(ch)), es_num(float(u.group(2)))), True
 
 
+# ---------- Bancos centrales (17-12-2026): el comunicado oficial, al momento ----------
+def _tipo_txt(v):
+    return es_num(v, 2) + '%'
+
+
+def boe_decision(ev, d):
+    """Banco de Inglaterra: resumen de política monetaria del mes (web del BoE), solo si se publicó ese día."""
+    url = 'https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/%d/%s-%d' % (d.year, MONTHS_EN[d.month - 1].lower(), d.year)
+    t = texto_html(http_bytes(url))
+    f = re.search(r'Published on (\d{1,2} \w+ \d{4})', t)
+    if not f or dt.datetime.strptime(f.group(1), '%d %B %Y').date() != d:
+        return None
+    m = re.search(r'voted by (?:a majority of [\d-]+|[\d-]+) to (maintain|increase|reduce|cut|raise|lower) Bank Rate'
+                  r'(?: by [\d.]+ percentage points?)?,? (?:at|to) ([\d.]+)%', t)
+    if not m:
+        return None
+    return 'Tipos ' + _tipo_txt(float(m.group(2))), None
+
+
+_ECB_LISTA = 'https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html'
+
+
+def bce_decision(ev, d):
+    """BCE: comunicado «Monetary policy decisions» del día (enlace ecb.mpAAMMDD~…), por la lista oficial o el RSS."""
+    clave = 'ecb.mp%s' % d.strftime('%y%m%d')
+    enlace = None
+    for fuente in (_ECB_LISTA, 'https://www.ecb.europa.eu/rss/press.html'):
+        try:
+            html = http_bytes(fuente).decode('utf-8', 'replace')
+        except Exception as ex:
+            print('BCE %s: %s' % (fuente, ex), file=sys.stderr)
+            continue
+        m = re.search(r'(?:https://www\.ecb\.europa\.eu)?/+press/pr/date/\d{4}/html/%s~[0-9a-f]+\.en\.html' % re.escape(clave), html)
+        if m:
+            enlace = 'https://www.ecb.europa.eu/' + re.sub(r'^(?:https://www\.ecb\.europa\.eu)?/+', '', m.group(0))
+            break
+    if not enlace:
+        return None
+    t = texto_html(http_bytes(enlace))
+    m = re.search(r'deposit facility, the main refinancing operations? and the marginal lending facility will '
+                  r'(?:remain unchanged at|be (?:\w+ )?(?:increased|decreased|reduced|raised|lowered|cut) to) '
+                  r'(-?[\d.]+) ?%, (-?[\d.]+) ?% and (-?[\d.]+) ?%', t)
+    if not m:
+        return None
+    return 'Depósito %s\nRefinanciación %s' % (_tipo_txt(float(m.group(1))), _tipo_txt(float(m.group(2)))), None
+
+
+_BOJ_MES = ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.']
+
+
+def boj_decision(ev, d):
+    """Banco de Japón: «Statement on Monetary Policy» (o «Change in the Guideline…») del día, PDF de la web del BoJ."""
+    base = 'https://www.boj.or.jp'
+    html = http_bytes(base + '/en/mopo/mpmdeci/state_%d/index.htm' % d.year).decode('utf-8', 'replace')
+    fecha = '%s %d, %d' % (_BOJ_MES[d.month - 1], d.day, d.year)
+    filas = re.findall(r'<tr.*?</tr>', html, re.S)
+    pdf = None
+    for fila in filas:
+        if fecha in re.sub(r'\s+', ' ', fila) and re.search(r'Statement on Monetary Policy|Change in the Guideline for Money Market Operations', fila) \
+                and '(Reference)' not in fila:
+            m = re.search(r'href="([^"]+\.pdf)"', fila)
+            if m:
+                pdf = m.group(1) if m.group(1).startswith('http') else base + m.group(1)
+                break
+    if not pdf:
+        return None
+    t = texto_pdf(http_bytes(pdf), 2)
+    m = re.search(r'uncollateralized overnight call rate to remain at around ([\d.]+) percent', t)
+    if not m:
+        return None
+    return 'Tipos ' + _tipo_txt(float(m.group(1))), None
+
+
 # ---------- Fuentes oficiales gratuitas añadidas el 11-12-2026 ----------
 def _signo(x, dec=1):
     return ('+' if x >= 0 else '−') + es_num(abs(x), dec)
@@ -1248,6 +1321,10 @@ HANDLERS = [
     ('Empire State', primero(empire_nyfed, calc_fed_regional('GACDISA066MSFRBNY')), 'ev', 0.5),
     ('Fed de Filadelfia', calc_fed_regional('GACDFSA066MSFRBPHI'), 'ev', 0.5),
     ('Decisión de tipos del Banco de Canadá', calc_banco_canada, 'ev', 0.0),
+    # Bancos centrales por su comunicado oficial, 17-12-2026.
+    ('Decisión de tipos del Banco de Inglaterra', boe_decision, 'ev', 0.0),
+    ('Decisión de tipos del BCE', bce_decision, 'ev', 0.0),
+    ('Decisión de tipos del Banco de Japón', boj_decision, 'ev', 0.0),
     # Baker Hughes por OilPriceAPI (respaldo, llega ≈ 1 día tarde), 14-12-2026.
     ('Baker Hughes', calc_baker_oilprice, 'ev', 0.0),
 ]
