@@ -1,0 +1,37 @@
+name: Prueba fuentes rápidas 4
+on:
+  push:
+    branches: [prueba-fuentes-rapidas-4]
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow cryptography pypdf
+      - env:
+          BLS_KEY: ${{ secrets.BLS_KEY }}
+          FRED_KEY: ${{ secrets.FRED_KEY }}
+        run: |
+          cd scripts && python3 -c "
+          import datetime as dt, json, actualizar_actuales as a
+          D=dt.date
+          casos=[('Permisos de construcción, octubre',D(2026,11,18)),('Permisos de construcción, variación mensual, octubre',D(2026,11,18)),
+           ('Inicios de viviendas, octubre',D(2026,11,18)),('Inicios de viviendas, variación mensual, octubre',D(2026,11,18)),
+           ('Pedidos de bienes duraderos de EE. UU., octubre',D(2026,11,25)),('Balanza comercial de EE. UU., octubre',D(2026,12,16)),
+           ('Ofertas de empleo JOLTS, octubre',D(2026,12,8)),('Índice de costes laborales (ECI), 3.er trimestre',D(2026,10,30)),
+           ('PIB del 3.er trimestre (2.ª estimación) y PCE de octubre',D(2026,11,25)),('Índice manufacturero Empire State (Nueva York), diciembre',D(2026,12,15)),
+           ('Decisión de tipos de la Fed (reunión del 8–9 de diciembre)',D(2026,12,9)),('Empleo de Australia, noviembre',D(2026,12,17))]
+          act={(i['d'],i.get('match')):i['act'] for i in json.load(open('../actuales.json'))['items']}
+          for ev,d in casos:
+            h=a.manejador(ev); key,fn,nm,tol=h; m=a.month_in(ev)
+            if nm=='prev' and not m: m=12 if d.month==1 else d.month-1
+            try: r=fn(ev,d) if nm=='ev' else (fn(m,d.year,d))
+            except Exception as e: r='ERROR %s'%e
+            print('##',ev,'|',d,'| nuevo:',repr(r),'| publicado:',repr([v for (dd,mm),v in act.items() if mm and mm.split(',')[0]==ev.split(',')[0] and dd==d.isoformat()]))
+          print('## sin respaldo:')
+          for f,args in [(a.viviendas_nivel('permisos'),(10,2026,D(2026,11,18))),(a.duraderos_census,(10,2026,D(2026,11,25))),(a.balanza_census,(10,2026,D(2026,12,16))),(a.jolts_bls,(10,2026,D(2026,12,8))),(a.empire_nyfed,('x, diciembre',D(2026,12,15))),(a.fed_comunicado,(D(2026,12,9),)),(a.empleo_australia_web,('Empleo de Australia, noviembre',D(2026,12,17))),(a.pib_bea,('PIB del 3.er trimestre (2.ª estimación) y PCE de octubre',D(2026,11,25))),(a.eci_bls,('ECI, 3.er trimestre',D(2026,10,30)))]:
+            try: print('##', f.__name__, f(*args))
+            except Exception as e: print('##', f.__name__, 'ERROR', e)
+          " 2>&1
