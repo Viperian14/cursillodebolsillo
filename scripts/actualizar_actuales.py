@@ -1051,7 +1051,7 @@ def fed_comunicado(d):
             return None
         link = re.sub(r'<!\[CDATA\[|\]\]>', '', re.search(r'<link>(.*?)</link>', it, re.S).group(1)).strip()
         t = texto_html(http_bytes(link))
-        m = re.search(r'target range for the federal funds rate (?:at|to) ([\d/-]+) to ([\d/-]+) percent', t)
+        m = re.search(r'target range for the federal funds rate (?:by [\d/]+ percentage points? )?(?:at|to) ([\d/-]+) to ([\d/-]+) percent', t)
         if not m:
             return None
         lo, hi = _tipo(m.group(1)), _tipo(m.group(2))
