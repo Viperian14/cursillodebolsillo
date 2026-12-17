@@ -41,6 +41,10 @@ TZ = ZoneInfo('Europe/Madrid')
 UTC = dt.timezone.utc
 REPO = 'Viperian14/cursillodebolsillo'
 LECTURAS_MIN = (1, 5, 15)
+# Algunas fuentes gratuitas tardan en tener la cifra (la API de la EIA, FRED, la ABS…): el 16/12 el crudo de las 16:30
+# no estaba en la API a las 16:45 y no hubo más lecturas hasta el barrido de las 22:05. Por eso, mientras algún dato
+# de esa hora siga sin valor real, el reloj sigue leyendo; en cuanto entra, deja de lanzar estas lecturas.
+LECTURAS_TARDE_MIN = (25, 35, 45, 60, 75, 90, 120, 150, 180, 240, 300)
 # Baker Hughes (viernes): lecturas cada 15 min de 19:00 a 20:30 (lo pidió el usuario) y la madrugada y la tarde del
 # sábado, que es cuando OilPriceAPI suele tenerlo (historial: entre la 01:00 y las 02:20 de España; a veces por la tarde).
 BAKER_VIERNES = [(19, 0), (19, 15), (19, 30), (19, 45), (20, 0), (20, 15), (20, 30)]
@@ -56,7 +60,8 @@ MARGEN = dt.timedelta(minutes=3)               # un lanzamiento vale si llega ha
 def plan(desde, hasta):
     """Lanzamientos entre dos instantes UTC: [(instante, workflow, entradas, motivo)]."""
     cal, _ = tc.leer_calendario()
-    horas, baker = {}, []
+    hechos = {(i.get('d'), i.get('match')) for i in tc.leer_actuales() if i.get('act')}
+    horas, baker, pendiente = {}, [], {}
     for e in cal:
         if e.get('k') == 'hol' or not e.get('d'):
             continue
@@ -66,6 +71,8 @@ def plan(desde, hasta):
         if t is None or t.astimezone(TZ).weekday() >= 5:
             continue
         horas.setdefault(t, []).append(e['ev'])
+        if aa.manejador(e.get('ev', '')) and not e.get('act') and (e['d'], e['ev']) not in hechos:
+            pendiente.setdefault(t, []).append(e['ev'])
         if 'Baker Hughes' in e.get('ev', ''):
             baker.append(e)
     out = []
@@ -80,6 +87,10 @@ def plan(desde, hasta):
         for m in LECTURAS_MIN:
             out.append((t + dt.timedelta(minutes=m), 'actuales.yml', {'ventana': 'true'},
                         'lectura +%d min de las %s (%s)' % (m, t.astimezone(TZ).strftime('%H:%M'), '; '.join(evs)[:120])))
+        if t in pendiente:
+            for m in LECTURAS_TARDE_MIN:
+                out.append((t + dt.timedelta(minutes=m), 'actuales.yml', {'ventana': 'true'},
+                            'lectura tardía +%d min de las %s (sin valor aún: %s)' % (m, t.astimezone(TZ).strftime('%H:%M'), '; '.join(pendiente[t])[:120])))
     dia = desde.astimezone(TZ).date() - dt.timedelta(days=1)
     while dia <= hasta.astimezone(TZ).date():
         if dia.weekday() < 5:
