@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-17T08:56:22Z",
+ "hecho": "2026-12-17T08:59:27Z",
  "eurostat_pib": {
   "EA20": {
    "2026-Q1": 0.0,
@@ -1533,7 +1533,7 @@
   }
  ],
  "ff_semana_que_viene": "ERROR: HTTP Error 404: Not Found",
- "sonda_investing.html": "OK 1362916 caracteres",
+ "sonda_investing.html": "OK 1362964 caracteres",
  "sonda_ff.html": "ERROR: HTTP Error 403: Forbidden",
  "wpsr_table1": "ERROR: HTTP Error 403: Forbidden",
  "wpsr_table4": "ERROR: HTTP Error 403: Forbidden",
@@ -1609,5 +1609,13 @@
    "https://ir.eia.gov/wpsr/table4.csv",
    "https://ir.eia.gov/wpsr/psw04.xls"
   ]
+ },
+ "wpsr_rutas": {
+  "https://ir.eia.gov/wpsr/summary.txt": "For the week ending December 11, 2026, U.S. refineries processed 17.2 million barrels per day (b/d), down 272,000 b/d from the previous week, at 96.9% capacity utilization. Gasoline output averaged 9.3 million b/d, and distillate production increased to 5.5 million b/d. \r\n\r\nCrude oil imports decreased 944,000 b/d to 5.5 million b/d, and the four-week average of 6.0 million b/d is 6.4% below the year-ago level. Gasoline imports averaged 327,000 b/d; distillate imports averaged 159,000 b/d. \r\n\r\nCommercial crude oil inventories (excluding the Strategic Petroleum Reserve) decreased 2.1 million barrels to 422.5 million barrels, 1% below the five-year average. Gasoline inventories increased 3.1 million barrels, 2% above the five-year average. Distillate inventories increased 0.6 million barrels, 5% below the five-year average. Propane/propylene inventories decreased 3.2 million barrels, 9% above the five-year average. Total commercial petroleum inventories decreased by 0.9 million barrels for the week.\r\n\r\nOver the past four weeks, total product supplied averaged 20.6 million b/d, up 0.4% year over year. The four-week average for gasoline product supplied decreased 0.6% year over year to 8.6 million b/d, while the four-week average for distillate product supplied increased 2.0% to 3.8 million b/d. The four-week average for jet fuel product supplied decreased 1.9% year over year.",
+  "https://ir.eia.gov/wpsr/wpsr.csv": "ERROR HTTP Error 403: Forbidden",
+  "https://ir.eia.gov/wpsr/psw00.csv": "Release_Date,Date,Region,Sourcekey,Value,Suppression_Flag\r\n2026-12-16,2020-12-11,U.S.,WCESTUS1,500096.0,\r\n2026-12-16,2020-12-18,U.S.,WCESTUS1,499534.0,\r\n2026-12-16,2020-12-25,U.S.,WCESTUS1,493469.0,\r\n2026-12-16,2021-01-01,U.S.,WCESTUS1,485459.0,\r\n2026-12-16,2021-01-08,U.S.,WCESTUS1,482211.0,\r\n2026-12-16,2021-01-15,U.S.,WCESTUS1,486563.0,\r\n2026-12-16,2021-01-22,U.S.,WCESTUS1,476653.0,\r\n2026-12-16,2021-01-29,U.S.,WCESTUS1,475659.0,\r\n2026-12-16,2021-02-05,U.S.,WCESTUS1,469014.0,\r\n2026-12-16,2021-02-12,U.S.,WCESTUS1,461757.0,\r\n2026-12-16,2021-02-19,U.S.,WCESTUS1,463042.0,\r\n2026-12-16,2021-02-26,U.S.,WCESTUS1,484605.0,\r\n2026-12-16,2021-03-05,U.S.,WCESTUS1,498403.0,\r\n2026-12-16,2021-03-12,U.S.,WCESTUS1,500799.0,\r\n2026-12-16,2021-03-19,U.S.,WCESTUS1,502711.0,\r\n2026-12-16,2021-03-26,U.S.,WCESTUS1,501835.0,\r\n2026-12-16,2021-04-02,U.S.,WCESTUS1,498313.0,\r\n2026-12-16,2021-04-09,U.S.,WCESTUS1,492423.0,\r\n2026-12-16,2021-04-16,U.S.,WCESTUS1,493017.0,\r\n2026-12-16,2021-04-23,U.S.,WCESTUS1,493107.0,\r\n2026-12-16,2021-04-30,U.S.,WCESTUS1,485117.0,\r\n2026-12-16,2021-05-07,U.S.,WCESTUS1,484691.0,\r\n2026-12-16,2021-05-14,U.S.,WCESTUS1,486011.0,\r\n2026-12-16,2021-05-21,U.S.,WCESTUS1,484349.0,\r\n2026-12-16,2021-05-28,U.S.,WCESTUS1,479270.0,\r\n2026-12-16,2021-06-04,U.S.,WCESTUS1,474029.0,\r\n2026-12-16,2021-06-11,U.S.,WCESTUS1,466674.0,\r\n2026-12-16,2021-06-18,U.S.,WCESTUS1,459060.0,\r\n2026-12-16,2021-06-25,U.S.,WCESTUS1,452342.0,\r\n2026-12-16,2021-07-02,U.S.,WCESTUS1,445476.0,\r\n2026-12-16,2021-07-09,U.S.,WCES",
+  "https://ir.eia.gov/wpsr/psw01.2.csv": "Release_Date,Date,Description,Sourcekey,Frequency,Value,Units,Suppression_Flag\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Crude Oil  (thousand barrels),WCRSTUS1,Weekly,685589.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Crude Oil  (thousand barrels),WCRSTUS1,4-Week,690560.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks excluding SPR of Crude Oil  (thousand barrels),WCESTUS1,Weekly,422481.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks excluding SPR of Crude Oil  (thousand barrels),WCESTUS1,4-Week,422034.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Crude Oil in SPR  (thousand barrels),WCSSTUS1,Weekly,263108.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Crude Oil in SPR  (thousand barrels),WCSSTUS1,4-Week,268526.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Total Gasoline  (thousand barrels),WGTSTUS1,Weekly,226344.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Total Gasoline  (thousand barrels),WGTSTUS1,4-Week,221520.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Reformulated Motor Gasoline  (thousand barrels),WGRSTUS1,Weekly,17.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Reformulated Motor Gasoline  (thousand barrels),WGRSTUS1,4-Week,18.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Conventional Motor Gasoline  (thousand ",
+  "https://ir.eia.gov/wpsr/wpsr.json": "ERROR HTTP Error 403: Forbidden",
+  "https://ir.eia.gov/wpsr/table4.csv": "ERROR HTTP Error 403: Forbidden"
  }
 }
