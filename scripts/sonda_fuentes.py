@@ -188,15 +188,21 @@ guardar_html('sonda_ff.html', lambda: ffhtml('nov23.2026'))
 
 
 def texto_eia(url, n=2500):
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; cdb-actuales/1.0)'})
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
+                                               'Accept': 'text/html,text/csv,application/json,*/*'})
     with urllib.request.urlopen(req, timeout=40) as r:
         b = r.read().decode('utf-8', 'replace')
-    return {'len': len(b), 'inicio': b[:n]}
+    i = b.find('Crude Oil') if 'Crude Oil' in b else 0
+    return {'len': len(b), 'inicio': b[:n], 'crudo': b[max(0, i - 300):i + 1500]}
 
 
 for nombre, url in (('wpsr_table1', 'https://ir.eia.gov/wpsr/table1.csv'), ('wpsr_table4', 'https://ir.eia.gov/wpsr/table4.csv'),
                     ('ngs_json', 'https://ir.eia.gov/ngs/wngsr.json'), ('ngs_csv', 'https://ir.eia.gov/ngs/ngs.csv'),
-                    ('ngs_txt', 'https://ir.eia.gov/ngs/wngsr.txt')):
+                    ('ngs_txt', 'https://ir.eia.gov/ngs/wngsr.txt'),
+                    ('wpsr_table1_web', 'https://www.eia.gov/petroleum/supply/weekly/csv/table1.csv'),
+                    ('wpsr_html', 'https://www.eia.gov/petroleum/supply/weekly/'),
+                    ('wpsr_dnav', 'https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm'),
+                    ('wpsr_highlights', 'https://ir.eia.gov/wpsr/wpsrsummary.pdf')):
     probar(nombre, lambda url=url: texto_eia(url))
 
 
