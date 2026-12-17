@@ -1,0 +1,17 @@
+name: Prueba Fed octubre
+on:
+  push:
+    branches: [prueba-fed-octubre]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cd scripts && python3 -c "
+          import actualizar_actuales as a
+          for u in ['https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm','https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm']:
+            t=a.texto_html(a.http_bytes(u)); i=t.find('target range'); print('##',u[-22:],t[i-60:i+160])
+          "
