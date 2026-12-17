@@ -1091,14 +1091,14 @@ def boe_decision(ev, d):
     return 'Tipos ' + _tipo_txt(float(m.group(2))), None
 
 
-_ECB_LISTA = 'https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html'
+_ECB_LISTA = 'https://www.ecb.europa.eu/press/govcdec/mopo/%d/html/index_include.en.html'   # lista del año (la página principal la carga con JS)
 
 
 def bce_decision(ev, d):
     """BCE: comunicado «Monetary policy decisions» del día (enlace ecb.mpAAMMDD~…), por la lista oficial o el RSS."""
     clave = 'ecb.mp%s' % d.strftime('%y%m%d')
     enlace = None
-    for fuente in (_ECB_LISTA, 'https://www.ecb.europa.eu/rss/press.html'):
+    for fuente in (_ECB_LISTA % d.year, 'https://www.ecb.europa.eu/rss/press.html'):
         try:
             html = http_bytes(fuente).decode('utf-8', 'replace')
         except Exception as ex:
@@ -1130,7 +1130,7 @@ def boj_decision(ev, d):
     filas = re.findall(r'<tr.*?</tr>', html, re.S)
     pdf = None
     for fila in filas:
-        if fecha in re.sub(r'\s+', ' ', fila) and re.search(r'Statement on Monetary Policy|Change in the Guideline for Money Market Operations', fila) \
+        if fecha in re.sub(r'\s+', ' ', fila.replace('&nbsp;', ' ')) and re.search(r'Statement on Monetary Policy|Change in the Guideline for Money Market Operations', fila) \
                 and '(Reference)' not in fila:
             m = re.search(r'href="([^"]+\.pdf)"', fila)
             if m:
