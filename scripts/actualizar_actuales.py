@@ -1055,6 +1055,12 @@ def intentar(e):
     h = manejador(e['ev'])
     if not h:
         return None
+    # Nunca antes de la hora del evento: algunas fuentes (Eurostat, por ejemplo) ya tienen la cifra del avance o
+    # la publican antes, y un barrido retrasado de madrugada la cogería horas antes de que salga el dato oficial.
+    t = hora_evento(e)
+    if t is not None and dt.datetime.now(dt.timezone.utc) < t:
+        print('Aún no es la hora:', e['d'], e.get('h'), e['ev'])
+        return None
     key, fn, needs_month, tol = h
     month = month_in(e['ev'])
     ev_date = dt.date.fromisoformat(e['d'])
