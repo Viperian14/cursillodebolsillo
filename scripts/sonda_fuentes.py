@@ -206,5 +206,26 @@ for nombre, url in (('wpsr_table1', 'https://ir.eia.gov/wpsr/table1.csv'), ('wps
     probar(nombre, lambda url=url: texto_eia(url))
 
 
+def eia_ahora():
+    import sys as _s
+    _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+    import actualizar_actuales as aa
+    hoy = dt.date.today()
+    out = {}
+    for n in range(0, 8):
+        dd = hoy - dt.timedelta(days=n)
+        for nombre, fn in (('crudo', aa.crudo_wpsr), ('gas', aa.gas_wngsr)):
+            try:
+                v = fn(dd)
+            except Exception as ex:
+                v = 'ERROR ' + str(ex)[:150]
+            if v is not None:
+                out['%s %s' % (nombre, dd)] = v
+    return out
+
+
+probar('eia_al_momento', eia_ahora)
+
+
 json.dump(R, open('sonda_fuentes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(R, ensure_ascii=False)[:3000])

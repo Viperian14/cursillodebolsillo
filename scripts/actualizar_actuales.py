@@ -730,20 +730,71 @@ def cambio_semanal(serie, ev_date):
     return o[0][1] - o[1][1], o[0][1]
 
 
-def calc_crudo(ev, d):
-    r = cambio_semanal('PET.WCESTUS1.W', d)       # miles de barriles, sin la reserva estratégica
-    if not r:
+UA_WEB = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+
+
+def texto_web(url):
+    req = urllib.request.Request(url, headers={'User-Agent': UA_WEB, 'Accept': 'text/html,application/json,*/*'})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return r.read().decode('utf-8', 'replace').lstrip('\ufeff')
+
+
+def crudo_wpsr(d):
+    """Cambio semanal del crudo comercial (M barriles) leído de la página del informe semanal de la EIA, que se
+    actualiza al publicarse (la API tarda horas). Solo vale si la semana es la que corresponde al evento."""
+    html = re.sub(r'<[^>]+>', ' ', texto_web('https://www.eia.gov/petroleum/supply/weekly/'))
+    html = re.sub(r'\s+', ' ', html)
+    m = re.search(r'commercial crude oil inventories \(excluding those in the Strategic Petroleum Reserve\) '
+                  r'(increased|decreased|remained unchanged|were unchanged)(?: by ([\d.]+) million barrels)?', html, re.I)
+    w = re.search(r'week ending ([A-Z][a-z]+ \d{1,2}, \d{4})', html)
+    if not m or not w:
         return None
-    ch = r[0] / 1000.0
+    semana = dt.datetime.strptime(w.group(1), '%B %d, %Y').date()
+    if not (2 <= (d - semana).days <= 8):
+        print('Página semanal de la EIA aún con la semana del %s' % semana, file=sys.stderr)
+        return None
+    v = float(m.group(2) or 0)
+    return -v if m.group(1).lower() == 'decreased' else v
+
+
+def gas_wngsr(d):
+    """Cambio semanal del gas almacenado (Bcf, 48 estados) del JSON del informe semanal de la EIA, al momento."""
+    j = json.loads(texto_web('https://ir.eia.gov/ngs/wngsr.json'))
+    pub = dt.datetime.strptime(j['release_date'][:11], '%Y-%b-%d').date()
+    if pub != d:
+        print('Informe de gas de la EIA aún del %s' % pub, file=sys.stderr)
+        return None
+    s48 = next(x for x in j['series'] if x['series_id'].lower().startswith('png.nw2_epg0_swo_r48'))
+    return float(s48['calculated']['net_change'])
+
+
+def calc_crudo(ev, d):
+    ch = None
+    try:
+        ch = crudo_wpsr(d)
+    except Exception as ex:
+        print('Página semanal de la EIA: %s' % ex, file=sys.stderr)
+    if ch is None:
+        r = cambio_semanal('PET.WCESTUS1.W', d)       # miles de barriles, sin la reserva estratégica (API, va con retraso)
+        if not r:
+            return None
+        ch = r[0] / 1000.0
     # Un descenso de inventarios es lo "mejor" para el precio del crudo (criterio que ya usa la página).
     return '%s%s M barriles' % ('+' if ch >= 0 else '−', es_num(abs(ch))), False
 
 
 def calc_gas(ev, d):
-    r = cambio_semanal('NG.NW2_EPG0_SWO_R48_BCF.W', d)   # Bcf, 48 estados
-    if not r:
-        return None
-    return '%s%d Bcf' % ('+' if r[0] >= 0 else '−', round(abs(r[0]))), False
+    v = None
+    try:
+        v = gas_wngsr(d)
+    except Exception as ex:
+        print('JSON de gas de la EIA: %s' % ex, file=sys.stderr)
+    if v is None:
+        r = cambio_semanal('NG.NW2_EPG0_SWO_R48_BCF.W', d)   # Bcf, 48 estados (API, va con retraso)
+        if not r:
+            return None
+        v = r[0]
+    return '%s%d Bcf' % ('+' if v >= 0 else '−', round(abs(v))), False
 
 
 # ---------- Fuentes oficiales gratuitas añadidas el 11-12-2026 ----------
