@@ -187,5 +187,18 @@ guardar_html('sonda_investing.html', lambda: investing_tramos((hoy - dt.timedelt
 guardar_html('sonda_ff.html', lambda: ffhtml('nov23.2026'))
 
 
+def texto_eia(url, n=2500):
+    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; cdb-actuales/1.0)'})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        b = r.read().decode('utf-8', 'replace')
+    return {'len': len(b), 'inicio': b[:n]}
+
+
+for nombre, url in (('wpsr_table1', 'https://ir.eia.gov/wpsr/table1.csv'), ('wpsr_table4', 'https://ir.eia.gov/wpsr/table4.csv'),
+                    ('ngs_json', 'https://ir.eia.gov/ngs/wngsr.json'), ('ngs_csv', 'https://ir.eia.gov/ngs/ngs.csv'),
+                    ('ngs_txt', 'https://ir.eia.gov/ngs/wngsr.txt')):
+    probar(nombre, lambda url=url: texto_eia(url))
+
+
 json.dump(R, open('sonda_fuentes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(R, ensure_ascii=False)[:3000])
