@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:30:29Z",
+ "updated": "2026-12-17T13:31:15Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -555,6 +555,13 @@
    "act": "1,191 M",
    "res": "down",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-17",
+   "match": "Precios de importación y exportación de EE. UU., noviembre",
+   "act": "Importaciones +0,8% m/m · 9,7% a/a\nExportaciones −0,7% m/m · 11,9% a/a",
+   "res": "down",
+   "dir": "bajo"
   }
  ],
  "telegram": {
