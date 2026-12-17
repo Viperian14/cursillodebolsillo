@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:17:13Z",
+ "updated": "2026-12-17T13:30:29Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -541,6 +541,20 @@
    "act": "Depósito 2,75%\nRefinanciación 2,90%",
    "res": "",
    "dir": ""
+  },
+  {
+   "d": "2026-12-17",
+   "match": "Inicios de viviendas, noviembre",
+   "act": "1,191 M",
+   "res": "down",
+   "dir": "alto"
+  },
+  {
+   "d": "2026-12-17",
+   "match": "Permisos de construcción, noviembre",
+   "act": "1,191 M",
+   "res": "down",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -576,7 +590,9 @@
    "2026-12-17|Empleo de Australia, noviembre",
    "2026-12-17|IPC final de la zona euro, noviembre",
    "2026-12-17|Decisión de tipos del Banco de Inglaterra",
-   "2026-12-17|Decisión de tipos del BCE"
+   "2026-12-17|Decisión de tipos del BCE",
+   "2026-12-17|Inicios de viviendas, noviembre",
+   "2026-12-17|Permisos de construcción, noviembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -606,7 +622,9 @@
    "2026-12-17|Empleo de Australia, noviembre": 44,
    "2026-12-17|IPC final de la zona euro, noviembre": 45,
    "2026-12-17|Decisión de tipos del Banco de Inglaterra": 48,
-   "2026-12-17|Decisión de tipos del BCE": 49
+   "2026-12-17|Decisión de tipos del BCE": 49,
+   "2026-12-17|Inicios de viviendas, noviembre": 50,
+   "2026-12-17|Permisos de construcción, noviembre": 51
   }
  }
 }
