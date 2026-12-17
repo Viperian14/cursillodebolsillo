@@ -740,18 +740,26 @@ def texto_web(url):
 
 
 def crudo_wpsr(d):
-    """Cambio semanal del crudo comercial (M barriles) leído de la página del informe semanal de la EIA, que se
-    actualiza al publicarse (la API tarda horas). Solo vale si la semana es la que corresponde al evento."""
-    html = re.sub(r'<[^>]+>', ' ', texto_web('https://www.eia.gov/petroleum/supply/weekly/'))
-    html = re.sub(r'\s+', ' ', html)
-    m = re.search(r'commercial crude oil inventories \(excluding those in the Strategic Petroleum Reserve\) '
-                  r'(increased|decreased|remained unchanged|were unchanged)(?: by ([\d.]+) million barrels)?', html, re.I)
-    w = re.search(r'week ending ([A-Z][a-z]+ \d{1,2}, \d{4})', html)
+    """Cambio semanal del crudo comercial (M barriles), de los archivos que la EIA publica al momento en ir.eia.gov
+    (la API tarda horas). Primero psw00.csv (serie WCESTUS1 con fecha de publicación); si no, summary.txt."""
+    try:
+        filas = [l.split(',') for l in texto_web('https://ir.eia.gov/wpsr/psw00.csv').splitlines()[1:]]
+        serie = sorted((f[1], float(f[4]), f[0]) for f in filas if len(f) > 4 and f[3] == 'WCESTUS1' and f[4])
+        if len(serie) >= 2 and serie[-1][2] == d.isoformat():
+            return (serie[-1][1] - serie[-2][1]) / 1000.0
+        if serie:
+            print('psw00.csv de la EIA aún publicado el %s' % serie[-1][2], file=sys.stderr)
+    except Exception as ex:
+        print('psw00.csv de la EIA: %s' % ex, file=sys.stderr)
+    t = re.sub(r'\s+', ' ', texto_web('https://ir.eia.gov/wpsr/summary.txt'))
+    m = re.search(r'(?i)commercial crude oil inventories \(excluding[^)]*\) (increased|decreased|were unchanged|remained unchanged)'
+                  r'(?: by)?(?: ([\d.]+) million barrels)?', t)
+    w = re.search(r'week ending ([A-Z][a-z]+ \d{1,2}, \d{4})', t)
     if not m or not w:
         return None
     semana = dt.datetime.strptime(w.group(1), '%B %d, %Y').date()
     if not (2 <= (d - semana).days <= 8):
-        print('Página semanal de la EIA aún con la semana del %s' % semana, file=sys.stderr)
+        print('Resumen de la EIA aún con la semana del %s' % semana, file=sys.stderr)
         return None
     v = float(m.group(2) or 0)
     return -v if m.group(1).lower() == 'decreased' else v
