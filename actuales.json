@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:31:15Z",
+ "updated": "2026-12-17T13:35:18Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -562,6 +562,13 @@
    "act": "Importaciones +0,8% m/m · 9,7% a/a\nExportaciones −0,7% m/m · 11,9% a/a",
    "res": "down",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-17",
+   "match": "Peticiones iniciales de subsidio de desempleo (EE. UU.)",
+   "act": "181 mil",
+   "res": "up",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -599,7 +606,8 @@
    "2026-12-17|Decisión de tipos del Banco de Inglaterra",
    "2026-12-17|Decisión de tipos del BCE",
    "2026-12-17|Inicios de viviendas, noviembre",
-   "2026-12-17|Permisos de construcción, noviembre"
+   "2026-12-17|Permisos de construcción, noviembre",
+   "2026-12-17|Peticiones iniciales de subsidio de desempleo (EE. UU.)"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -631,7 +639,8 @@
    "2026-12-17|Decisión de tipos del Banco de Inglaterra": 48,
    "2026-12-17|Decisión de tipos del BCE": 49,
    "2026-12-17|Inicios de viviendas, noviembre": 50,
-   "2026-12-17|Permisos de construcción, noviembre": 51
+   "2026-12-17|Permisos de construcción, noviembre": 51,
+   "2026-12-17|Peticiones iniciales de subsidio de desempleo (EE. UU.)": 52
   }
  }
 }
