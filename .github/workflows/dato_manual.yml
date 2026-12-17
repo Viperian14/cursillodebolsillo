@@ -41,7 +41,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q pillow cryptography
+      - run: pip install -q pillow cryptography pypdf
       - name: Guardar el dato y mandar el aviso
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
