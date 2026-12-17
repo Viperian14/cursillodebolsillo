@@ -30,6 +30,10 @@ jobs:
             try: r=fn(ev,d) if nm=='ev' else (fn(m,d.year,d))
             except Exception as e: r='ERROR %s'%e
             print('##',ev,'|',d,'| nuevo:',repr(r),'| publicado:',repr([v for (dd,mm),v in act.items() if mm and mm.split(',')[0]==ev.split(',')[0] and dd==d.isoformat()]))
+          import re
+          t=a.texto_pdf(a.http_bytes('https://www.census.gov/construction/nrc/pdf/newresconst.pdf'))
+          for k in ('building permits in','housing starts in'):
+            i=t.find(k); print('## PDF', t[i:i+330])
           print('## sin respaldo:')
           for f,args in [(a.viviendas_nivel('permisos'),(10,2026,D(2026,11,18))),(a.duraderos_census,(10,2026,D(2026,11,25))),(a.balanza_census,(10,2026,D(2026,12,16))),(a.jolts_bls,(10,2026,D(2026,12,8))),(a.empire_nyfed,('x, diciembre',D(2026,12,15))),(a.fed_comunicado,(D(2026,12,9),)),(a.empleo_australia_web,('Empleo de Australia, noviembre',D(2026,12,17))),(a.pib_bea,('PIB del 3.er trimestre (2.ª estimación) y PCE de octubre',D(2026,11,25))),(a.eci_bls,('ECI, 3.er trimestre',D(2026,10,30)))]:
             try: print('##', f.__name__, f(*args))
