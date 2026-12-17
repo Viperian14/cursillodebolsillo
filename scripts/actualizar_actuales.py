@@ -1046,10 +1046,10 @@ def fed_comunicado(d):
     for it in re.findall(r'<item>(.*?)</item>', rss, re.S):
         if 'issues FOMC statement' not in it:
             continue
-        fecha = re.search(r'<pubDate>(.*?)</pubDate>', it).group(1)
-        if dt.datetime.strptime(fecha[5:16], '%d %b %Y').date() != d:
+        f = re.search(r'<pubDate>(?:<!\[CDATA\[)?\s*\w{3}, (\d{1,2} \w{3} \d{4})', it)
+        if not f or dt.datetime.strptime(f.group(1), '%d %b %Y').date() != d:
             return None
-        link = re.search(r'<link>(.*?)</link>', it).group(1).strip()
+        link = re.sub(r'<!\[CDATA\[|\]\]>', '', re.search(r'<link>(.*?)</link>', it, re.S).group(1)).strip()
         t = texto_html(http_bytes(link))
         m = re.search(r'target range for the federal funds rate (?:at|to) ([\d/-]+) to ([\d/-]+) percent', t)
         if not m:
