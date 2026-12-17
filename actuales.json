@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:01:21Z",
+ "updated": "2026-12-17T13:17:13Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -534,6 +534,13 @@
    "act": "Tipos 4,00%",
    "res": "",
    "dir": ""
+  },
+  {
+   "d": "2026-12-17",
+   "match": "Decisión de tipos del BCE",
+   "act": "Depósito 2,75%\nRefinanciación 2,90%",
+   "res": "",
+   "dir": ""
   }
  ],
  "telegram": {
@@ -568,7 +575,8 @@
    "2026-12-16|Inventarios de crudo de la EIA",
    "2026-12-17|Empleo de Australia, noviembre",
    "2026-12-17|IPC final de la zona euro, noviembre",
-   "2026-12-17|Decisión de tipos del Banco de Inglaterra"
+   "2026-12-17|Decisión de tipos del Banco de Inglaterra",
+   "2026-12-17|Decisión de tipos del BCE"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -597,7 +605,8 @@
    "2026-12-16|Inventarios de crudo de la EIA": 43,
    "2026-12-17|Empleo de Australia, noviembre": 44,
    "2026-12-17|IPC final de la zona euro, noviembre": 45,
-   "2026-12-17|Decisión de tipos del Banco de Inglaterra": 48
+   "2026-12-17|Decisión de tipos del Banco de Inglaterra": 48,
+   "2026-12-17|Decisión de tipos del BCE": 49
   }
  }
 }
