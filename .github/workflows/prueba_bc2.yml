@@ -14,7 +14,8 @@ jobs:
           cd scripts && python3 -c "
           import re, datetime as dt, actualizar_actuales as a
           D=dt.date
-          h=a.http_bytes('https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm').decode('utf-8','replace'); i=h.find('Statement on Monetary Policy'); print('## BoJ RAW', re.sub(r'\\s+',' ',h[i-900:i+300]))
-          r=a.http_bytes('https://www.ecb.europa.eu/rss/press.html').decode('utf-8','replace'); print('## BCE RSS titulos', re.findall(r'<title>(.*?)</title>', r)[:25])
-          h=a.http_bytes(a._ECB_LISTA).decode('utf-8','replace'); print('## BCE lista hrefs', re.findall(r'href=\"([^\"]*(?:mp2|govcdec|include)[^\"]*)\"', h)[:15])
+          for u in ['https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html','https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index.en.html','https://www.ecb.europa.eu/press/pr/date/2026/html/index_include.en.html','https://www.ecb.europa.eu/press/pr/date/2026/html/index.en.html']:
+            try:
+              h=a.http_bytes(u).decode('utf-8','replace'); print('## BCE', u[-45:], len(h), re.findall(r'ecb\\.mp\\d{6}~[0-9a-f]+\\.en\\.html', h)[:4])
+            except Exception as e: print('## BCE', u[-45:], e)
           " 2>&1
