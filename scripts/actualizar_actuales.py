@@ -926,7 +926,7 @@ def _census_viviendas(month, year, clave):
         return None
     frase = {'permisos': r'authorized by building permits in %s were at a seasonally adjusted annual rate of ([\d,]+)',
              'inicios': r'housing starts in %s were at a seasonally adjusted annual rate of ([\d,]+)'}[clave] % mes
-    m = re.search(frase + r'\. This is (?:([\d.]+) percent \([^)]*\)\*? (above|below)|(virtually unchanged|unchanged))', t, re.I)
+    m = re.search(frase + r'\. This is (?:([\d.]+) percent (?:\([^)]*\)\*? )?(above|below)|(virtually unchanged|unchanged))', t, re.I)
     if not m:
         return None
     var = 0.0 if m.group(4) else float(m.group(2)) * (-1 if m.group(3) == 'below' else 1)
