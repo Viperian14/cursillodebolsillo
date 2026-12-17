@@ -1,0 +1,26 @@
+name: Prueba bancos centrales 2
+on:
+  push:
+    branches: [prueba-bancos-centrales-2]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pypdf
+      - run: |
+          cd scripts && python3 -c "
+          import re, datetime as dt, actualizar_actuales as a
+          D=dt.date
+          print('## BoE 05/11', a.boe_decision('x', D(2026,11,5)))
+          print('## BoE hoy (aún no)', a.boe_decision('x', D(2026,12,17)))
+          html=a.http_bytes(a._ECB_LISTA).decode('utf-8','replace')
+          ls=re.findall(r'ecb\.mp(\d{6})~[0-9a-f]+\.en\.html', html); print('## BCE lista', len(html), ls[:5])
+          for x in ls[:2]:
+            d=D(2000+int(x[:2]),int(x[2:4]),int(x[4:])); print('## BCE', d, a.bce_decision('x', d))
+          print('## BCE hoy (aún no)', a.bce_decision('x', D(2026,12,17)))
+          for d in (D(2026,10,30),D(2026,9,18),D(2026,7,31)): print('## BoJ', d, a.boj_decision('x', d))
+          h=a.http_bytes('https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm').decode('utf-8','replace'); i=h.find('Oct. 30, 2026'); print('## BoJ HTML', re.sub(r'\s+',' ',h[i-400:i+500]))
+          " 2>&1
