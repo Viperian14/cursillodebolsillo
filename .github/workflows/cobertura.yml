@@ -1,0 +1,15 @@
+name: Prueba cobertura del Calendario
+on:
+  push:
+    branches: [prueba-calendario-cobertura]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    env:
+      CDB_LLAVE: ${{ secrets.CDB_LLAVE }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow cryptography pypdf
+      - run: cd scripts && python3 cobertura.py
