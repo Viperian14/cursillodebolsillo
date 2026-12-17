@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:55:14Z",
+ "updated": "2026-12-17T15:31:22Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -576,6 +576,13 @@
    "act": "+2,3",
    "res": "down",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-17",
+   "match": "Almacenamientos de gas natural de la EIA",
+   "act": "−55 Bcf",
+   "res": "",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -615,7 +622,8 @@
    "2026-12-17|Inicios de viviendas, noviembre",
    "2026-12-17|Permisos de construcción, noviembre",
    "2026-12-17|Peticiones iniciales de subsidio de desempleo (EE. UU.)",
-   "2026-12-17|Índice manufacturero de la Fed de Filadelfia, diciembre"
+   "2026-12-17|Índice manufacturero de la Fed de Filadelfia, diciembre",
+   "2026-12-17|Almacenamientos de gas natural de la EIA"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -649,7 +657,8 @@
    "2026-12-17|Inicios de viviendas, noviembre": 50,
    "2026-12-17|Permisos de construcción, noviembre": 51,
    "2026-12-17|Peticiones iniciales de subsidio de desempleo (EE. UU.)": 52,
-   "2026-12-17|Índice manufacturero de la Fed de Filadelfia, diciembre": 53
+   "2026-12-17|Índice manufacturero de la Fed de Filadelfia, diciembre": 53,
+   "2026-12-17|Almacenamientos de gas natural de la EIA": 54
   }
  }
 }
