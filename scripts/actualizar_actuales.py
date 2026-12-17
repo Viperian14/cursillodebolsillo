@@ -730,7 +730,7 @@ def cambio_semanal(serie, ev_date):
     return o[0][1] - o[1][1], o[0][1]
 
 
-UA_WEB = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+UA_WEB = 'cdb-actuales (cursillodebolsillo.com)'   # sin hacerse pasar por un navegador: estas fuentes responden igual
 
 
 def texto_web(url):
@@ -768,12 +768,30 @@ def gas_wngsr(d):
     return float(s48['calculated']['net_change'])
 
 
+def crudo_overview(d):
+    """Cambio semanal del crudo comercial (M barriles) de la tabla 1 del informe (overview.pdf de ir.eia.gov), que se
+    cuelga a la hora de publicación. Probado el 17/12 con el informe del 16/12: −2,1, igual que la API."""
+    t = texto_pdf(http_bytes('https://ir.eia.gov/wpsr/overview.pdf'))
+    w = re.search(r'Week Ending (\d{1,2})/(\d{1,2})/(\d{4})', t)
+    if not w:
+        return None
+    semana = dt.date(int(w.group(3)), int(w.group(1)), int(w.group(2)))
+    if not (2 <= (d - semana).days <= 8):
+        print('overview.pdf de la EIA aún con la semana del %s' % semana, file=sys.stderr)
+        return None
+    m = re.search(r'Commercial \(Excluding SPR\)\d?\s+[\d,.]+\s+[\d,.]+\s+(-?[\d.]+)', t)
+    return float(m.group(1)) if m else None
+
+
 def calc_crudo(ev, d):
     ch = None
-    try:
-        ch = crudo_wpsr(d)
-    except Exception as ex:
-        print('Página semanal de la EIA: %s' % ex, file=sys.stderr)
+    for fuente in (crudo_overview, crudo_wpsr):
+        try:
+            ch = fuente(d)
+        except Exception as ex:
+            print('%s: %s' % (fuente.__name__, ex), file=sys.stderr)
+        if ch is not None:
+            break
     if ch is None:
         r = cambio_semanal('PET.WCESTUS1.W', d)       # miles de barriles, sin la reserva estratégica (API, va con retraso)
         if not r:
@@ -795,6 +813,80 @@ def calc_gas(ev, d):
             return None
         v = r[0]
     return '%s%d Bcf' % ('+' if v >= 0 else '−', round(abs(v))), False
+
+
+# ---------- Fuentes rápidas de EE. UU. (17-12-2026) ----------
+# FRED tiene las ventas minoristas y la producción industrial unos minutos después; el Census y la Fed las cuelgan a
+# la hora exacta (comprobado el 16/12: 14:30:02 y 15:15:14 de España). Se leen primero y FRED queda de respaldo.
+MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
+             'November', 'December']
+
+
+def http_bytes(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA_WEB}), timeout=40) as r:
+        return r.read()
+
+
+def texto_pdf(b, paginas=1):
+    import io
+    from pypdf import PdfReader
+    return re.sub(r'\s+', ' ', ' '.join(p.extract_text() or '' for p in PdfReader(io.BytesIO(b)).pages[:paginas]))
+
+
+def texto_html(b):
+    t = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', b.decode('utf-8', 'replace'), flags=re.S)
+    t = re.sub(r'<[^>]+>', ' ', t).replace('&nbsp;', ' ').replace('&ndash;', '-')
+    return re.sub(r'\s+', ' ', t)
+
+
+def _signo_pct(texto):
+    """'up 0.4 percent' → 0.4; 'down 0.2 percent' → −0.2; 'virtually unchanged' → 0."""
+    if 'unchanged' in texto:
+        return 0.0
+    x = re.search(r'(up|down) ([\d.]+) percent', texto)
+    if not x:
+        raise ValueError('cambio no reconocido: %s' % texto[:80])
+    return float(x.group(2)) * (-1 if x.group(1) == 'down' else 1)
+
+
+def minoristas_census(month, year):
+    t = texto_pdf(http_bytes('https://www.census.gov/retail/marts/www/marts_current.pdf'))
+    mes = MONTHS_EN[month - 1]
+    m = re.search(r'sales for %s %d, adjusted for seasonal variation.*?were \$[\d,.]+ billion, (.*?) from the previous '
+                  r'month, .*?(up|down) ([\d.]+) percent \([^)]*\) from %s %d' % (mes, year, mes, year - 1), t)
+    if not m:
+        return None
+    aa = float(m.group(3)) * (-1 if m.group(2) == 'down' else 1)
+    return '%s m/m · %s a/a' % (pct(_signo_pct(m.group(1))), pct(aa, False)), True
+
+
+_IP_SUBE = ('rose', 'increased', 'edged up', 'ticked up', 'advanced', 'moved up', 'jumped', 'climbed', 'gained')
+_IP_BAJA = ('fell', 'decreased', 'edged down', 'ticked down', 'declined', 'moved down', 'dropped')
+
+
+def ip_fed(month, year):
+    t = texto_html(http_bytes('https://www.federalreserve.gov/releases/g17/current/default.htm'))
+    mes = MONTHS_EN[month - 1]
+    verbos = '|'.join(_IP_SUBE + _IP_BAJA)
+    m = re.search(r'Industrial production \(IP\) (was unchanged|(?:%s) ([\d.]+) percent) in %s' % (verbos, mes), t)
+    a = re.search(r'total IP in %s was ([\d.]+) percent (above|below) its year-earlier level' % mes, t)
+    if not m or not a:
+        return None
+    mm = 0.0 if m.group(1) == 'was unchanged' else float(m.group(2)) * (-1 if m.group(1).startswith(_IP_BAJA) else 1)
+    aa = float(a.group(1)) * (-1 if a.group(2) == 'below' else 1)
+    return '%s m/m · %s a/a' % (pct(mm), pct(aa, False)), True
+
+
+def con_respaldo(rapida, serie):
+    def f(month, year):
+        try:
+            r = rapida(month, year)
+            if r:
+                return r
+        except Exception as ex:
+            print('%s: %s (se usa FRED)' % (rapida.__name__, ex), file=sys.stderr)
+        return fred_month_event(serie)(month, year)
+    return f
 
 
 # ---------- Fuentes oficiales gratuitas añadidas el 11-12-2026 ----------
@@ -924,8 +1016,8 @@ HANDLERS = [
     ('Precios de producción (PPI)', lambda m, y, d: calc_ppi(m, y), True, 0.05),
     ('IPC de EE. UU.', lambda m, y, d: calc_cpi(m, y), True, 0.05),
     ('Empleo de EE. UU. (NFP)', lambda m, y, d: calc_nfp(m, y), True, 0.5),
-    ('Ventas minoristas de EE. UU.', lambda m, y, d: fred_month_event('RSAFS')(m, y), True, 0.05),
-    ('Producción industrial de EE. UU.', lambda m, y, d: fred_month_event('INDPRO')(m, y), True, 0.05),
+    ('Ventas minoristas de EE. UU.', lambda m, y, d: con_respaldo(minoristas_census, 'RSAFS')(m, y), True, 0.05),
+    ('Producción industrial de EE. UU.', lambda m, y, d: con_respaldo(ip_fed, 'INDPRO')(m, y), True, 0.05),
     ('Peticiones iniciales de subsidio de desempleo', calc_claims, False, 0.5),
     ('Precios de importación y exportación de EE. UU.', lambda m, y, d: calc_import(m, y), True, 0.05),
     ('Subasta de letras del Tesoro', lambda m, y, d: None, False, 0.05),
