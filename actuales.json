@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:05:52Z",
+ "updated": "2026-12-17T01:45:20Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -513,6 +513,20 @@
    "act": "−2,1 M barriles",
    "res": "",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-17",
+   "match": "Empleo de Australia, noviembre",
+   "act": "Empleo +17,9 mil\nParo 4,8%",
+   "res": "down",
+   "dir": "alto"
+  },
+  {
+   "d": "2026-12-17",
+   "match": "IPC final de la zona euro, noviembre",
+   "act": "General 3,7% a/a\nSubyacente 2,4% a/a",
+   "res": "",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -544,7 +558,9 @@
    "2026-12-16|IPC del Reino Unido, noviembre",
    "2026-12-16|Ventas minoristas de EE. UU., noviembre",
    "2026-12-16|Producción industrial de EE. UU., noviembre",
-   "2026-12-16|Inventarios de crudo de la EIA"
+   "2026-12-16|Inventarios de crudo de la EIA",
+   "2026-12-17|Empleo de Australia, noviembre",
+   "2026-12-17|IPC final de la zona euro, noviembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -570,7 +586,9 @@
    "2026-12-16|IPC del Reino Unido, noviembre": 37,
    "2026-12-16|Ventas minoristas de EE. UU., noviembre": 41,
    "2026-12-16|Producción industrial de EE. UU., noviembre": 42,
-   "2026-12-16|Inventarios de crudo de la EIA": 43
+   "2026-12-16|Inventarios de crudo de la EIA": 43,
+   "2026-12-17|Empleo de Australia, noviembre": 44,
+   "2026-12-17|IPC final de la zona euro, noviembre": 45
   }
  }
 }
