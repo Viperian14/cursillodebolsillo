@@ -227,5 +227,19 @@ def eia_ahora():
 probar('eia_al_momento', eia_ahora)
 
 
+def wpsr_frases():
+    import re as _re, sys as _s
+    _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+    import actualizar_actuales as aa
+    h = _re.sub(r'\s+', ' ', _re.sub(r'<[^>]+>', ' ', aa.texto_web('https://www.eia.gov/petroleum/supply/weekly/')))
+    out = [h[max(0, m.start() - 250):m.start() + 350] for m in _re.finditer(r'(?i)crude oil inventor', h)][:4]
+    out += [h[max(0, m.start() - 80):m.start() + 120] for m in _re.finditer(r'(?i)week ending', h)][:3]
+    links = _re.findall(r'href="([^"]*(?:csv|xls|pdf|txt)[^"]*)"', aa.texto_web('https://www.eia.gov/petroleum/supply/weekly/'))[:40]
+    return {'frases': out, 'enlaces': links}
+
+
+probar('wpsr_frases', wpsr_frases)
+
+
 json.dump(R, open('sonda_fuentes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(R, ensure_ascii=False)[:3000])
