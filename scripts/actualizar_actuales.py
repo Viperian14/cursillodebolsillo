@@ -897,6 +897,181 @@ def con_respaldo(rapida, serie):
     return f
 
 
+# ---------- Fuentes originales (17-12-2026): la cifra a la hora de publicación ----------
+# FRED es una copia: se actualiza minutos u horas después del organismo que publica el dato. Estas funciones leen
+# al organismo original; si fallan o aún tienen el mes anterior, devuelven None y se usa FRED como antes.
+def primero(*fns):
+    """Prueba las funciones en orden (con los mismos argumentos) y se queda con la primera que dé cifra."""
+    def f(*args):
+        for fn in fns:
+            try:
+                r = fn(*args)
+                if r:
+                    return r
+            except Exception as ex:
+                print('%s: %s' % (getattr(fn, '__name__', 'fuente'), ex), file=sys.stderr)
+        return None
+    return f
+
+
+def _num(x):
+    return float(x.replace(',', ''))
+
+
+def _census_viviendas(month, year, clave):
+    """(nivel en miles, variación mensual %) de permisos o inicios, del PDF del Census (8:30 de Nueva York)."""
+    t = texto_pdf(http_bytes('https://www.census.gov/construction/nrc/pdf/newresconst.pdf'))
+    mes = MONTHS_EN[month - 1]
+    if not re.search(r'NEW RESIDENTIAL CONSTRUCTION %s %d' % (mes.upper(), year), t):
+        return None
+    frase = {'permisos': r'authorized by building permits in %s were at a seasonally adjusted annual rate of ([\d,]+)',
+             'inicios': r'housing starts in %s were at a seasonally adjusted annual rate of ([\d,]+)'}[clave] % mes
+    m = re.search(frase + r'\. This is (?:([\d.]+) percent \([^)]*\)\*? (above|below)|(virtually unchanged|unchanged))', t, re.I)
+    if not m:
+        return None
+    var = 0.0 if m.group(4) else float(m.group(2)) * (-1 if m.group(3) == 'below' else 1)
+    return _num(m.group(1)) / 1000.0, var
+
+
+def viviendas_nivel(clave):
+    def f(month, year, d):
+        r = _census_viviendas(month, anio_de_mes(month, d), clave)
+        return (millones(r[0]), True) if r else None
+    f.__name__ = 'census_%s_nivel' % clave
+    return f
+
+
+def viviendas_var(clave):
+    def f(month, year, d):
+        r = _census_viviendas(month, anio_de_mes(month, d), clave)
+        return (pct(r[1]), True) if r else None
+    f.__name__ = 'census_%s_var' % clave
+    return f
+
+
+def _verbo_pct(verbo, num):
+    if verbo in ('decreased', 'fell', 'declined'):
+        return -float(num)
+    return float(num)
+
+
+def duraderos_census(month, year, d):
+    t = texto_pdf(http_bytes('https://www.census.gov/manufacturing/m3/adv/pdf/durgd.pdf'))
+    mes = MONTHS_EN[month - 1]
+    m = re.search(r'New orders for manufactured durable goods in %s,.*?(increased|decreased) \$[\d.]+ billion or ([\d.]+) percent' % mes, t)
+    if not m:
+        return None
+    act = pct(_verbo_pct(m.group(1), m.group(2))) + ' m/m'
+    x = re.search(r'Excluding transportation, new orders (increased|decreased) ([\d.]+) percent', t)
+    if x:
+        act += '\nSin transporte %s m/m' % pct(_verbo_pct(x.group(1), x.group(2)))
+    return act, True
+
+
+def balanza_census(month, year, d):
+    t = texto_pdf(http_bytes('https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf'))
+    m = re.search(r'goods and services (deficit|surplus) was \$([\d.]+) billion in %s' % MONTHS_EN[month - 1], t)
+    if not m:
+        return None
+    v = float(m.group(2)) * 1000 * (-1 if m.group(1) == 'deficit' else 1)
+    return mil_m_dolares(v), True
+
+
+def jolts_bls(month, year, d):
+    y = anio_de_mes(month, d)
+    s = bls_series(['JTS000000000000000JOL'], y)['JTS000000000000000JOL']
+    v = s.get((y, month))
+    return (millones(v), True) if v is not None else None
+
+
+def eci_bls(ev, d):
+    q = trimestre_in(ev)
+    if not q:
+        return None
+    y = d.year - 1 if q == 4 and d.month <= 3 else d.year
+    body = json.dumps({'seriesid': ['CIU1010000000000I'], 'startyear': str(y - 1), 'endyear': str(y),
+                       'registrationkey': BLS_KEY}).encode()
+    j = http_json('https://api.bls.gov/publicAPI/v2/timeseries/data/', body)
+    datos = {(int(x['year']), x['period']): float(x['value']) for x in j['Results']['series'][0]['data']}
+    act, ant = datos.get((y, 'Q%02d' % q)), datos.get((y if q > 1 else y - 1, 'Q%02d' % (q - 1 if q > 1 else 4)))
+    if act is None or not ant:
+        return None
+    return pct((act / ant - 1) * 100) + ' t/t', False
+
+
+_ESTIMACION = (('avance', 'advance'), ('1.ª', 'advance'), ('2.ª', 'second'), ('3.ª', 'third'))
+_TRIM_EN = {1: 'first', 2: 'second', 3: 'third', 4: 'fourth'}
+
+
+def pib_bea(ev, d):
+    """PIB real de la web del BEA (8:30 de Nueva York). Solo si el evento dice qué estimación es y la web la tiene."""
+    q = trimestre_in(ev)
+    est = next((en for es, en in _ESTIMACION if es in ev), None)
+    if not q or not est:
+        return None
+    t = texto_html(http_bytes('https://www.bea.gov/data/gdp/gross-domestic-product'))
+    m = re.search(r'Real gross domestic product \(GDP\) (increased|decreased) at an annual rate of ([\d.]+) percent in the '
+                  r'%s quarter of (\d{4}).{0,120}?according to the (advance|second|third) estimate' % _TRIM_EN[q], t)
+    if not m or m.group(4) != est:
+        return None
+    act = 'PIB %s anualizado' % pct(_verbo_pct(m.group(1), m.group(2)))
+    resto = calc_pib(ev, d) if ('PCE' in ev and month_in(ev)) else None    # el PCE, de FRED (si ya está)
+    if resto and '\n' in resto[0]:
+        act += resto[0][resto[0].index('\n'):]
+    return act, True
+
+
+def empire_nyfed(ev, d):
+    m = month_in(ev) or d.month
+    t = http_bytes('https://www.newyorkfed.org/medialibrary/media/survey/empire/data/esms_seasonallyadjusted_diffusion.csv').decode('utf-8-sig')
+    filas = [l.split(',') for l in t.strip().splitlines()]
+    col = filas[0].index('GACDISA')
+    ult = filas[-1]
+    if int(ult[0][5:7]) != m or int(ult[0][:4]) != anio_de_mes(m, d):
+        return None
+    return _signo(float(ult[col])), True
+
+
+_FRAC = {'': 0.0, '1/4': 0.25, '1/2': 0.5, '3/4': 0.75}
+
+
+def _tipo(txt):
+    m = re.match(r'(\d+)(?:-(\d/\d))?$', txt)
+    return int(m.group(1)) + _FRAC[m.group(2) or '']
+
+
+def fed_comunicado(d):
+    """Decisión de la Fed del comunicado oficial (RSS de la Fed y página del comunicado), al momento."""
+    rss = http_bytes('https://www.federalreserve.gov/feeds/press_monetary.xml').decode('utf-8-sig')
+    for it in re.findall(r'<item>(.*?)</item>', rss, re.S):
+        if 'issues FOMC statement' not in it:
+            continue
+        fecha = re.search(r'<pubDate>(.*?)</pubDate>', it).group(1)
+        if dt.datetime.strptime(fecha[5:16], '%d %b %Y').date() != d:
+            return None
+        link = re.search(r'<link>(.*?)</link>', it).group(1).strip()
+        t = texto_html(http_bytes(link))
+        m = re.search(r'target range for the federal funds rate (?:at|to) ([\d/-]+) to ([\d/-]+) percent', t)
+        if not m:
+            return None
+        lo, hi = _tipo(m.group(1)), _tipo(m.group(2))
+        return 'Tipos %s–%s%%' % (('%.2f' % lo).replace('.', ','), ('%.2f' % hi).replace('.', ',')), None
+    return None
+
+
+def empleo_australia_web(ev, d):
+    m_, y = mes_esperado(ev, d, retraso_dias_corte=0)
+    t = texto_html(http_bytes('https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/latest-release'))
+    if not re.search(r'in %s %d' % (MONTHS_EN[m_ - 1], y), t):
+        return None
+    e = re.search(r'Employed people ([\d,]+) ([\d,]+) (-?[\d,]+)', t)
+    u = re.search(r'Unemployment rate ([\d.]+) ?% ([\d.]+) ?%', t)
+    if not e or not u:
+        return None
+    ch = _num(e.group(3)) / 1000.0
+    return 'Empleo %s%s mil\nParo %s%%' % ('+' if ch >= 0 else '−', es_num(abs(ch)), es_num(float(u.group(2)))), True
+
+
 # ---------- Fuentes oficiales gratuitas añadidas el 11-12-2026 ----------
 def _signo(x, dec=1):
     return ('+' if x >= 0 else '−') + es_num(abs(x), dec)
@@ -1031,20 +1206,20 @@ HANDLERS = [
     ('Subasta de letras del Tesoro', lambda m, y, d: None, False, 0.05),
     ('Subasta de notas y bonos del Tesoro', lambda m, y, d: None, False, 0.05),
     ('Subasta de bonos del Tesoro', lambda m, y, d: None, False, 0.05),
-    ('Decisión de tipos de la Fed', lambda m, y, d: calc_fed(d), False, 0.0),
+    ('Decisión de tipos de la Fed', lambda m, y, d: primero(fed_comunicado, calc_fed)(d), False, 0.0),
     ('IPC final de la zona euro', lambda m, y, d: calc_hicp(m, y), True, 0.05),
     # Series de FRED añadidas el 30-10-2026. 'prev' = si el nombre no trae el mes, se usa el mes anterior al del evento.
     # 'ev' = la función recibe el texto del evento (trimestre, semana…). Los más concretos van antes.
-    ('Inicios de viviendas, variación mensual', lambda m, y, d: calc_var_mensual('HOUST')(m, y, d), 'prev', 0.05),
-    ('Inicios de viviendas', lambda m, y, d: calc_nivel_millones('HOUST')(m, y, d), 'prev', 0.0005),
-    ('Permisos de construcción, variación mensual', lambda m, y, d: calc_var_mensual('PERMIT')(m, y, d), 'prev', 0.05),
-    ('Permisos de construcción', lambda m, y, d: calc_nivel_millones('PERMIT')(m, y, d), 'prev', 0.0005),
-    ('Ofertas de empleo JOLTS', calc_jolts, 'prev', 0.005),
-    ('Balanza comercial de EE. UU.', calc_balanza, 'prev', 0.05),
+    ('Inicios de viviendas, variación mensual', primero(viviendas_var('inicios'), calc_var_mensual('HOUST')), 'prev', 0.05),
+    ('Inicios de viviendas', primero(viviendas_nivel('inicios'), calc_nivel_millones('HOUST')), 'prev', 0.0005),
+    ('Permisos de construcción, variación mensual', primero(viviendas_var('permisos'), calc_var_mensual('PERMIT')), 'prev', 0.05),
+    ('Permisos de construcción', primero(viviendas_nivel('permisos'), calc_nivel_millones('PERMIT')), 'prev', 0.0005),
+    ('Ofertas de empleo JOLTS', primero(jolts_bls, calc_jolts), 'prev', 0.005),
+    ('Balanza comercial de EE. UU.', primero(balanza_census, calc_balanza), 'prev', 0.05),
     ('Estado mensual del presupuesto de EE. UU.', calc_presupuesto, 'prev', 0.5),
-    ('PIB de EE. UU.', calc_pib, 'ev', 0.05),
-    ('PIB del 3.er trimestre', calc_pib, 'ev', 0.05),
-    ('Índice de costes laborales (ECI)', calc_eci, 'ev', 0.05),
+    ('PIB de EE. UU.', primero(pib_bea, calc_pib), 'ev', 0.05),
+    ('PIB del 3.er trimestre', primero(pib_bea, calc_pib), 'ev', 0.05),
+    ('Índice de costes laborales (ECI)', primero(eci_bls, calc_eci), 'ev', 0.05),
     # EIA: necesitan el secreto EIA_KEY (si falta, se saltan sin error).
     ('Inventarios de crudo de la EIA', calc_crudo, 'ev', 0.05),
     ('Almacenamientos de gas natural de la EIA', calc_gas, 'ev', 0.5),
@@ -1063,14 +1238,14 @@ HANDLERS = [
     ('Mercado laboral del Reino Unido', calc_paro_uk, 'ev', 0.05),
     ('PIB del Reino Unido', calc_pib_uk, 'ev', 0.05),
     ('Ventas minoristas del Reino Unido', calc_minoristas_uk, 'ev', 0.05),
-    ('Empleo de Australia', calc_empleo_australia, 'ev', 0.5),
+    ('Empleo de Australia', primero(empleo_australia_web, calc_empleo_australia), 'ev', 0.5),
     # Fuentes oficiales gratuitas, 11-12-2026: INE (España), Eurostat, Statistics Canada, FRED, Banco de Canadá.
     ('IPC final de España', calc_ipc_final_espana, 'ev', 0.05),
     ('EPA, paro', calc_epa, 'ev', 0.05),
     ('Producción industrial de la zona euro', calc_ip_zona_euro, 'ev', 0.05),
     ('Ventas minoristas de Canadá', calc_minoristas_canada, 'ev', 0.05),
-    ('Pedidos de bienes duraderos de EE. UU.', calc_duraderos, True, 0.05),
-    ('Empire State', calc_fed_regional('GACDISA066MSFRBNY'), 'ev', 0.5),
+    ('Pedidos de bienes duraderos de EE. UU.', primero(duraderos_census, calc_duraderos), True, 0.05),
+    ('Empire State', primero(empire_nyfed, calc_fed_regional('GACDISA066MSFRBNY')), 'ev', 0.5),
     ('Fed de Filadelfia', calc_fed_regional('GACDFSA066MSFRBPHI'), 'ev', 0.5),
     ('Decisión de tipos del Banco de Canadá', calc_banco_canada, 'ev', 0.0),
     # Baker Hughes por OilPriceAPI (respaldo, llega ≈ 1 día tarde), 14-12-2026.
