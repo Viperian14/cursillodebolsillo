@@ -1,0 +1,12 @@
+name: Prueba bancos centrales
+on:
+  push:
+    branches: [prueba-bancos-centrales]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pypdf && cd scripts && python3 sonda_bc.py
