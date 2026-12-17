@@ -1,0 +1,28 @@
+name: Prueba fuentes rápidas 2
+on:
+  push:
+    branches: [prueba-fuentes-rapidas-2]
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow cryptography pypdf
+      - run: |
+          cd scripts && python3 -c "
+          import datetime as dt, actualizar_actuales as a
+          D=dt.date
+          print('crudo overview', a.crudo_overview(D(2026,12,16)))
+          print('crudo wpsr', a.rapido(a.crudo_wpsr, D(2026,12,16)) if hasattr(a,'rapido') else None)
+          try: print('crudo wpsr', a.crudo_wpsr(D(2026,12,16)))
+          except Exception as e: print('crudo wpsr ERROR', e)
+          print('crudo semana equivocada', a.crudo_overview(D(2026,12,23)))
+          print('gas', a.gas_wngsr(D(2026,12,10)))
+          print('minoristas', a.minoristas_census(11,2026))
+          print('minoristas mes equivocado', a.minoristas_census(10,2026))
+          print('ip', a.ip_fed(11,2026))
+          print('ip mes equivocado', a.ip_fed(10,2026))
+          print('calc_crudo', a.calc_crudo('x', D(2026,12,16)))
+          "
