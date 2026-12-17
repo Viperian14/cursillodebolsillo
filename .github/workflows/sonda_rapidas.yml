@@ -1,0 +1,12 @@
+name: Prueba fuentes rápidas
+on:
+  push:
+    branches: [prueba-fuentes-rapidas]
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/sonda_rapidas.py
