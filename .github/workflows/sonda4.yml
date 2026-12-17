@@ -23,7 +23,7 @@ jobs:
            ('Ofertas de empleo JOLTS, octubre',D(2026,12,8)),('Índice de costes laborales (ECI), 3.er trimestre',D(2026,10,30)),
            ('PIB del 3.er trimestre (2.ª estimación) y PCE de octubre',D(2026,11,25)),('Índice manufacturero Empire State (Nueva York), diciembre',D(2026,12,15)),
            ('Decisión de tipos de la Fed (reunión del 8–9 de diciembre)',D(2026,12,9)),('Empleo de Australia, noviembre',D(2026,12,17))]
-          act={(i['d'],i.get('match')):i['act'] for i in json.load(open('../actuales.json'))['items']}
+          act={(i['d'],i.get('match')):i.get('act') for i in json.load(open('../actuales.json'))['items']}
           for ev,d in casos:
             h=a.manejador(ev); key,fn,nm,tol=h; m=a.month_in(ev)
             if nm=='prev' and not m: m=12 if d.month==1 else d.month-1
