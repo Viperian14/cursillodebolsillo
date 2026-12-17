@@ -1,0 +1,14 @@
+name: Prueba fuentes rápidas 3
+on:
+  push:
+    branches: [prueba-fuentes-rapidas-3]
+permissions:
+  contents: read
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pypdf && python3 scripts/sonda3.py
+        env:
+          BLS_KEY: ${{ secrets.BLS_KEY }}
