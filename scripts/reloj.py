@@ -3,6 +3,7 @@
 
 Se queda en marcha dentro de GitHub Actions y, a su hora (de España, de lunes a viernes):
   - lanza «Datos reales del calendario» en modo franja (ventana=true) 1, 5 y 15 minutos después de cada HORA con
+    (en los de la EIA, también a los 30, 45, 60, 90, 120 y 180 min)
     datos del Calendario (los que salen a la misma hora se leen juntos en una sola lectura). Cuentan los datos que
     el bot de datos sabe rellenar y los que tienen aviso en Telegram;
   - lanza «Telegram · agenda del día» a las 08:58 (el script la manda a las 09:00 en punto);
@@ -41,6 +42,8 @@ TZ = ZoneInfo('Europe/Madrid')
 UTC = dt.timezone.utc
 REPO = 'Viperian14/cursillodebolsillo'
 LECTURAS_MIN = (1, 5, 15)
+# EIA (crudo y gas): si a los 15 min aún no está, se sigue leyendo hasta 3 horas después.
+LECTURAS_EIA = (1, 5, 15, 30, 45, 60, 90, 120, 180)
 # Algunas fuentes gratuitas tardan en tener la cifra (la API de la EIA, FRED, la ABS…): el 16/12 el crudo de las 16:30
 # no estaba en la API a las 16:45 y no hubo más lecturas hasta el barrido de las 22:05. Por eso, mientras algún dato
 # de esa hora siga sin valor real, el reloj sigue leyendo; en cuanto entra, deja de lanzar estas lecturas.
@@ -84,7 +87,7 @@ def plan(desde, hasta):
                 out.append((dt.datetime(dia.year, dia.month, dia.day, h, m, tzinfo=TZ).astimezone(UTC), 'actuales.yml',
                             {'ventana': 'true'}, 'Baker Hughes, lectura del %s %02d:%02d' % (cuando, h, m)))
     for t, evs in horas.items():
-        for m in LECTURAS_MIN:
+        for m in (LECTURAS_EIA if any('de la EIA' in x for x in evs) else LECTURAS_MIN):
             out.append((t + dt.timedelta(minutes=m), 'actuales.yml', {'ventana': 'true'},
                         'lectura +%d min de las %s (%s)' % (m, t.astimezone(TZ).strftime('%H:%M'), '; '.join(evs)[:120])))
         if t in pendiente:
