@@ -9,4 +9,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/sonda_rapidas.py
+      - run: pip install -q pypdf && python3 scripts/sonda_rapidas.py
