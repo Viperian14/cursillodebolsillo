@@ -241,5 +241,23 @@ def wpsr_frases():
 probar('wpsr_frases', wpsr_frases)
 
 
+def wpsr_rutas():
+    import sys as _s
+    _s.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+    import actualizar_actuales as aa
+    out = {}
+    for u in ('https://ir.eia.gov/wpsr/summary.txt', 'https://ir.eia.gov/wpsr/wpsr.csv', 'https://ir.eia.gov/wpsr/psw00.csv',
+              'https://ir.eia.gov/wpsr/psw01.2.csv', 'https://ir.eia.gov/wpsr/wpsr.json', 'https://ir.eia.gov/wpsr/table4.csv'):
+        try:
+            t = aa.texto_web(u)
+            out[u] = t[:1500]
+        except Exception as ex:
+            out[u] = 'ERROR ' + str(ex)[:100]
+    return out
+
+
+probar('wpsr_rutas', wpsr_rutas)
+
+
 json.dump(R, open('sonda_fuentes.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(json.dumps(R, ensure_ascii=False)[:3000])
