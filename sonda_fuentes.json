@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-17T08:52:36Z",
+ "hecho": "2026-12-17T08:56:22Z",
  "eurostat_pib": {
   "EA20": {
    "2026-Q1": 0.0,
@@ -228,6 +228,23 @@
   ]
  },
  "statcan": {
+  "41690914": [
+   [
+    "2026-09-01",
+    170.0,
+    "2026-11-16T08:30"
+   ],
+   [
+    "2026-10-01",
+    170.2,
+    "2026-12-14T08:30"
+   ],
+   [
+    "2026-11-01",
+    169.7,
+    "2026-12-14T08:30"
+   ]
+  ],
   "2062811": [
    [
     "2026-09-01",
@@ -260,23 +277,6 @@
     "2026-11-01",
     6.4,
     "2026-12-04T08:30"
-   ]
-  ],
-  "41690914": [
-   [
-    "2026-09-01",
-    170.0,
-    "2026-11-16T08:30"
-   ],
-   [
-    "2026-10-01",
-    170.2,
-    "2026-12-14T08:30"
-   ],
-   [
-    "2026-11-01",
-    169.7,
-    "2026-12-14T08:30"
    ]
   ],
   "41690973": [
@@ -1562,5 +1562,52 @@
  "wpsr_highlights": "ERROR: HTTP Error 403: Forbidden",
  "eia_al_momento": {
   "gas 2026-12-10": -23.0
+ },
+ "wpsr_frases": {
+  "frases": [
+   "Glossary FAQS See All Petroleum Reports Weekly Petroleum Status Report Data for week ending Release Date: Next Release Date: JSON JSON CSV CSV Associated Tables Previous Issues Select Week dropdown ar"
+  ],
+  "enlaces": [
+   "https://ir.eia.gov/wpsr/wpsr.csv",
+   "https://ir.eia.gov/wpsr/psw00.xlsx",
+   "https://ir.eia.gov/wpsr/psw00.csv",
+   "https://ir.eia.gov/wpsr/table0.pdf",
+   "https://ir.eia.gov/wpsr/wpsr.csv",
+   "https://ir.eia.gov/wpsr/wpsrsummary.pdf",
+   "/petroleum/supply/weekly/pdf/highlights.pdf",
+   "https://ir.eia.gov/wpsr/overview.pdf",
+   "https://ir.eia.gov/wpsr/summary.txt",
+   "/petroleum/supply/weekly/pdf/highlights.pdf",
+   "https://ir.eia.gov/wpsr/overview.pdf",
+   "/petroleum/supply/weekly/pdf/table1.pdf",
+   "https://ir.eia.gov/wpsr/psw01.2.csv",
+   "https://ir.eia.gov/wpsr/psw01.2.xlsx",
+   "/petroleum/supply/weekly/pdf/table2.pdf",
+   "https://ir.eia.gov/wpsr/psw02.2.csv",
+   "https://ir.eia.gov/wpsr/psw02.2.xlsx",
+   "/petroleum/supply/weekly/pdf/table2.pdf",
+   "https://ir.eia.gov/wpsr/table2.csv",
+   "https://ir.eia.gov/wpsr/psw02.xls",
+   "https://ir.eia.gov/wpsr/table3.csv",
+   "https://ir.eia.gov/wpsr/psw03.xls",
+   "/petroleum/supply/weekly/pdf/table3.pdf",
+   "https://ir.eia.gov/wpsr/table4.csv",
+   "https://ir.eia.gov/wpsr/psw04.xls",
+   "/petroleum/supply/weekly/pdf/table4.pdf",
+   "https://ir.eia.gov/wpsr/table4.csv",
+   "https://ir.eia.gov/wpsr/psw04.xls",
+   "/petroleum/supply/weekly/pdf/table4.pdf",
+   "https://ir.eia.gov/wpsr/table4.csv",
+   "https://ir.eia.gov/wpsr/psw04.xls",
+   "/petroleum/supply/weekly/pdf/table4.pdf",
+   "https://ir.eia.gov/wpsr/table4.csv",
+   "https://ir.eia.gov/wpsr/psw04.xls",
+   "/petroleum/supply/weekly/pdf/table4.pdf",
+   "https://ir.eia.gov/wpsr/table4.csv",
+   "https://ir.eia.gov/wpsr/psw04.xls",
+   "/petroleum/supply/weekly/pdf/table4.pdf",
+   "https://ir.eia.gov/wpsr/table4.csv",
+   "https://ir.eia.gov/wpsr/psw04.xls"
+  ]
  }
 }
