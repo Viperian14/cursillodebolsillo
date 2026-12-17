@@ -14,8 +14,7 @@ jobs:
           cd scripts && python3 -c "
           import re, datetime as dt, actualizar_actuales as a
           D=dt.date
-          for u in ['https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index_include.en.html','https://www.ecb.europa.eu/press/govcdec/mopo/2026/html/index.en.html','https://www.ecb.europa.eu/press/pr/date/2026/html/index_include.en.html','https://www.ecb.europa.eu/press/pr/date/2026/html/index.en.html']:
-            try:
-              h=a.http_bytes(u).decode('utf-8','replace'); print('## BCE', u[-45:], len(h), re.findall(r'ecb\\.mp\\d{6}~[0-9a-f]+\\.en\\.html', h)[:4])
-            except Exception as e: print('## BCE', u[-45:], e)
+          for d in (D(2026,10,29),D(2026,9,10),D(2026,12,17)): print('## BCE', d, a.bce_decision('x', d))
+          for d in (D(2026,10,30),D(2026,9,18),D(2026,12,18)): print('## BoJ', d, a.boj_decision('x', d))
+          for d in (D(2026,11,5),D(2026,12,17)): print('## BoE', d, a.boe_decision('x', d))
           " 2>&1
