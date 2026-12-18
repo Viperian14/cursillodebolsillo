@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:31:27Z",
+ "updated": "2026-12-18T13:45:06Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -612,6 +612,22 @@
    "act": "−1,0% m/m",
    "res": "up",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-17",
+   "co": "Micron",
+   "epsA": "39,93 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-18T13:45Z"
+  },
+  {
+   "d": "2026-12-17",
+   "co": "Nike",
+   "epsA": "0,37 $",
+   "res": "down",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-18T13:45Z"
   }
  ],
  "telegram": {
@@ -655,7 +671,9 @@
    "2026-12-17|Almacenamientos de gas natural de la EIA",
    "2026-12-18|Decisión de tipos del Banco de Japón",
    "2026-12-18|Ventas minoristas del Reino Unido, noviembre",
-   "2026-12-18|Ventas minoristas de Canadá, octubre"
+   "2026-12-18|Ventas minoristas de Canadá, octubre",
+   "2026-12-17|Micron",
+   "2026-12-17|Nike"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -693,7 +711,9 @@
    "2026-12-17|Almacenamientos de gas natural de la EIA": 54,
    "2026-12-18|Decisión de tipos del Banco de Japón": 55,
    "2026-12-18|Ventas minoristas del Reino Unido, noviembre": 56,
-   "2026-12-18|Ventas minoristas de Canadá, octubre": 59
+   "2026-12-18|Ventas minoristas de Canadá, octubre": 59,
+   "2026-12-17|Micron": 60,
+   "2026-12-17|Nike": 61
   }
  }
 }
