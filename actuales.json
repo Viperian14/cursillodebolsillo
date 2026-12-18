@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:01:14Z",
+ "updated": "2026-12-18T07:05:24Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -597,6 +597,14 @@
    "act": "+0,3% m/m",
    "res": "up",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-17",
+   "co": "Accenture",
+   "epsA": "4,06 $",
+   "res": "up",
+   "fuente": "Alpha Vantage",
+   "cuando": "2026-12-18T07:05Z"
   }
  ],
  "telegram": {
