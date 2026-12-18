@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:05:24Z",
+ "updated": "2026-12-18T13:31:27Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -605,6 +605,13 @@
    "res": "up",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-18T07:05Z"
+  },
+  {
+   "d": "2026-12-18",
+   "match": "Ventas minoristas de Canadá, octubre",
+   "act": "−1,0% m/m",
+   "res": "up",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -647,7 +654,8 @@
    "2026-12-17|Índice manufacturero de la Fed de Filadelfia, diciembre",
    "2026-12-17|Almacenamientos de gas natural de la EIA",
    "2026-12-18|Decisión de tipos del Banco de Japón",
-   "2026-12-18|Ventas minoristas del Reino Unido, noviembre"
+   "2026-12-18|Ventas minoristas del Reino Unido, noviembre",
+   "2026-12-18|Ventas minoristas de Canadá, octubre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -684,7 +692,8 @@
    "2026-12-17|Índice manufacturero de la Fed de Filadelfia, diciembre": 53,
    "2026-12-17|Almacenamientos de gas natural de la EIA": 54,
    "2026-12-18|Decisión de tipos del Banco de Japón": 55,
-   "2026-12-18|Ventas minoristas del Reino Unido, noviembre": 56
+   "2026-12-18|Ventas minoristas del Reino Unido, noviembre": 56,
+   "2026-12-18|Ventas minoristas de Canadá, octubre": 59
   }
  }
 }
