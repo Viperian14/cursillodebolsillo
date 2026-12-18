@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:45:21Z",
+ "updated": "2026-12-18T07:01:14Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -590,6 +590,13 @@
    "act": "Tipos 1,50%",
    "res": "",
    "dir": ""
+  },
+  {
+   "d": "2026-12-18",
+   "match": "Ventas minoristas del Reino Unido, noviembre",
+   "act": "+0,3% m/m",
+   "res": "up",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -631,7 +638,8 @@
    "2026-12-17|Peticiones iniciales de subsidio de desempleo (EE. UU.)",
    "2026-12-17|Índice manufacturero de la Fed de Filadelfia, diciembre",
    "2026-12-17|Almacenamientos de gas natural de la EIA",
-   "2026-12-18|Decisión de tipos del Banco de Japón"
+   "2026-12-18|Decisión de tipos del Banco de Japón",
+   "2026-12-18|Ventas minoristas del Reino Unido, noviembre"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -667,7 +675,8 @@
    "2026-12-17|Peticiones iniciales de subsidio de desempleo (EE. UU.)": 52,
    "2026-12-17|Índice manufacturero de la Fed de Filadelfia, diciembre": 53,
    "2026-12-17|Almacenamientos de gas natural de la EIA": 54,
-   "2026-12-18|Decisión de tipos del Banco de Japón": 55
+   "2026-12-18|Decisión de tipos del Banco de Japón": 55,
+   "2026-12-18|Ventas minoristas del Reino Unido, noviembre": 56
   }
  }
 }
