@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:45:06Z",
+ "updated": "2026-12-19T16:30:22Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -628,6 +628,13 @@
    "res": "down",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-18T13:45Z"
+  },
+  {
+   "d": "2026-12-18",
+   "match": "Recuento de plataformas de Baker Hughes (EE. UU.)",
+   "act": "Total 612",
+   "res": "",
+   "dir": ""
   }
  ],
  "telegram": {
@@ -673,7 +680,8 @@
    "2026-12-18|Ventas minoristas del Reino Unido, noviembre",
    "2026-12-18|Ventas minoristas de Canadá, octubre",
    "2026-12-17|Micron",
-   "2026-12-17|Nike"
+   "2026-12-17|Nike",
+   "2026-12-18|Recuento de plataformas de Baker Hughes (EE. UU.)"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -713,7 +721,8 @@
    "2026-12-18|Ventas minoristas del Reino Unido, noviembre": 56,
    "2026-12-18|Ventas minoristas de Canadá, octubre": 59,
    "2026-12-17|Micron": 60,
-   "2026-12-17|Nike": 61
+   "2026-12-17|Nike": 61,
+   "2026-12-18|Recuento de plataformas de Baker Hughes (EE. UU.)": 62
   }
  }
 }
