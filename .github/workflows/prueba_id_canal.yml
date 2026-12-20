@@ -1,0 +1,27 @@
+name: Prueba id del canal
+on:
+  push:
+    branches: [prueba-id-canal]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          TG: ${{ secrets.TELEGRAM_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.parse
+          t = os.environ['TG']
+          for cid in ('-1005765676640', '-5765676640'):
+              u = 'https://api.telegram.org/bot%s/getChat?chat_id=%s' % (t, cid)
+              try:
+                  j = json.load(urllib.request.urlopen(u, timeout=30))['result']
+                  print('## OK', cid, j.get('type'), '|', j.get('title'), '|', j.get('username'))
+                  u2 = 'https://api.telegram.org/bot%s/getChatMember?chat_id=%s&user_id=%s' % (t, cid, t.split(':')[0])
+                  m = json.load(urllib.request.urlopen(u2, timeout=30))['result']
+                  print('## bot', m.get('status'), 'publicar:', m.get('can_post_messages'))
+              except Exception as e:
+                  print('## NO', cid, getattr(e, 'read', lambda: b'')().decode()[:150] if hasattr(e, 'read') else e)
+          PY
