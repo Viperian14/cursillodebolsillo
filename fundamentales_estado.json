@@ -1,38 +1,38 @@
 {
- "ultima_ejecucion": "2026-12-20T11:06:06+00:00",
+ "ultima_ejecucion": "2026-12-21T13:30:49+00:00",
  "parcial": false,
  "empresas_con_datos": 1371,
  "actualizadas_en_esta_ejecucion": 196,
  "errores": [],
  "n_errores": 0,
- "datos_insuficientes": 34,
- "minutos": 4.6,
+ "datos_insuficientes": 35,
+ "minutos": 5.2,
  "muestra_diagnostico": {
-  "0001.HK": {
+  "6273.T": {
    "sector_yahoo": "Industrials",
-   "per": 6.33232,
-   "eps": 9.87,
-   "roe": 7.29,
-   "deuda": 0.447,
-   "dividendo": 3.756,
-   "dividendo_yahoo": 3.83,
+   "per": 19.43254,
+   "eps": 3428.27,
+   "roe": 10.53,
+   "deuda": null,
+   "dividendo": 1.501,
+   "dividendo_yahoo": 1.53,
    "frecuencia": "semestral",
-   "trimestre": "2026-06-30",
-   "moneda_yahoo": "HKD",
-   "tendencia": "bajista"
+   "trimestre": "2026-09-30",
+   "moneda_yahoo": "JPY",
+   "tendencia": "lateral"
   },
-  "CL": {
-   "sector_yahoo": "Consumer Defensive",
-   "per": 36.615383,
-   "eps": 2.6,
-   "roe": 231.74,
-   "deuda": 12.056,
-   "dividendo": 2.216,
-   "dividendo_yahoo": 2.25,
+  "SRE": {
+   "sector_yahoo": "Utilities",
+   "per": 16.846651,
+   "eps": 4.63,
+   "roe": 8.73,
+   "deuda": 0.848,
+   "dividendo": 3.374,
+   "dividendo_yahoo": 3.34,
    "frecuencia": "trimestral",
    "trimestre": "2026-09-30",
    "moneda_yahoo": "USD",
-   "tendencia": "lateral"
+   "tendencia": "bajista"
   }
  }
 }
