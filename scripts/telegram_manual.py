@@ -4,15 +4,16 @@
   enviar: manda TEXTO (HTML de Telegram: <b>, <i>, <pre>, <a href>) al destino y, si FIJAR=true, lo fija.
   borrar: borra el mensaje MENSAJE del destino.
   fijar / desfijar: fija o desfija el mensaje MENSAJE.
-Destino: «canal» (CdB NEWS, secreto TELEGRAM_CHAT_ID) o «grupo» (CURSILLO DE BOLSILLO).
+Destino: «canal» (CdB NEWS, secreto TELEGRAM_CHAT_ID) «grupo» (CURSILLO DE BOLSILLO) o «senales» (Señales CdB).
 Imprime la respuesta de Telegram (con el número de mensaje) para poder borrarlo o fijarlo después.
 """
 import json, os, sys, urllib.parse, urllib.request
 
 GRUPO = '-1005719551020'
+SENALES = '-1005765676640'
 TOKEN = os.environ['TELEGRAM_TOKEN'].strip()
 DEST = os.environ.get('DESTINO', 'canal')
-CHAT = GRUPO if DEST == 'grupo' else os.environ['TELEGRAM_CHAT_ID'].strip()
+CHAT = GRUPO if DEST == 'grupo' else SENALES if DEST == 'senales' else os.environ['TELEGRAM_CHAT_ID'].strip()
 
 
 def api(metodo, datos):
