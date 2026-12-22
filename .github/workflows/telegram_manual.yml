@@ -14,7 +14,7 @@ on:
       destino:
         description: 'Dónde'
         type: choice
-        options: [canal, grupo]
+        options: [canal, grupo, senales]
         default: canal
       texto:
         description: 'Texto del mensaje (para enviar)'
