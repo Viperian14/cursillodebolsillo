@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:31:31Z",
+ "updated": "2026-12-23T15:31:23Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -692,6 +692,13 @@
    "act": "−1,6% m/m\nSin transporte −0,2% m/m",
    "res": "down",
    "dir": "alto"
+  },
+  {
+   "d": "2026-12-23",
+   "match": "Inventarios de crudo de la EIA",
+   "act": "+0,8 M barriles",
+   "res": "down",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -745,7 +752,8 @@
    "2026-12-23|PIB de España, 3.er trimestre (final)",
    "2026-12-23|PIB mensual de Canadá, octubre",
    "2026-12-23|PIB de EE. UU., 3.er trimestre (final), y PCE de noviembre",
-   "2026-12-23|Pedidos de bienes duraderos de EE. UU., noviembre"
+   "2026-12-23|Pedidos de bienes duraderos de EE. UU., noviembre",
+   "2026-12-23|Inventarios de crudo de la EIA"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -793,7 +801,8 @@
    "2026-12-23|PIB de España, 3.er trimestre (final)": 70,
    "2026-12-23|PIB mensual de Canadá, octubre": 72,
    "2026-12-23|PIB de EE. UU., 3.er trimestre (final), y PCE de noviembre": 73,
-   "2026-12-23|Pedidos de bienes duraderos de EE. UU., noviembre": 74
+   "2026-12-23|Pedidos de bienes duraderos de EE. UU., noviembre": 74,
+   "2026-12-23|Inventarios de crudo de la EIA": 75
   }
  }
 }
