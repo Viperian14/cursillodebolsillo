@@ -1,38 +1,38 @@
 {
- "ultima_ejecucion": "2026-12-22T12:59:16+00:00",
+ "ultima_ejecucion": "2026-12-23T12:40:38+00:00",
  "parcial": false,
  "empresas_con_datos": 1371,
  "actualizadas_en_esta_ejecucion": 196,
  "errores": [],
  "n_errores": 0,
- "datos_insuficientes": 35,
- "minutos": 4.6,
+ "datos_insuficientes": 36,
+ "minutos": 5.3,
  "muestra_diagnostico": {
-  "1810.HK": {
-   "sector_yahoo": "Technology",
-   "per": 17.985292,
-   "eps": 1.36,
-   "roe": 9.15,
-   "deuda": 0.167,
-   "dividendo": null,
-   "dividendo_yahoo": 0.0,
-   "frecuencia": "no paga",
+  "8306.T": {
+   "sector_yahoo": "Financial Services",
+   "per": 12.420069,
+   "eps": 243.96,
+   "roe": 9.55,
+   "deuda": null,
+   "dividendo": 3.267,
+   "dividendo_yahoo": 3.42,
+   "frecuencia": "semestral",
    "trimestre": "2026-09-30",
-   "moneda_yahoo": "HKD",
-   "tendencia": "bajista"
+   "moneda_yahoo": "JPY",
+   "tendencia": "lateral"
   },
-  "FANG": {
-   "sector_yahoo": "Energy",
-   "per": 23.032303,
-   "eps": 7.43,
-   "roe": 4.86,
-   "deuda": 0.293,
-   "dividendo": 2.589,
-   "dividendo_yahoo": 2.84,
+  "ZBH": {
+   "sector_yahoo": "Healthcare",
+   "per": 26.660667,
+   "eps": 3.89,
+   "roe": 6.03,
+   "deuda": 0.602,
+   "dividendo": 0.933,
+   "dividendo_yahoo": 0.92,
    "frecuencia": "trimestral",
    "trimestre": "2026-09-30",
    "moneda_yahoo": "USD",
-   "tendencia": "bajista"
+   "tendencia": "alcista"
   }
  }
 }
