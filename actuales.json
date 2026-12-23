@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:31:23Z",
+ "updated": "2026-12-23T17:00:26Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -699,6 +699,13 @@
    "act": "+0,8 M barriles",
    "res": "down",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-23",
+   "match": "Almacenamientos de gas natural de la EIA",
+   "act": "−101 Bcf",
+   "res": "up",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -753,7 +760,8 @@
    "2026-12-23|PIB mensual de Canadá, octubre",
    "2026-12-23|PIB de EE. UU., 3.er trimestre (final), y PCE de noviembre",
    "2026-12-23|Pedidos de bienes duraderos de EE. UU., noviembre",
-   "2026-12-23|Inventarios de crudo de la EIA"
+   "2026-12-23|Inventarios de crudo de la EIA",
+   "2026-12-23|Almacenamientos de gas natural de la EIA"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -802,7 +810,8 @@
    "2026-12-23|PIB mensual de Canadá, octubre": 72,
    "2026-12-23|PIB de EE. UU., 3.er trimestre (final), y PCE de noviembre": 73,
    "2026-12-23|Pedidos de bienes duraderos de EE. UU., noviembre": 74,
-   "2026-12-23|Inventarios de crudo de la EIA": 75
+   "2026-12-23|Inventarios de crudo de la EIA": 75,
+   "2026-12-23|Almacenamientos de gas natural de la EIA": 76
   }
  }
 }
