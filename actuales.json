@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:05:25Z",
+ "updated": "2026-12-23T08:24:29Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -643,6 +643,34 @@
    "res": "down",
    "fuente": "Alpha Vantage",
    "cuando": "2026-12-21T07:05Z"
+  },
+  {
+   "d": "2026-12-21",
+   "match": "Subasta de letras del Tesoro a 3 meses",
+   "act": "4,345%",
+   "res": "",
+   "dir": "bajo"
+  },
+  {
+   "d": "2026-12-21",
+   "match": "Subasta de letras del Tesoro a 6 meses",
+   "act": "4,5%",
+   "res": "",
+   "dir": "bajo"
+  },
+  {
+   "d": "2026-12-22",
+   "match": "PIB del Reino Unido, 3.er trimestre (final)",
+   "act": "+0,6% t/t",
+   "res": "down",
+   "dir": "alto"
+  },
+  {
+   "d": "2026-12-23",
+   "match": "PIB de España, 3.er trimestre (final)",
+   "act": "0,6% t/t · 2,7% a/a",
+   "res": "",
+   "dir": "alto"
   }
  ],
  "telegram": {
@@ -689,7 +717,11 @@
    "2026-12-18|Ventas minoristas de Canadá, octubre",
    "2026-12-17|Micron",
    "2026-12-17|Nike",
-   "2026-12-18|Recuento de plataformas de Baker Hughes (EE. UU.)"
+   "2026-12-18|Recuento de plataformas de Baker Hughes (EE. UU.)",
+   "2026-12-21|Subasta de letras del Tesoro a 3 meses",
+   "2026-12-21|Subasta de letras del Tesoro a 6 meses",
+   "2026-12-22|PIB del Reino Unido, 3.er trimestre (final)",
+   "2026-12-23|PIB de España, 3.er trimestre (final)"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -730,7 +762,11 @@
    "2026-12-18|Ventas minoristas de Canadá, octubre": 59,
    "2026-12-17|Micron": 60,
    "2026-12-17|Nike": 61,
-   "2026-12-18|Recuento de plataformas de Baker Hughes (EE. UU.)": 62
+   "2026-12-18|Recuento de plataformas de Baker Hughes (EE. UU.)": 62,
+   "2026-12-21|Subasta de letras del Tesoro a 3 meses": 67,
+   "2026-12-21|Subasta de letras del Tesoro a 6 meses": 68,
+   "2026-12-22|PIB del Reino Unido, 3.er trimestre (final)": 69,
+   "2026-12-23|PIB de España, 3.er trimestre (final)": 70
   }
  }
 }
