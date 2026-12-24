@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:00:26Z",
+ "updated": "2026-12-24T13:35:19Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -706,6 +706,13 @@
    "act": "−101 Bcf",
    "res": "up",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-24",
+   "match": "Peticiones iniciales de subsidio de desempleo (EE. UU.)",
+   "act": "181 mil",
+   "res": "up",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -761,7 +768,8 @@
    "2026-12-23|PIB de EE. UU., 3.er trimestre (final), y PCE de noviembre",
    "2026-12-23|Pedidos de bienes duraderos de EE. UU., noviembre",
    "2026-12-23|Inventarios de crudo de la EIA",
-   "2026-12-23|Almacenamientos de gas natural de la EIA"
+   "2026-12-23|Almacenamientos de gas natural de la EIA",
+   "2026-12-24|Peticiones iniciales de subsidio de desempleo (EE. UU.)"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -811,7 +819,8 @@
    "2026-12-23|PIB de EE. UU., 3.er trimestre (final), y PCE de noviembre": 73,
    "2026-12-23|Pedidos de bienes duraderos de EE. UU., noviembre": 74,
    "2026-12-23|Inventarios de crudo de la EIA": 75,
-   "2026-12-23|Almacenamientos de gas natural de la EIA": 76
+   "2026-12-23|Almacenamientos de gas natural de la EIA": 76,
+   "2026-12-24|Peticiones iniciales de subsidio de desempleo (EE. UU.)": 79
   }
  }
 }
