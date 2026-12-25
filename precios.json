@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T20:27:21+00:00",
+ "actualizado": "2026-12-25T21:49:31+00:00",
  "fx": {
   "fecha": "2026-12-25",
   "usd_por": {
@@ -13022,7 +13022,7 @@
    "moneda_lista": "GBp",
    "apertura": 970.0,
    "cierre": 968.4,
-   "cierre_anterior": 968.0,
+   "cierre_anterior": 950.4,
    "fecha": "2026-12-24",
    "precio_usd": 12.3874,
    "precio_eur": 11.56
@@ -13590,12 +13590,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1127.0,
-   "cierre": 1134.5,
-   "cierre_anterior": 1122.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 7.0117,
-   "precio_eur": 6.5434
+   "apertura": 1140.0,
+   "cierre": 1151.0,
+   "cierre_anterior": 1134.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 7.1137,
+   "precio_eur": 6.6385
   },
   {
    "indice": "Nikkei 225",
@@ -13609,12 +13609,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3360.0,
-   "cierre": 3380.0,
-   "cierre_anterior": 3382.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 20.89,
-   "precio_eur": 19.4945
+   "apertura": 3403.0,
+   "cierre": 3386.0,
+   "cierre_anterior": 3380.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 20.9271,
+   "precio_eur": 19.5291
   },
   {
    "indice": "Nikkei 225",
@@ -13628,12 +13628,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5748.0,
-   "cierre": 5820.0,
-   "cierre_anterior": 5748.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 35.9703,
-   "precio_eur": 33.5675
+   "apertura": 5844.0,
+   "cierre": 5838.0,
+   "cierre_anterior": 5820.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 36.0816,
+   "precio_eur": 33.6713
   },
   {
    "indice": "Nikkei 225",
@@ -13648,11 +13648,11 @@
    ],
    "moneda_lista": "JPY",
    "apertura": 12700.0,
-   "cierre": 12590.0,
-   "cierre_anterior": 12575.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 77.8121,
-   "precio_eur": 72.6143
+   "cierre": 12540.0,
+   "cierre_anterior": 12590.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 77.5031,
+   "precio_eur": 72.3259
   },
   {
    "indice": "Nikkei 225",
@@ -13666,12 +13666,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3607.0,
-   "cierre": 3580.0,
-   "cierre_anterior": 3599.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 22.1261,
-   "precio_eur": 20.6481
+   "apertura": 3615.0,
+   "cierre": 3601.0,
+   "cierre_anterior": 3580.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 22.2559,
+   "precio_eur": 20.7692
   },
   {
    "indice": "Nikkei 225",
@@ -13685,12 +13685,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2385.0,
-   "cierre": 2386.5,
-   "cierre_anterior": 2380.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.7497,
-   "precio_eur": 13.7644
+   "apertura": 2416.5,
+   "cierre": 2393.5,
+   "cierre_anterior": 2386.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.793,
+   "precio_eur": 13.8048
   },
   {
    "indice": "Nikkei 225",
@@ -13704,12 +13704,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2575.0,
-   "cierre": 2586.5,
-   "cierre_anterior": 2571.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 15.9858,
-   "precio_eur": 14.9179
+   "apertura": 2599.5,
+   "cierre": 2593.5,
+   "cierre_anterior": 2586.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 16.029,
+   "precio_eur": 14.9583
   },
   {
    "indice": "Nikkei 225",
@@ -13723,12 +13723,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5104.0,
-   "cierre": 5068.0,
+   "apertura": 5100.0,
+   "cierre": 5030.0,
    "cierre_anterior": 5068.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 31.3226,
-   "precio_eur": 29.2303
+   "fecha": "2026-12-25",
+   "precio_usd": 31.0878,
+   "precio_eur": 29.0111
   },
   {
    "indice": "Nikkei 225",
@@ -13742,12 +13742,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2344.5,
-   "cierre": 2349.0,
-   "cierre_anterior": 2344.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.5179,
-   "precio_eur": 13.5481
+   "apertura": 2376.0,
+   "cierre": 2354.0,
+   "cierre_anterior": 2349.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.5488,
+   "precio_eur": 13.577
   },
   {
    "indice": "Nikkei 225",
@@ -13761,12 +13761,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3251.0,
-   "cierre": 3251.0,
-   "cierre_anterior": 3235.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 20.0927,
-   "precio_eur": 18.7505
+   "apertura": 3292.0,
+   "cierre": 3268.0,
+   "cierre_anterior": 3251.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 20.1978,
+   "precio_eur": 18.8486
   },
   {
    "indice": "Nikkei 225",
@@ -13780,12 +13780,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2340.0,
-   "cierre": 2336.5,
-   "cierre_anterior": 2322.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.4407,
-   "precio_eur": 13.476
+   "apertura": 2337.0,
+   "cierre": 2308.5,
+   "cierre_anterior": 2336.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.2676,
+   "precio_eur": 13.3145
   },
   {
    "indice": "Nikkei 225",
@@ -13799,12 +13799,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2350.0,
-   "cierre": 2356.0,
-   "cierre_anterior": 2361.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.5612,
-   "precio_eur": 13.5885
+   "apertura": 2355.0,
+   "cierre": 2361.0,
+   "cierre_anterior": 2356.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.5921,
+   "precio_eur": 13.6173
   },
   {
    "indice": "Nikkei 225",
@@ -13818,12 +13818,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4765.0,
-   "cierre": 4757.0,
-   "cierre_anterior": 4772.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 29.4005,
-   "precio_eur": 27.4365
+   "apertura": 4771.0,
+   "cierre": 4785.0,
+   "cierre_anterior": 4757.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 29.5735,
+   "precio_eur": 27.598
   },
   {
    "indice": "Nikkei 225",
@@ -13837,12 +13837,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2033.0,
-   "cierre": 2061.5,
-   "cierre_anterior": 2040.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.741,
-   "precio_eur": 11.8899
+   "apertura": 2068.0,
+   "cierre": 2063.0,
+   "cierre_anterior": 2061.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.7503,
+   "precio_eur": 11.8986
   },
   {
    "indice": "Nikkei 225",
@@ -13856,12 +13856,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1650.0,
-   "cierre": 1672.5,
-   "cierre_anterior": 1650.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.3368,
-   "precio_eur": 9.6463
+   "apertura": 1672.5,
+   "cierre": 1647.5,
+   "cierre_anterior": 1672.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.1823,
+   "precio_eur": 9.5021
   },
   {
    "indice": "Nikkei 225",
@@ -13875,12 +13875,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2589.0,
-   "cierre": 2610.0,
-   "cierre_anterior": 2585.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 16.131,
-   "precio_eur": 15.0535
+   "apertura": 2620.0,
+   "cierre": 2602.0,
+   "cierre_anterior": 2610.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 16.0816,
+   "precio_eur": 15.0073
   },
   {
    "indice": "Nikkei 225",
@@ -13894,12 +13894,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2090.0,
-   "cierre": 2091.5,
-   "cierre_anterior": 2085.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.9265,
-   "precio_eur": 12.063
+   "apertura": 2114.0,
+   "cierre": 2089.0,
+   "cierre_anterior": 2091.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.911,
+   "precio_eur": 12.0485
   },
   {
    "indice": "Nikkei 225",
@@ -13913,12 +13913,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1771.5,
-   "cierre": 1777.0,
-   "cierre_anterior": 1772.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.9827,
-   "precio_eur": 10.2491
+   "apertura": 1785.0,
+   "cierre": 1780.0,
+   "cierre_anterior": 1777.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.0012,
+   "precio_eur": 10.2664
   },
   {
    "indice": "Nikkei 225",
@@ -13932,12 +13932,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2985.0,
-   "cierre": 2973.5,
-   "cierre_anterior": 2985.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.3776,
-   "precio_eur": 17.15
+   "apertura": 2998.0,
+   "cierre": 2978.0,
+   "cierre_anterior": 2973.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 18.4054,
+   "precio_eur": 17.176
   },
   {
    "indice": "Nikkei 225",
@@ -13951,12 +13951,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5090.0,
-   "cierre": 5135.0,
-   "cierre_anterior": 5053.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 31.7367,
-   "precio_eur": 29.6167
+   "apertura": 5197.0,
+   "cierre": 5286.0,
+   "cierre_anterior": 5135.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 32.67,
+   "precio_eur": 30.4876
   },
   {
    "indice": "Nikkei 225",
@@ -13970,12 +13970,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1787.0,
-   "cierre": 1794.5,
-   "cierre_anterior": 1787.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 11.0909,
-   "precio_eur": 10.35
+   "apertura": 1812.0,
+   "cierre": 1794.0,
+   "cierre_anterior": 1794.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.0878,
+   "precio_eur": 10.3471
   },
   {
    "indice": "Nikkei 225",
@@ -13989,12 +13989,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4275.0,
-   "cierre": 4249.0,
-   "cierre_anterior": 4260.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 26.2608,
-   "precio_eur": 24.5066
+   "apertura": 4262.0,
+   "cierre": 4202.0,
+   "cierre_anterior": 4249.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 25.9703,
+   "precio_eur": 24.2355
   },
   {
    "indice": "Nikkei 225",
@@ -14008,12 +14008,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2264.0,
-   "cierre": 2285.0,
-   "cierre_anterior": 2264.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.1224,
-   "precio_eur": 13.179
+   "apertura": 2308.0,
+   "cierre": 2304.5,
+   "cierre_anterior": 2285.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.2429,
+   "precio_eur": 13.2915
   },
   {
    "indice": "Nikkei 225",
@@ -14027,12 +14027,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6053.0,
-   "cierre": 6051.0,
-   "cierre_anterior": 5985.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 37.398,
-   "precio_eur": 34.8998
+   "apertura": 6150.0,
+   "cierre": 6143.0,
+   "cierre_anterior": 6051.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 37.9666,
+   "precio_eur": 35.4305
   },
   {
    "indice": "Nikkei 225",
@@ -14046,12 +14046,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2907.5,
-   "cierre": 2896.0,
-   "cierre_anterior": 2930.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 17.8986,
-   "precio_eur": 16.703
+   "apertura": 2885.0,
+   "cierre": 2878.5,
+   "cierre_anterior": 2896.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 17.7905,
+   "precio_eur": 16.6021
   },
   {
    "indice": "Nikkei 225",
@@ -14065,12 +14065,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1129.0,
-   "cierre": 1136.0,
-   "cierre_anterior": 1130.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 7.021,
-   "precio_eur": 6.552
+   "apertura": 1133.0,
+   "cierre": 1129.0,
+   "cierre_anterior": 1136.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 6.9778,
+   "precio_eur": 6.5116
   },
   {
    "indice": "Nikkei 225",
@@ -14084,12 +14084,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1638.0,
-   "cierre": 1635.5,
-   "cierre_anterior": 1644.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.1082,
-   "precio_eur": 9.4329
+   "apertura": 1632.0,
+   "cierre": 1624.5,
+   "cierre_anterior": 1635.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.0402,
+   "precio_eur": 9.3695
   },
   {
    "indice": "Nikkei 225",
@@ -14103,12 +14103,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1233.5,
-   "cierre": 1235.0,
-   "cierre_anterior": 1226.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 7.6329,
-   "precio_eur": 7.123
+   "apertura": 1247.0,
+   "cierre": 1240.0,
+   "cierre_anterior": 1235.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 7.6638,
+   "precio_eur": 7.1518
   },
   {
    "indice": "Nikkei 225",
@@ -14122,12 +14122,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2229.0,
-   "cierre": 2260.0,
-   "cierre_anterior": 2240.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 13.9679,
-   "precio_eur": 13.0348
+   "apertura": 2279.0,
+   "cierre": 2265.0,
+   "cierre_anterior": 2260.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 13.9988,
+   "precio_eur": 13.0636
   },
   {
    "indice": "Nikkei 225",
@@ -14141,12 +14141,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1748.5,
-   "cierre": 1763.5,
-   "cierre_anterior": 1748.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.8993,
-   "precio_eur": 10.1712
+   "apertura": 1764.5,
+   "cierre": 1745.0,
+   "cierre_anterior": 1763.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.7849,
+   "precio_eur": 10.0645
   },
   {
    "indice": "Nikkei 225",
@@ -14160,12 +14160,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1451.0,
-   "cierre": 1447.0,
-   "cierre_anterior": 1456.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 8.9431,
-   "precio_eur": 8.3457
+   "apertura": 1463.0,
+   "cierre": 1451.5,
+   "cierre_anterior": 1447.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 8.971,
+   "precio_eur": 8.3717
   },
   {
    "indice": "Nikkei 225",
@@ -14179,12 +14179,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1774.5,
-   "cierre": 1794.0,
-   "cierre_anterior": 1768.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 11.0878,
-   "precio_eur": 10.3471
+   "apertura": 1801.5,
+   "cierre": 1792.5,
+   "cierre_anterior": 1794.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.0785,
+   "precio_eur": 10.3384
   },
   {
    "indice": "Nikkei 225",
@@ -14198,12 +14198,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1608.0,
-   "cierre": 1619.0,
-   "cierre_anterior": 1602.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.0062,
-   "precio_eur": 9.3378
+   "apertura": 1627.5,
+   "cierre": 1621.5,
+   "cierre_anterior": 1619.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.0216,
+   "precio_eur": 9.3522
   },
   {
    "indice": "Nikkei 225",
@@ -14217,12 +14217,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2349.0,
-   "cierre": 2353.0,
-   "cierre_anterior": 2299.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.5426,
-   "precio_eur": 13.5712
+   "apertura": 2330.0,
+   "cierre": 2320.5,
+   "cierre_anterior": 2353.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.3418,
+   "precio_eur": 13.3838
   },
   {
    "indice": "Nikkei 225",
@@ -14236,12 +14236,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3416.0,
-   "cierre": 3415.0,
-   "cierre_anterior": 3417.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 21.1063,
-   "precio_eur": 19.6964
+   "apertura": 3420.0,
+   "cierre": 3439.0,
+   "cierre_anterior": 3415.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 21.2546,
+   "precio_eur": 19.8348
   },
   {
    "indice": "Nikkei 225",
@@ -14255,12 +14255,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1249.0,
-   "cierre": 1301.0,
-   "cierre_anterior": 1252.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 8.0408,
-   "precio_eur": 7.5037
+   "apertura": 1313.5,
+   "cierre": 1342.0,
+   "cierre_anterior": 1301.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 8.2942,
+   "precio_eur": 7.7401
   },
   {
    "indice": "Nikkei 225",
@@ -14274,12 +14274,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 861.5,
-   "cierre": 861.5,
-   "cierre_anterior": 853.9,
-   "fecha": "2026-12-24",
-   "precio_usd": 5.3245,
-   "precio_eur": 4.9688
+   "apertura": 863.7,
+   "cierre": 864.4,
+   "cierre_anterior": 861.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 5.3424,
+   "precio_eur": 4.9855
   },
   {
    "indice": "Nikkei 225",
@@ -14293,12 +14293,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 14700.0,
-   "cierre": 14630.0,
-   "cierre_anterior": 14400.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 90.4203,
-   "precio_eur": 84.3802
+   "apertura": 14350.0,
+   "cierre": 14180.0,
+   "cierre_anterior": 14630.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 87.6391,
+   "precio_eur": 81.7848
   },
   {
    "indice": "Nikkei 225",
@@ -14312,12 +14312,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 480.0,
-   "cierre": 481.6,
-   "cierre_anterior": 474.8,
-   "fecha": "2026-12-24",
-   "precio_usd": 2.9765,
-   "precio_eur": 2.7777
+   "apertura": 482.5,
+   "cierre": 476.0,
+   "cierre_anterior": 481.6,
+   "fecha": "2026-12-25",
+   "precio_usd": 2.9419,
+   "precio_eur": 2.7454
   },
   {
    "indice": "Nikkei 225",
@@ -14331,12 +14331,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6496.0,
-   "cierre": 6505.0,
-   "cierre_anterior": 6456.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 40.204,
-   "precio_eur": 37.5183
+   "apertura": 6518.0,
+   "cierre": 6410.0,
+   "cierre_anterior": 6505.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 39.6168,
+   "precio_eur": 36.9704
   },
   {
    "indice": "Nikkei 225",
@@ -14350,12 +14350,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2550.0,
-   "cierre": 2555.5,
-   "cierre_anterior": 2538.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 15.7942,
-   "precio_eur": 14.7391
+   "apertura": 2569.0,
+   "cierre": 2556.0,
+   "cierre_anterior": 2555.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 15.7973,
+   "precio_eur": 14.742
   },
   {
    "indice": "Nikkei 225",
@@ -14369,12 +14369,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3829.0,
-   "cierre": 3873.0,
-   "cierre_anterior": 3780.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 23.937,
-   "precio_eur": 22.338
+   "apertura": 3905.0,
+   "cierre": 3918.0,
+   "cierre_anterior": 3873.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 24.2151,
+   "precio_eur": 22.5975
   },
   {
    "indice": "Nikkei 225",
@@ -14388,12 +14388,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3121.0,
-   "cierre": 3169.0,
-   "cierre_anterior": 3095.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 19.5859,
-   "precio_eur": 18.2776
+   "apertura": 3175.0,
+   "cierre": 3146.0,
+   "cierre_anterior": 3169.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 19.4438,
+   "precio_eur": 18.1449
   },
   {
    "indice": "Nikkei 225",
@@ -14407,12 +14407,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5728.0,
-   "cierre": 5624.0,
-   "cierre_anterior": 5533.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 34.759,
-   "precio_eur": 32.4371
+   "apertura": 5524.0,
+   "cierre": 5499.0,
+   "cierre_anterior": 5624.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 33.9864,
+   "precio_eur": 31.7161
   },
   {
    "indice": "Nikkei 225",
@@ -14426,12 +14426,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5515.0,
-   "cierre": 5512.0,
-   "cierre_anterior": 5513.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 34.0668,
-   "precio_eur": 31.7911
+   "apertura": 5497.0,
+   "cierre": 5483.0,
+   "cierre_anterior": 5512.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 33.8875,
+   "precio_eur": 31.6238
   },
   {
    "indice": "Nikkei 225",
@@ -14445,12 +14445,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2606.5,
-   "cierre": 2610.0,
-   "cierre_anterior": 2592.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 16.131,
-   "precio_eur": 15.0535
+   "apertura": 2632.0,
+   "cierre": 2603.0,
+   "cierre_anterior": 2610.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 16.0878,
+   "precio_eur": 15.0131
   },
   {
    "indice": "Nikkei 225",
@@ -14464,12 +14464,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1746.5,
-   "cierre": 1749.5,
-   "cierre_anterior": 1728.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.8127,
-   "precio_eur": 10.0904
+   "apertura": 1754.0,
+   "cierre": 1764.5,
+   "cierre_anterior": 1749.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.9054,
+   "precio_eur": 10.177
   },
   {
    "indice": "Nikkei 225",
@@ -14483,12 +14483,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1070.0,
-   "cierre": 1069.0,
-   "cierre_anterior": 1061.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 6.6069,
-   "precio_eur": 6.1656
+   "apertura": 1067.0,
+   "cierre": 1058.0,
+   "cierre_anterior": 1069.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 6.5389,
+   "precio_eur": 6.1021
   },
   {
    "indice": "Nikkei 225",
@@ -14502,12 +14502,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3462.0,
-   "cierre": 3478.0,
-   "cierre_anterior": 3446.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 21.4957,
-   "precio_eur": 20.0598
+   "apertura": 3483.0,
+   "cierre": 3471.0,
+   "cierre_anterior": 3478.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 21.4524,
+   "precio_eur": 20.0194
   },
   {
    "indice": "Nikkei 225",
@@ -14521,12 +14521,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7290.0,
-   "cierre": 7412.0,
-   "cierre_anterior": 7306.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 45.8096,
-   "precio_eur": 42.7496
+   "apertura": 7474.0,
+   "cierre": 7633.0,
+   "cierre_anterior": 7412.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 47.1755,
+   "precio_eur": 44.0242
   },
   {
    "indice": "Nikkei 225",
@@ -14540,12 +14540,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3446.0,
-   "cierre": 3474.0,
-   "cierre_anterior": 3466.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 21.471,
-   "precio_eur": 20.0367
+   "apertura": 3499.0,
+   "cierre": 3496.0,
+   "cierre_anterior": 3474.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 21.6069,
+   "precio_eur": 20.1636
   },
   {
    "indice": "Nikkei 225",
@@ -14559,12 +14559,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3885.0,
-   "cierre": 3969.0,
-   "cierre_anterior": 3900.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 24.5303,
-   "precio_eur": 22.8917
+   "apertura": 3969.0,
+   "cierre": 3915.0,
+   "cierre_anterior": 3969.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 24.1965,
+   "precio_eur": 22.5802
   },
   {
    "indice": "Nikkei 225",
@@ -14578,12 +14578,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4086.0,
-   "cierre": 4074.0,
-   "cierre_anterior": 4073.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 25.1792,
-   "precio_eur": 23.4973
+   "apertura": 4141.0,
+   "cierre": 4099.0,
+   "cierre_anterior": 4074.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 25.3337,
+   "precio_eur": 23.6415
   },
   {
    "indice": "Nikkei 225",
@@ -14597,12 +14597,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6975.0,
-   "cierre": 7018.0,
-   "cierre_anterior": 6920.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 43.3745,
-   "precio_eur": 40.4771
+   "apertura": 7048.0,
+   "cierre": 6962.0,
+   "cierre_anterior": 7018.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 43.0284,
+   "precio_eur": 40.1541
   },
   {
    "indice": "Nikkei 225",
@@ -14616,12 +14616,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2690.0,
-   "cierre": 2683.0,
-   "cierre_anterior": 2682.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 16.5822,
-   "precio_eur": 15.4745
+   "apertura": 2704.5,
+   "cierre": 2691.5,
+   "cierre_anterior": 2683.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 16.6347,
+   "precio_eur": 15.5235
   },
   {
    "indice": "Nikkei 225",
@@ -14635,12 +14635,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1855.0,
-   "cierre": 1841.0,
-   "cierre_anterior": 1836.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 11.3782,
-   "precio_eur": 10.6182
+   "apertura": 1843.0,
+   "cierre": 1824.0,
+   "cierre_anterior": 1841.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.2732,
+   "precio_eur": 10.5201
   },
   {
    "indice": "Nikkei 225",
@@ -14654,12 +14654,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3294.0,
-   "cierre": 3311.0,
-   "cierre_anterior": 3299.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 20.4635,
-   "precio_eur": 19.0966
+   "apertura": 3341.0,
+   "cierre": 3321.0,
+   "cierre_anterior": 3311.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 20.5253,
+   "precio_eur": 19.1542
   },
   {
    "indice": "Nikkei 225",
@@ -14673,10 +14673,10 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7300.0,
+   "apertura": 7341.0,
    "cierre": 7273.0,
-   "cierre_anterior": 7251.0,
-   "fecha": "2026-12-24",
+   "cierre_anterior": 7273.0,
+   "fecha": "2026-12-25",
    "precio_usd": 44.9506,
    "precio_eur": 41.9479
   },
@@ -14692,12 +14692,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5250.0,
-   "cierre": 5240.0,
-   "cierre_anterior": 5217.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 32.3857,
-   "precio_eur": 30.2223
+   "apertura": 5275.0,
+   "cierre": 5213.0,
+   "cierre_anterior": 5240.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 32.2188,
+   "precio_eur": 30.0666
   },
   {
    "indice": "Nikkei 225",
@@ -14711,12 +14711,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2739.5,
-   "cierre": 2738.5,
-   "cierre_anterior": 2712.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 16.9252,
-   "precio_eur": 15.7946
+   "apertura": 2766.5,
+   "cierre": 2777.5,
+   "cierre_anterior": 2738.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 17.1663,
+   "precio_eur": 16.0196
   },
   {
    "indice": "Nikkei 225",
@@ -14730,12 +14730,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3055.0,
-   "cierre": 3062.0,
-   "cierre_anterior": 3010.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.9246,
-   "precio_eur": 17.6604
+   "apertura": 3083.0,
+   "cierre": 3025.0,
+   "cierre_anterior": 3062.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 18.6959,
+   "precio_eur": 17.447
   },
   {
    "indice": "Nikkei 225",
@@ -14749,12 +14749,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 12390.0,
-   "cierre": 12250.0,
-   "cierre_anterior": 12390.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 75.7108,
-   "precio_eur": 70.6533
+   "apertura": 12330.0,
+   "cierre": 12280.0,
+   "cierre_anterior": 12250.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 75.8962,
+   "precio_eur": 70.8263
   },
   {
    "indice": "Nikkei 225",
@@ -14768,12 +14768,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3496.0,
-   "cierre": 3502.0,
-   "cierre_anterior": 3504.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 21.644,
-   "precio_eur": 20.1982
+   "apertura": 3530.0,
+   "cierre": 3505.0,
+   "cierre_anterior": 3502.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 21.6625,
+   "precio_eur": 20.2155
   },
   {
    "indice": "Nikkei 225",
@@ -14787,12 +14787,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 528.2,
-   "cierre": 533.1,
-   "cierre_anterior": 533.3,
-   "fecha": "2026-12-24",
-   "precio_usd": 3.2948,
-   "precio_eur": 3.0747
+   "apertura": 534.8,
+   "cierre": 533.7,
+   "cierre_anterior": 533.1,
+   "fecha": "2026-12-25",
+   "precio_usd": 3.2985,
+   "precio_eur": 3.0782
   },
   {
    "indice": "Nikkei 225",
@@ -14806,12 +14806,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 8045.0,
-   "cierre": 8188.0,
-   "cierre_anterior": 8018.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 50.6057,
-   "precio_eur": 47.2252
+   "apertura": 8212.0,
+   "cierre": 8309.0,
+   "cierre_anterior": 8188.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 51.3535,
+   "precio_eur": 47.9231
   },
   {
    "indice": "Nikkei 225",
@@ -14825,12 +14825,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1249.0,
-   "cierre": 1252.5,
-   "cierre_anterior": 1249.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 7.741,
-   "precio_eur": 7.2239
+   "apertura": 1259.0,
+   "cierre": 1250.0,
+   "cierre_anterior": 1252.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 7.7256,
+   "precio_eur": 7.2095
   },
   {
    "indice": "Nikkei 225",
@@ -14844,12 +14844,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 600.0,
-   "cierre": 613.8,
-   "cierre_anterior": 603.6,
-   "fecha": "2026-12-24",
-   "precio_usd": 3.7936,
-   "precio_eur": 3.5402
+   "apertura": 613.8,
+   "cierre": 606.4,
+   "cierre_anterior": 613.8,
+   "fecha": "2026-12-25",
+   "precio_usd": 3.7478,
+   "precio_eur": 3.4975
   },
   {
    "indice": "Nikkei 225",
@@ -14863,12 +14863,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4197.0,
-   "cierre": 4252.0,
-   "cierre_anterior": 4179.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 26.2794,
-   "precio_eur": 24.5239
+   "apertura": 4290.0,
+   "cierre": 4280.0,
+   "cierre_anterior": 4252.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 26.4524,
+   "precio_eur": 24.6854
   },
   {
    "indice": "Nikkei 225",
@@ -14882,12 +14882,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4133.0,
-   "cierre": 4064.0,
-   "cierre_anterior": 4063.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 25.1174,
-   "precio_eur": 23.4396
+   "apertura": 4100.0,
+   "cierre": 4062.0,
+   "cierre_anterior": 4064.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 25.1051,
+   "precio_eur": 23.4281
   },
   {
    "indice": "Nikkei 225",
@@ -14901,12 +14901,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1135.0,
-   "cierre": 1148.0,
-   "cierre_anterior": 1140.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 7.0952,
-   "precio_eur": 6.6212
+   "apertura": 1155.0,
+   "cierre": 1149.5,
+   "cierre_anterior": 1148.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 7.1045,
+   "precio_eur": 6.6299
   },
   {
    "indice": "Nikkei 225",
@@ -14920,12 +14920,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1217.0,
-   "cierre": 1220.0,
-   "cierre_anterior": 1222.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 7.5402,
-   "precio_eur": 7.0365
+   "apertura": 1228.0,
+   "cierre": 1221.0,
+   "cierre_anterior": 1220.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 7.5464,
+   "precio_eur": 7.0423
   },
   {
    "indice": "Nikkei 225",
@@ -14939,12 +14939,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7620.0,
-   "cierre": 7700.0,
-   "cierre_anterior": 7575.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 47.5896,
-   "precio_eur": 44.4106
+   "apertura": 7707.0,
+   "cierre": 7683.0,
+   "cierre_anterior": 7700.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 47.4846,
+   "precio_eur": 44.3126
   },
   {
    "indice": "Nikkei 225",
@@ -14958,12 +14958,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4377.0,
-   "cierre": 4395.0,
-   "cierre_anterior": 4352.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 27.1632,
-   "precio_eur": 25.3487
+   "apertura": 4418.0,
+   "cierre": 4408.0,
+   "cierre_anterior": 4395.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 27.2435,
+   "precio_eur": 25.4236
   },
   {
    "indice": "Nikkei 225",
@@ -14977,12 +14977,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5029.0,
-   "cierre": 5089.0,
-   "cierre_anterior": 5000.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 31.4524,
-   "precio_eur": 29.3514
+   "apertura": 5089.0,
+   "cierre": 5040.0,
+   "cierre_anterior": 5089.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 31.1496,
+   "precio_eur": 29.0688
   },
   {
    "indice": "Nikkei 225",
@@ -14996,12 +14996,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5150.0,
-   "cierre": 5159.0,
-   "cierre_anterior": 5073.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 31.885,
-   "precio_eur": 29.7551
+   "apertura": 5202.0,
+   "cierre": 5210.0,
+   "cierre_anterior": 5159.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 32.2002,
+   "precio_eur": 30.0493
   },
   {
    "indice": "Nikkei 225",
@@ -15015,12 +15015,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3970.0,
-   "cierre": 4006.0,
-   "cierre_anterior": 3946.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 24.759,
-   "precio_eur": 23.1051
+   "apertura": 4039.0,
+   "cierre": 3997.0,
+   "cierre_anterior": 4006.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 24.7033,
+   "precio_eur": 23.0532
   },
   {
    "indice": "Nikkei 225",
@@ -15034,12 +15034,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1588.0,
-   "cierre": 1596.5,
-   "cierre_anterior": 1569.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 9.8671,
-   "precio_eur": 9.208
+   "apertura": 1592.0,
+   "cierre": 1597.5,
+   "cierre_anterior": 1596.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 9.8733,
+   "precio_eur": 9.2138
   },
   {
    "indice": "Nikkei 225",
@@ -15053,12 +15053,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5246.0,
-   "cierre": 5210.0,
-   "cierre_anterior": 5177.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 32.2002,
-   "precio_eur": 30.0493
+   "apertura": 5218.0,
+   "cierre": 5144.0,
+   "cierre_anterior": 5210.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 31.7923,
+   "precio_eur": 29.6686
   },
   {
    "indice": "Nikkei 225",
@@ -15072,12 +15072,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4892.0,
-   "cierre": 4898.0,
-   "cierre_anterior": 4822.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 30.2719,
-   "precio_eur": 28.2498
+   "apertura": 4853.0,
+   "cierre": 4774.0,
+   "cierre_anterior": 4898.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 29.5056,
+   "precio_eur": 27.5346
   },
   {
    "indice": "Nikkei 225",
@@ -15091,12 +15091,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 700.0,
-   "cierre": 706.0,
-   "cierre_anterior": 694.8,
-   "fecha": "2026-12-24",
-   "precio_usd": 4.3634,
-   "precio_eur": 4.0719
+   "apertura": 709.0,
+   "cierre": 712.1,
+   "cierre_anterior": 706.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 4.4011,
+   "precio_eur": 4.1071
   },
   {
    "indice": "Nikkei 225",
@@ -15110,12 +15110,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2006.0,
-   "cierre": 2026.0,
-   "cierre_anterior": 1999.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.5216,
-   "precio_eur": 11.6852
+   "apertura": 2032.0,
+   "cierre": 2025.5,
+   "cierre_anterior": 2026.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.5185,
+   "precio_eur": 11.6823
   },
   {
    "indice": "Nikkei 225",
@@ -15129,12 +15129,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1885.0,
-   "cierre": 1914.0,
-   "cierre_anterior": 1871.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 11.8294,
-   "precio_eur": 11.0392
+   "apertura": 1925.0,
+   "cierre": 1923.5,
+   "cierre_anterior": 1914.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.8881,
+   "precio_eur": 11.094
   },
   {
    "indice": "Nikkei 225",
@@ -15148,12 +15148,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5615.0,
-   "cierre": 5558.0,
-   "cierre_anterior": 5515.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 34.3511,
-   "precio_eur": 32.0564
+   "apertura": 5529.0,
+   "cierre": 5421.0,
+   "cierre_anterior": 5558.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 33.5043,
+   "precio_eur": 31.2662
   },
   {
    "indice": "Nikkei 225",
@@ -15167,12 +15167,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1262.0,
-   "cierre": 1248.5,
-   "cierre_anterior": 1233.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 7.7163,
-   "precio_eur": 7.2009
+   "apertura": 1238.5,
+   "cierre": 1230.0,
+   "cierre_anterior": 1248.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 7.602,
+   "precio_eur": 7.0942
   },
   {
    "indice": "Nikkei 225",
@@ -15186,12 +15186,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3880.0,
-   "cierre": 3891.0,
-   "cierre_anterior": 3820.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 24.0482,
-   "precio_eur": 22.4418
+   "apertura": 3862.0,
+   "cierre": 3910.0,
+   "cierre_anterior": 3891.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 24.1656,
+   "precio_eur": 22.5514
   },
   {
    "indice": "Nikkei 225",
@@ -15205,10 +15205,10 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6127.0,
+   "apertura": 6065.0,
    "cierre": 6149.0,
-   "cierre_anterior": 6027.0,
-   "fecha": "2026-12-24",
+   "cierre_anterior": 6149.0,
+   "fecha": "2026-12-25",
    "precio_usd": 38.0037,
    "precio_eur": 35.4651
   },
@@ -15224,12 +15224,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7883.0,
-   "cierre": 7866.0,
-   "cierre_anterior": 7805.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 48.6156,
-   "precio_eur": 45.3681
+   "apertura": 7849.0,
+   "cierre": 7911.0,
+   "cierre_anterior": 7866.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 48.8937,
+   "precio_eur": 45.6276
   },
   {
    "indice": "Nikkei 225",
@@ -15243,12 +15243,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2075.0,
-   "cierre": 2018.0,
-   "cierre_anterior": 2025.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.4722,
-   "precio_eur": 11.639
+   "apertura": 2005.5,
+   "cierre": 1973.0,
+   "cierre_anterior": 2018.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.1941,
+   "precio_eur": 11.3795
   },
   {
    "indice": "Nikkei 225",
@@ -15262,12 +15262,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1575.0,
-   "cierre": 1559.0,
-   "cierre_anterior": 1545.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 9.6354,
-   "precio_eur": 8.9917
+   "apertura": 1553.5,
+   "cierre": 1529.5,
+   "cierre_anterior": 1559.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 9.453,
+   "precio_eur": 8.8216
   },
   {
    "indice": "Nikkei 225",
@@ -15281,12 +15281,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2420.0,
-   "cierre": 2388.0,
-   "cierre_anterior": 2370.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.759,
-   "precio_eur": 13.7731
+   "apertura": 2350.5,
+   "cierre": 2345.0,
+   "cierre_anterior": 2388.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.4932,
+   "precio_eur": 13.5251
   },
   {
    "indice": "Nikkei 225",
@@ -15300,12 +15300,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2812.5,
-   "cierre": 2845.5,
-   "cierre_anterior": 2804.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 17.5865,
-   "precio_eur": 16.4117
+   "apertura": 2827.5,
+   "cierre": 2804.5,
+   "cierre_anterior": 2845.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 17.3331,
+   "precio_eur": 16.1753
   },
   {
    "indice": "Nikkei 225",
@@ -15319,12 +15319,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 16290.0,
-   "cierre": 16290.0,
-   "cierre_anterior": 16385.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 100.6799,
-   "precio_eur": 93.9544
+   "apertura": 16400.0,
+   "cierre": 16365.0,
+   "cierre_anterior": 16290.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 101.1434,
+   "precio_eur": 94.387
   },
   {
    "indice": "Nikkei 225",
@@ -15338,12 +15338,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4185.0,
-   "cierre": 4210.0,
-   "cierre_anterior": 4150.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 26.0198,
-   "precio_eur": 24.2817
+   "apertura": 4210.0,
+   "cierre": 4160.0,
+   "cierre_anterior": 4210.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 25.7108,
+   "precio_eur": 23.9933
   },
   {
    "indice": "Nikkei 225",
@@ -15357,12 +15357,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2552.0,
-   "cierre": 2549.5,
-   "cierre_anterior": 2526.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 15.7571,
-   "precio_eur": 14.7045
+   "apertura": 2532.5,
+   "cierre": 2519.5,
+   "cierre_anterior": 2549.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 15.5717,
+   "precio_eur": 14.5315
   },
   {
    "indice": "Nikkei 225",
@@ -15376,12 +15376,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 45920.0,
-   "cierre": 45680.0,
-   "cierre_anterior": 45110.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 282.3239,
-   "precio_eur": 263.4646
+   "apertura": 45020.0,
+   "cierre": 45630.0,
+   "cierre_anterior": 45680.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 282.0148,
+   "precio_eur": 263.1763
   },
   {
    "indice": "Nikkei 225",
@@ -15395,12 +15395,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2260.0,
-   "cierre": 2261.5,
-   "cierre_anterior": 2252.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 13.9771,
-   "precio_eur": 13.0435
+   "apertura": 2262.0,
+   "cierre": 2253.0,
+   "cierre_anterior": 2261.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 13.9246,
+   "precio_eur": 12.9944
   },
   {
    "indice": "Nikkei 225",
@@ -15414,12 +15414,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 65780.0,
-   "cierre": 65540.0,
-   "cierre_anterior": 64980.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 405.068,
-   "precio_eur": 378.0095
+   "apertura": 65110.0,
+   "cierre": 63370.0,
+   "cierre_anterior": 65540.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 391.6564,
+   "precio_eur": 365.4938
   },
   {
    "indice": "Nikkei 225",
@@ -15433,12 +15433,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6131.0,
-   "cierre": 6176.0,
-   "cierre_anterior": 6129.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 38.1706,
-   "precio_eur": 35.6208
+   "apertura": 6175.0,
+   "cierre": 6135.0,
+   "cierre_anterior": 6176.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 37.9172,
+   "precio_eur": 35.3843
   },
   {
    "indice": "Nikkei 225",
@@ -15452,12 +15452,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5529.0,
-   "cierre": 5606.0,
-   "cierre_anterior": 5501.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 34.6477,
-   "precio_eur": 32.3332
+   "apertura": 5581.0,
+   "cierre": 5565.0,
+   "cierre_anterior": 5606.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 34.3943,
+   "precio_eur": 32.0968
   },
   {
    "indice": "Nikkei 225",
@@ -15471,12 +15471,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5220.0,
-   "cierre": 5268.0,
-   "cierre_anterior": 5172.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 32.5587,
-   "precio_eur": 30.3838
+   "apertura": 5250.0,
+   "cierre": 5264.0,
+   "cierre_anterior": 5268.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 32.534,
+   "precio_eur": 30.3607
   },
   {
    "indice": "Nikkei 225",
@@ -15490,12 +15490,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2530.0,
-   "cierre": 2531.0,
-   "cierre_anterior": 2496.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 15.6428,
-   "precio_eur": 14.5978
+   "apertura": 2537.0,
+   "cierre": 2552.5,
+   "cierre_anterior": 2531.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 15.7756,
+   "precio_eur": 14.7218
   },
   {
    "indice": "Nikkei 225",
@@ -15509,12 +15509,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3730.0,
-   "cierre": 3743.0,
-   "cierre_anterior": 3684.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 23.1335,
-   "precio_eur": 21.5882
+   "apertura": 3717.0,
+   "cierre": 3661.0,
+   "cierre_anterior": 3743.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 22.6267,
+   "precio_eur": 21.1152
   },
   {
    "indice": "Nikkei 225",
@@ -15528,12 +15528,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 23445.0,
-   "cierre": 23380.0,
-   "cierre_anterior": 23440.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 144.4994,
-   "precio_eur": 134.8468
+   "apertura": 23425.0,
+   "cierre": 23435.0,
+   "cierre_anterior": 23380.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 144.8393,
+   "precio_eur": 135.1641
   },
   {
    "indice": "Nikkei 225",
@@ -15547,12 +15547,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1079.0,
-   "cierre": 1096.0,
-   "cierre_anterior": 1064.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 6.7738,
-   "precio_eur": 6.3213
+   "apertura": 1100.0,
+   "cierre": 1079.0,
+   "cierre_anterior": 1096.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 6.6687,
+   "precio_eur": 6.2233
   },
   {
    "indice": "Nikkei 225",
@@ -15566,12 +15566,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 364.8,
-   "cierre": 369.2,
-   "cierre_anterior": 359.9,
-   "fecha": "2026-12-24",
-   "precio_usd": 2.2818,
-   "precio_eur": 2.1294
+   "apertura": 371.2,
+   "cierre": 367.9,
+   "cierre_anterior": 369.2,
+   "fecha": "2026-12-25",
+   "precio_usd": 2.2738,
+   "precio_eur": 2.1219
   },
   {
    "indice": "Nikkei 225",
@@ -15585,12 +15585,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2300.0,
-   "cierre": 2328.0,
-   "cierre_anterior": 2269.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.3881,
-   "precio_eur": 13.427
+   "apertura": 2320.0,
+   "cierre": 2287.0,
+   "cierre_anterior": 2328.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.1347,
+   "precio_eur": 13.1905
   },
   {
    "indice": "Nikkei 225",
@@ -15604,12 +15604,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3600.0,
-   "cierre": 3807.0,
-   "cierre_anterior": 3521.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 23.529,
-   "precio_eur": 21.9573
+   "apertura": 3830.0,
+   "cierre": 3630.0,
+   "cierre_anterior": 3807.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 22.4351,
+   "precio_eur": 20.9364
   },
   {
    "indice": "Nikkei 225",
@@ -15623,12 +15623,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5809.0,
-   "cierre": 5877.0,
-   "cierre_anterior": 5789.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 36.3226,
-   "precio_eur": 33.8963
+   "apertura": 5897.0,
+   "cierre": 5897.0,
+   "cierre_anterior": 5877.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 36.4462,
+   "precio_eur": 34.0116
   },
   {
    "indice": "Nikkei 225",
@@ -15642,12 +15642,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5328.0,
-   "cierre": 5341.0,
-   "cierre_anterior": 5276.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 33.0099,
-   "precio_eur": 30.8048
+   "apertura": 5336.0,
+   "cierre": 5199.0,
+   "cierre_anterior": 5341.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 32.1323,
+   "precio_eur": 29.9858
   },
   {
    "indice": "Nikkei 225",
@@ -15661,12 +15661,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 12505.0,
-   "cierre": 12665.0,
-   "cierre_anterior": 12420.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 78.2757,
-   "precio_eur": 73.0468
+   "apertura": 12630.0,
+   "cierre": 12420.0,
+   "cierre_anterior": 12665.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 76.7614,
+   "precio_eur": 71.6338
   },
   {
    "indice": "Nikkei 225",
@@ -15680,12 +15680,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4421.0,
-   "cierre": 4541.0,
-   "cierre_anterior": 4366.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 28.0655,
-   "precio_eur": 26.1907
+   "apertura": 4541.0,
+   "cierre": 4374.0,
+   "cierre_anterior": 4541.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 27.0334,
+   "precio_eur": 25.2275
   },
   {
    "indice": "Nikkei 225",
@@ -15699,12 +15699,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4979.0,
-   "cierre": 4930.0,
-   "cierre_anterior": 4860.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 30.4697,
-   "precio_eur": 28.4343
+   "apertura": 4810.0,
+   "cierre": 4735.0,
+   "cierre_anterior": 4930.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 29.2645,
+   "precio_eur": 27.3097
   },
   {
    "indice": "Nikkei 225",
@@ -15718,12 +15718,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1899.5,
-   "cierre": 1873.0,
-   "cierre_anterior": 1874.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 11.576,
-   "precio_eur": 10.8027
+   "apertura": 1851.0,
+   "cierre": 1852.5,
+   "cierre_anterior": 1873.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.4493,
+   "precio_eur": 10.6845
   },
   {
    "indice": "Nikkei 225",
@@ -15737,12 +15737,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 15085.0,
-   "cierre": 15355.0,
-   "cierre_anterior": 15055.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 94.9011,
-   "precio_eur": 88.5617
+   "apertura": 15405.0,
+   "cierre": 15650.0,
+   "cierre_anterior": 15355.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 96.7244,
+   "precio_eur": 90.2632
   },
   {
    "indice": "Nikkei 225",
@@ -15756,12 +15756,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5001.0,
-   "cierre": 5037.0,
-   "cierre_anterior": 4931.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 31.131,
-   "precio_eur": 29.0515
+   "apertura": 5035.0,
+   "cierre": 4996.0,
+   "cierre_anterior": 5037.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 30.8776,
+   "precio_eur": 28.815
   },
   {
    "indice": "Nikkei 225",
@@ -15775,12 +15775,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5682.0,
-   "cierre": 5875.0,
-   "cierre_anterior": 5711.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 36.3103,
-   "precio_eur": 33.8847
+   "apertura": 5940.0,
+   "cierre": 5951.0,
+   "cierre_anterior": 5875.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 36.78,
+   "precio_eur": 34.3231
   },
   {
    "indice": "Nikkei 225",
@@ -15794,12 +15794,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4041.0,
-   "cierre": 4124.0,
-   "cierre_anterior": 4049.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 25.4883,
-   "precio_eur": 23.7856
+   "apertura": 4141.0,
+   "cierre": 4195.0,
+   "cierre_anterior": 4124.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 25.9271,
+   "precio_eur": 24.1951
   },
   {
    "indice": "Nikkei 225",
@@ -15813,12 +15813,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2541.0,
-   "cierre": 2539.5,
-   "cierre_anterior": 2506.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 15.6953,
-   "precio_eur": 14.6469
+   "apertura": 2514.0,
+   "cierre": 2524.5,
+   "cierre_anterior": 2539.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 15.6026,
+   "precio_eur": 14.5603
   },
   {
    "indice": "Nikkei 225",
@@ -15832,12 +15832,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2934.0,
-   "cierre": 2970.5,
-   "cierre_anterior": 2925.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.3591,
-   "precio_eur": 17.1327
+   "apertura": 2946.5,
+   "cierre": 2976.0,
+   "cierre_anterior": 2970.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 18.3931,
+   "precio_eur": 17.1644
   },
   {
    "indice": "Nikkei 225",
@@ -15851,12 +15851,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2950.0,
-   "cierre": 2940.5,
-   "cierre_anterior": 2937.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.1737,
-   "precio_eur": 16.9597
+   "apertura": 2936.0,
+   "cierre": 2903.5,
+   "cierre_anterior": 2940.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 17.945,
+   "precio_eur": 16.7463
   },
   {
    "indice": "Nikkei 225",
@@ -15870,12 +15870,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 474.0,
-   "cierre": 481.0,
-   "cierre_anterior": 471.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 2.9728,
-   "precio_eur": 2.7742
+   "apertura": 479.0,
+   "cierre": 469.0,
+   "cierre_anterior": 481.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 2.8986,
+   "precio_eur": 2.705
   },
   {
    "indice": "Nikkei 225",
@@ -15889,12 +15889,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4274.0,
-   "cierre": 4262.0,
+   "apertura": 4277.0,
+   "cierre": 4261.0,
    "cierre_anterior": 4262.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 26.3412,
-   "precio_eur": 24.5816
+   "fecha": "2026-12-25",
+   "precio_usd": 26.335,
+   "precio_eur": 24.5758
   },
   {
    "indice": "Nikkei 225",
@@ -15908,12 +15908,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2577.0,
-   "cierre": 2662.5,
-   "cierre_anterior": 2541.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 16.4555,
-   "precio_eur": 15.3563
+   "apertura": 2658.5,
+   "cierre": 2621.0,
+   "cierre_anterior": 2662.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 16.199,
+   "precio_eur": 15.1169
   },
   {
    "indice": "Nikkei 225",
@@ -15927,12 +15927,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1975.0,
-   "cierre": 2009.0,
-   "cierre_anterior": 1968.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.4166,
-   "precio_eur": 11.5871
+   "apertura": 2003.0,
+   "cierre": 2006.0,
+   "cierre_anterior": 2009.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.398,
+   "precio_eur": 11.5698
   },
   {
    "indice": "Nikkei 225",
@@ -15946,12 +15946,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4628.0,
-   "cierre": 4624.0,
-   "cierre_anterior": 4582.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 28.5785,
-   "precio_eur": 26.6695
+   "apertura": 4619.0,
+   "cierre": 4573.0,
+   "cierre_anterior": 4624.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 28.2633,
+   "precio_eur": 26.3753
   },
   {
    "indice": "Nikkei 225",
@@ -15965,12 +15965,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 27670.0,
-   "cierre": 27225.0,
-   "cierre_anterior": 27155.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 168.2633,
-   "precio_eur": 157.0233
+   "apertura": 26725.0,
+   "cierre": 26625.0,
+   "cierre_anterior": 27225.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 164.555,
+   "precio_eur": 153.5627
   },
   {
    "indice": "Nikkei 225",
@@ -15984,12 +15984,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 15425.0,
-   "cierre": 15655.0,
-   "cierre_anterior": 15295.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 96.7553,
-   "precio_eur": 90.292
+   "apertura": 15655.0,
+   "cierre": 15480.0,
+   "cierre_anterior": 15655.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 95.6737,
+   "precio_eur": 89.2827
   },
   {
    "indice": "Nikkei 225",
@@ -16003,12 +16003,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2060.0,
-   "cierre": 2078.5,
-   "cierre_anterior": 2039.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.8461,
-   "precio_eur": 11.988
+   "apertura": 2088.0,
+   "cierre": 2083.0,
+   "cierre_anterior": 2078.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.8739,
+   "precio_eur": 12.0139
   },
   {
    "indice": "Nikkei 225",
@@ -16022,12 +16022,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 38910.0,
-   "cierre": 37950.0,
-   "cierre_anterior": 37900.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 234.5488,
-   "precio_eur": 218.881
+   "apertura": 37250.0,
+   "cierre": 37230.0,
+   "cierre_anterior": 37950.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 230.0989,
+   "precio_eur": 214.7283
   },
   {
    "indice": "Nikkei 225",
@@ -16041,12 +16041,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6129.0,
-   "cierre": 6232.0,
-   "cierre_anterior": 6034.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 38.5167,
-   "precio_eur": 35.9438
+   "apertura": 6255.0,
+   "cierre": 6118.0,
+   "cierre_anterior": 6232.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 37.8121,
+   "precio_eur": 35.2863
   },
   {
    "indice": "Nikkei 225",
@@ -16060,12 +16060,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3181.0,
-   "cierre": 3215.0,
-   "cierre_anterior": 3122.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 19.8702,
-   "precio_eur": 18.5429
+   "apertura": 3172.0,
+   "cierre": 3169.0,
+   "cierre_anterior": 3215.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 19.5859,
+   "precio_eur": 18.2776
   },
   {
    "indice": "Nikkei 225",
@@ -16079,12 +16079,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2958.0,
-   "cierre": 2969.5,
-   "cierre_anterior": 2925.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.3529,
-   "precio_eur": 17.1269
+   "apertura": 2967.5,
+   "cierre": 2919.0,
+   "cierre_anterior": 2969.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 18.0408,
+   "precio_eur": 16.8357
   },
   {
    "indice": "Nikkei 225",
@@ -16098,12 +16098,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7649.0,
-   "cierre": 7607.0,
-   "cierre_anterior": 7499.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 47.0148,
-   "precio_eur": 43.8742
+   "apertura": 7507.0,
+   "cierre": 7421.0,
+   "cierre_anterior": 7607.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 45.8653,
+   "precio_eur": 42.8015
   },
   {
    "indice": "Nikkei 225",
@@ -16117,12 +16117,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5400.0,
-   "cierre": 5339.0,
-   "cierre_anterior": 5311.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 32.9975,
-   "precio_eur": 30.7933
+   "apertura": 5281.0,
+   "cierre": 5219.0,
+   "cierre_anterior": 5339.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 32.2559,
+   "precio_eur": 30.1012
   },
   {
    "indice": "Nikkei 225",
@@ -16136,12 +16136,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3594.0,
-   "cierre": 3601.0,
-   "cierre_anterior": 3585.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 22.2559,
-   "precio_eur": 20.7692
+   "apertura": 3603.0,
+   "cierre": 3599.0,
+   "cierre_anterior": 3601.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 22.2435,
+   "precio_eur": 20.7576
   },
   {
    "indice": "Nikkei 225",
@@ -16155,12 +16155,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3528.0,
-   "cierre": 3452.0,
-   "cierre_anterior": 3493.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 21.335,
-   "precio_eur": 19.9098
+   "apertura": 3456.0,
+   "cierre": 3383.0,
+   "cierre_anterior": 3452.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 20.9085,
+   "precio_eur": 19.5118
   },
   {
    "indice": "Nikkei 225",
@@ -16174,12 +16174,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1960.5,
-   "cierre": 1959.0,
-   "cierre_anterior": 1943.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.1075,
-   "precio_eur": 11.2988
+   "apertura": 1966.5,
+   "cierre": 1934.0,
+   "cierre_anterior": 1959.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.953,
+   "precio_eur": 11.1546
   },
   {
    "indice": "Nikkei 225",
@@ -16193,12 +16193,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2781.0,
-   "cierre": 2782.0,
-   "cierre_anterior": 2774.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 17.1941,
-   "precio_eur": 16.0455
+   "apertura": 2788.0,
+   "cierre": 2703.0,
+   "cierre_anterior": 2782.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 16.7058,
+   "precio_eur": 15.5899
   },
   {
    "indice": "Nikkei 225",
@@ -16212,12 +16212,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1556.0,
-   "cierre": 1578.0,
-   "cierre_anterior": 1548.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 9.7528,
-   "precio_eur": 9.1013
+   "apertura": 1568.5,
+   "cierre": 1556.0,
+   "cierre_anterior": 1578.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 9.6168,
+   "precio_eur": 8.9744
   },
   {
    "indice": "Nikkei 225",
@@ -16231,12 +16231,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 292.5,
-   "cierre": 288.2,
-   "cierre_anterior": 255.6,
-   "fecha": "2026-12-24",
-   "precio_usd": 1.7812,
-   "precio_eur": 1.6622
+   "apertura": 288.8,
+   "cierre": 281.3,
+   "cierre_anterior": 288.2,
+   "fecha": "2026-12-25",
+   "precio_usd": 1.7386,
+   "precio_eur": 1.6224
   },
   {
    "indice": "Nikkei 225",
@@ -16250,12 +16250,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2231.0,
-   "cierre": 2236.0,
-   "cierre_anterior": 2202.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 13.8195,
-   "precio_eur": 12.8964
+   "apertura": 2244.0,
+   "cierre": 2218.0,
+   "cierre_anterior": 2236.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 13.7083,
+   "precio_eur": 12.7926
   },
   {
    "indice": "Nikkei 225",
@@ -16269,12 +16269,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3607.0,
-   "cierre": 3551.0,
-   "cierre_anterior": 3595.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 21.9468,
-   "precio_eur": 20.4808
+   "apertura": 3572.0,
+   "cierre": 3540.0,
+   "cierre_anterior": 3551.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 21.8789,
+   "precio_eur": 20.4174
   },
   {
    "indice": "Nikkei 225",
@@ -16288,12 +16288,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 320.0,
-   "cierre": 317.2,
-   "cierre_anterior": 296.3,
-   "fecha": "2026-12-24",
-   "precio_usd": 1.9604,
-   "precio_eur": 1.8295
+   "apertura": 315.8,
+   "cierre": 316.0,
+   "cierre_anterior": 317.2,
+   "fecha": "2026-12-25",
+   "precio_usd": 1.953,
+   "precio_eur": 1.8226
   },
   {
    "indice": "Nikkei 225",
@@ -16307,12 +16307,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1088.0,
-   "cierre": 1090.0,
-   "cierre_anterior": 1061.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 6.7367,
-   "precio_eur": 6.2867
+   "apertura": 1089.5,
+   "cierre": 1082.5,
+   "cierre_anterior": 1090.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 6.6904,
+   "precio_eur": 6.2434
   },
   {
    "indice": "Nikkei 225",
@@ -16326,12 +16326,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1951.5,
-   "cierre": 1874.5,
-   "cierre_anterior": 1935.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 11.5853,
-   "precio_eur": 10.8114
+   "apertura": 1865.0,
+   "cierre": 1870.0,
+   "cierre_anterior": 1874.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.5575,
+   "precio_eur": 10.7854
   },
   {
    "indice": "Nikkei 225",
@@ -16345,12 +16345,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2207.0,
-   "cierre": 2215.5,
-   "cierre_anterior": 2179.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 13.6928,
-   "precio_eur": 12.7782
+   "apertura": 2221.5,
+   "cierre": 2209.5,
+   "cierre_anterior": 2215.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 13.6557,
+   "precio_eur": 12.7435
   },
   {
    "indice": "Nikkei 225",
@@ -16364,12 +16364,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2926.0,
-   "cierre": 2930.0,
-   "cierre_anterior": 2886.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.1088,
-   "precio_eur": 16.8991
+   "apertura": 2920.0,
+   "cierre": 2925.5,
+   "cierre_anterior": 2930.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 18.081,
+   "precio_eur": 16.8732
   },
   {
    "indice": "Nikkei 225",
@@ -16383,12 +16383,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1758.5,
-   "cierre": 1760.5,
-   "cierre_anterior": 1744.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.8807,
-   "precio_eur": 10.1539
+   "apertura": 1767.0,
+   "cierre": 1759.0,
+   "cierre_anterior": 1760.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.8714,
+   "precio_eur": 10.1452
   },
   {
    "indice": "Nikkei 225",
@@ -16402,12 +16402,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4593.0,
-   "cierre": 4590.0,
-   "cierre_anterior": 4595.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 28.3684,
-   "precio_eur": 26.4734
+   "apertura": 4590.0,
+   "cierre": 4602.0,
+   "cierre_anterior": 4590.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 28.4425,
+   "precio_eur": 26.5426
   },
   {
    "indice": "Nikkei 225",
@@ -16421,12 +16421,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 744.0,
-   "cierre": 746.8,
-   "cierre_anterior": 743.7,
-   "fecha": "2026-12-24",
-   "precio_usd": 4.6156,
-   "precio_eur": 4.3073
+   "apertura": 750.5,
+   "cierre": 741.6,
+   "cierre_anterior": 746.8,
+   "fecha": "2026-12-25",
+   "precio_usd": 4.5834,
+   "precio_eur": 4.2773
   },
   {
    "indice": "Nikkei 225",
@@ -16440,12 +16440,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1600.0,
-   "cierre": 1616.5,
-   "cierre_anterior": 1581.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 9.9907,
-   "precio_eur": 9.3233
+   "apertura": 1610.0,
+   "cierre": 1622.5,
+   "cierre_anterior": 1616.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.0278,
+   "precio_eur": 9.358
   },
   {
    "indice": "Nikkei 225",
@@ -16459,12 +16459,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1973.0,
-   "cierre": 2000.0,
-   "cierre_anterior": 1976.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.3609,
-   "precio_eur": 11.5352
+   "apertura": 2010.0,
+   "cierre": 1997.5,
+   "cierre_anterior": 2000.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.3455,
+   "precio_eur": 11.5208
   },
   {
    "indice": "Nikkei 225",
@@ -16478,12 +16478,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7377.0,
-   "cierre": 7317.0,
-   "cierre_anterior": 7210.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 45.2225,
-   "precio_eur": 42.2016
+   "apertura": 7201.0,
+   "cierre": 7254.0,
+   "cierre_anterior": 7317.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 44.8331,
+   "precio_eur": 41.8383
   },
   {
    "indice": "Nikkei 225",
@@ -16497,12 +16497,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 24700.0,
-   "cierre": 24740.0,
-   "cierre_anterior": 24680.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 152.9048,
-   "precio_eur": 142.6908
+   "apertura": 24830.0,
+   "cierre": 24925.0,
+   "cierre_anterior": 24740.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 154.0482,
+   "precio_eur": 143.7578
   },
   {
    "indice": "Nikkei 225",
@@ -16516,12 +16516,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4998.0,
-   "cierre": 5031.0,
-   "cierre_anterior": 4966.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 31.0939,
-   "precio_eur": 29.0169
+   "apertura": 5050.0,
+   "cierre": 5059.0,
+   "cierre_anterior": 5031.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 31.267,
+   "precio_eur": 29.1784
   },
   {
    "indice": "Nikkei 225",
@@ -16535,12 +16535,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1623.0,
-   "cierre": 1665.0,
-   "cierre_anterior": 1627.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.2905,
-   "precio_eur": 9.6031
+   "apertura": 1667.5,
+   "cierre": 1659.5,
+   "cierre_anterior": 1665.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.2565,
+   "precio_eur": 9.5714
   },
   {
    "indice": "Nikkei 225",
@@ -16554,12 +16554,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7192.0,
-   "cierre": 7203.0,
-   "cierre_anterior": 7233.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 44.5179,
-   "precio_eur": 41.5441
+   "apertura": 7288.0,
+   "cierre": 7199.0,
+   "cierre_anterior": 7203.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 44.4932,
+   "precio_eur": 41.5211
   },
   {
    "indice": "Nikkei 225",
@@ -16573,12 +16573,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2050.0,
-   "cierre": 2048.0,
-   "cierre_anterior": 2026.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.6576,
-   "precio_eur": 11.8121
+   "apertura": 2054.0,
+   "cierre": 2029.5,
+   "cierre_anterior": 2048.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.5433,
+   "precio_eur": 11.7054
   },
   {
    "indice": "Nikkei 225",
@@ -16592,12 +16592,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2687.0,
-   "cierre": 2699.0,
-   "cierre_anterior": 2677.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 16.6811,
-   "precio_eur": 15.5668
+   "apertura": 2690.0,
+   "cierre": 2669.5,
+   "cierre_anterior": 2699.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 16.4988,
+   "precio_eur": 15.3966
   },
   {
    "indice": "Nikkei 225",
@@ -16611,12 +16611,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1349.0,
-   "cierre": 1363.0,
-   "cierre_anterior": 1344.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 8.424,
-   "precio_eur": 7.8613
+   "apertura": 1366.5,
+   "cierre": 1355.5,
+   "cierre_anterior": 1363.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 8.3776,
+   "precio_eur": 7.818
   },
   {
    "indice": "Nikkei 225",
@@ -16630,12 +16630,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 9233.0,
-   "cierre": 9330.0,
-   "cierre_anterior": 9222.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 57.6638,
-   "precio_eur": 53.8118
+   "apertura": 9400.0,
+   "cierre": 9452.0,
+   "cierre_anterior": 9330.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 58.4178,
+   "precio_eur": 54.5155
   },
   {
    "indice": "Nikkei 225",
@@ -16649,12 +16649,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2322.5,
-   "cierre": 2334.0,
-   "cierre_anterior": 2333.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.4252,
-   "precio_eur": 13.4616
+   "apertura": 2358.0,
+   "cierre": 2330.5,
+   "cierre_anterior": 2334.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.4036,
+   "precio_eur": 13.4414
   },
   {
    "indice": "Nikkei 225",
@@ -16668,12 +16668,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4631.0,
-   "cierre": 4676.0,
-   "cierre_anterior": 4659.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 28.8999,
-   "precio_eur": 26.9694
+   "apertura": 4680.0,
+   "cierre": 4655.0,
+   "cierre_anterior": 4676.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 28.7701,
+   "precio_eur": 26.8482
   },
   {
    "indice": "Nikkei 225",
@@ -16687,12 +16687,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6235.0,
-   "cierre": 6246.0,
-   "cierre_anterior": 6199.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 38.6032,
-   "precio_eur": 36.0245
+   "apertura": 6245.0,
+   "cierre": 6224.0,
+   "cierre_anterior": 6246.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 38.4672,
+   "precio_eur": 35.8976
   },
   {
    "indice": "Nikkei 225",
@@ -16706,12 +16706,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4816.0,
-   "cierre": 4770.0,
-   "cierre_anterior": 4826.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 29.4808,
-   "precio_eur": 27.5115
+   "apertura": 4790.0,
+   "cierre": 4763.0,
+   "cierre_anterior": 4770.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 29.4376,
+   "precio_eur": 27.4711
   },
   {
    "indice": "Nikkei 225",
@@ -16725,12 +16725,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 8296.0,
-   "cierre": 8165.0,
-   "cierre_anterior": 8061.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 50.4635,
-   "precio_eur": 47.0926
+   "apertura": 8015.0,
+   "cierre": 8022.0,
+   "cierre_anterior": 8165.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 49.5797,
+   "precio_eur": 46.2678
   },
   {
    "indice": "Nikkei 225",
@@ -16744,12 +16744,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1648.5,
-   "cierre": 1666.5,
-   "cierre_anterior": 1642.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.2998,
-   "precio_eur": 9.6117
+   "apertura": 1675.0,
+   "cierre": 1661.5,
+   "cierre_anterior": 1666.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.2689,
+   "precio_eur": 9.5829
   },
   {
    "indice": "Nikkei 225",
@@ -16763,12 +16763,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5086.0,
-   "cierre": 5055.0,
-   "cierre_anterior": 5107.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 31.2423,
-   "precio_eur": 29.1553
+   "apertura": 5051.0,
+   "cierre": 5050.0,
+   "cierre_anterior": 5055.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 31.2114,
+   "precio_eur": 29.1265
   },
   {
    "indice": "Nikkei 225",
@@ -16782,12 +16782,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1968.0,
-   "cierre": 1993.0,
-   "cierre_anterior": 1969.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.3177,
-   "precio_eur": 11.4949
+   "apertura": 1985.5,
+   "cierre": 1960.0,
+   "cierre_anterior": 1993.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 12.1137,
+   "precio_eur": 11.3045
   },
   {
    "indice": "Nikkei 225",
@@ -16801,12 +16801,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2928.0,
-   "cierre": 2932.0,
-   "cierre_anterior": 2930.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.1211,
-   "precio_eur": 16.9106
+   "apertura": 2940.0,
+   "cierre": 2941.0,
+   "cierre_anterior": 2932.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 18.1768,
+   "precio_eur": 16.9626
   },
   {
    "indice": "Nikkei 225",
@@ -16820,12 +16820,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4878.0,
-   "cierre": 4926.0,
-   "cierre_anterior": 4878.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 30.445,
-   "precio_eur": 28.4113
+   "apertura": 4930.0,
+   "cierre": 4906.0,
+   "cierre_anterior": 4926.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 30.3214,
+   "precio_eur": 28.2959
   },
   {
    "indice": "Nikkei 225",
@@ -16839,12 +16839,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1143.5,
-   "cierre": 1149.5,
-   "cierre_anterior": 1143.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 7.1045,
-   "precio_eur": 6.6299
+   "apertura": 1155.0,
+   "cierre": 1154.5,
+   "cierre_anterior": 1149.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 7.1354,
+   "precio_eur": 6.6587
   },
   {
    "indice": "Nikkei 225",
@@ -16858,12 +16858,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2755.5,
-   "cierre": 2778.5,
-   "cierre_anterior": 2741.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 17.1724,
-   "precio_eur": 16.0253
+   "apertura": 2784.5,
+   "cierre": 2759.0,
+   "cierre_anterior": 2778.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 17.0519,
+   "precio_eur": 15.9128
   },
   {
    "indice": "Nikkei 225",
@@ -16877,12 +16877,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3049.0,
-   "cierre": 3061.0,
-   "cierre_anterior": 3030.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.9184,
-   "precio_eur": 17.6547
+   "apertura": 3054.0,
+   "cierre": 3040.0,
+   "cierre_anterior": 3061.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 18.7886,
+   "precio_eur": 17.5335
   },
   {
    "indice": "Nikkei 225",
@@ -16896,12 +16896,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1932.0,
-   "cierre": 1945.0,
-   "cierre_anterior": 1925.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 12.021,
-   "precio_eur": 11.218
+   "apertura": 1933.0,
+   "cierre": 1914.5,
+   "cierre_anterior": 1945.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.8325,
+   "precio_eur": 11.0421
   },
   {
    "indice": "Nikkei 225",
@@ -16915,12 +16915,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1614.5,
-   "cierre": 1638.5,
-   "cierre_anterior": 1612.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.1267,
-   "precio_eur": 9.4502
+   "apertura": 1627.0,
+   "cierre": 1615.5,
+   "cierre_anterior": 1638.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 9.9845,
+   "precio_eur": 9.3176
   },
   {
    "indice": "Nikkei 225",
@@ -16934,12 +16934,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2957.0,
-   "cierre": 2972.0,
-   "cierre_anterior": 2938.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 18.3684,
-   "precio_eur": 17.1414
+   "apertura": 2960.0,
+   "cierre": 2945.0,
+   "cierre_anterior": 2972.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 18.2015,
+   "precio_eur": 16.9856
   },
   {
    "indice": "Nikkei 225",
@@ -16953,12 +16953,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2315.5,
-   "cierre": 2345.0,
-   "cierre_anterior": 2315.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.4932,
-   "precio_eur": 13.5251
+   "apertura": 2345.0,
+   "cierre": 2297.0,
+   "cierre_anterior": 2345.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.1965,
+   "precio_eur": 13.2482
   },
   {
    "indice": "Nikkei 225",
@@ -16972,12 +16972,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6434.0,
-   "cierre": 6543.0,
-   "cierre_anterior": 6381.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 40.4388,
-   "precio_eur": 37.7375
+   "apertura": 6561.0,
+   "cierre": 6430.0,
+   "cierre_anterior": 6543.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 39.7404,
+   "precio_eur": 37.0858
   },
   {
    "indice": "Nikkei 225",
@@ -16991,12 +16991,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7511.0,
-   "cierre": 7556.0,
-   "cierre_anterior": 7461.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 46.6996,
-   "precio_eur": 43.5801
+   "apertura": 7535.0,
+   "cierre": 7477.0,
+   "cierre_anterior": 7556.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 46.2114,
+   "precio_eur": 43.1245
   },
   {
    "indice": "Nikkei 225",
@@ -17010,12 +17010,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5310.0,
-   "cierre": 5369.0,
-   "cierre_anterior": 5304.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 33.1829,
-   "precio_eur": 30.9663
+   "apertura": 5399.0,
+   "cierre": 5368.0,
+   "cierre_anterior": 5369.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 33.1768,
+   "precio_eur": 30.9606
   },
   {
    "indice": "Nikkei 225",
@@ -17029,12 +17029,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1709.0,
-   "cierre": 1709.5,
-   "cierre_anterior": 1700.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.5655,
-   "precio_eur": 9.8597
+   "apertura": 1714.5,
+   "cierre": 1698.0,
+   "cierre_anterior": 1709.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.4944,
+   "precio_eur": 9.7934
   },
   {
    "indice": "Nikkei 225",
@@ -17048,12 +17048,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1420.0,
-   "cierre": 1426.0,
-   "cierre_anterior": 1420.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 8.8134,
-   "precio_eur": 8.2246
+   "apertura": 1432.0,
+   "cierre": 1420.5,
+   "cierre_anterior": 1426.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 8.7794,
+   "precio_eur": 8.1929
   },
   {
    "indice": "Nikkei 225",
@@ -17067,12 +17067,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7036.0,
-   "cierre": 7096.0,
-   "cierre_anterior": 7076.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 43.8566,
-   "precio_eur": 40.927
+   "apertura": 7170.0,
+   "cierre": 7151.0,
+   "cierre_anterior": 7096.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 44.1965,
+   "precio_eur": 41.2442
   },
   {
    "indice": "Nikkei 225",
@@ -17086,12 +17086,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2217.5,
-   "cierre": 2217.0,
-   "cierre_anterior": 2217.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 13.7021,
-   "precio_eur": 12.7868
+   "apertura": 2220.0,
+   "cierre": 2182.5,
+   "cierre_anterior": 2217.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 13.4889,
+   "precio_eur": 12.5878
   },
   {
    "indice": "Nikkei 225",
@@ -17105,12 +17105,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5122.0,
-   "cierre": 5180.0,
-   "cierre_anterior": 5160.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 32.0148,
-   "precio_eur": 29.8762
+   "apertura": 5209.0,
+   "cierre": 5250.0,
+   "cierre_anterior": 5180.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 32.4475,
+   "precio_eur": 30.28
   },
   {
    "indice": "Nikkei 225",
@@ -17124,12 +17124,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1765.0,
-   "cierre": 1779.5,
-   "cierre_anterior": 1766.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.9981,
-   "precio_eur": 10.2635
+   "apertura": 1789.0,
+   "cierre": 1771.5,
+   "cierre_anterior": 1779.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.9487,
+   "precio_eur": 10.2173
   },
   {
    "indice": "Nikkei 225",
@@ -17143,12 +17143,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 579.2,
-   "cierre": 579.6,
-   "cierre_anterior": 579.4,
-   "fecha": "2026-12-24",
-   "precio_usd": 3.5822,
-   "precio_eur": 3.3429
+   "apertura": 581.3,
+   "cierre": 582.9,
+   "cierre_anterior": 579.6,
+   "fecha": "2026-12-25",
+   "precio_usd": 3.6026,
+   "precio_eur": 3.3619
   },
   {
    "indice": "Nikkei 225",
@@ -17162,12 +17162,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4708.0,
-   "cierre": 4738.0,
-   "cierre_anterior": 4690.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 29.2831,
-   "precio_eur": 27.327
+   "apertura": 4756.0,
+   "cierre": 4743.0,
+   "cierre_anterior": 4738.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 29.314,
+   "precio_eur": 27.3558
   },
   {
    "indice": "Nikkei 225",
@@ -17181,12 +17181,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1625.0,
-   "cierre": 1621.5,
-   "cierre_anterior": 1620.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 10.0216,
-   "precio_eur": 9.3522
+   "apertura": 1633.0,
+   "cierre": 1628.0,
+   "cierre_anterior": 1621.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 10.0618,
+   "precio_eur": 9.3897
   },
   {
    "indice": "Nikkei 225",
@@ -17200,12 +17200,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4290.0,
-   "cierre": 4301.0,
-   "cierre_anterior": 4283.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 26.5822,
-   "precio_eur": 24.8065
+   "apertura": 4347.0,
+   "cierre": 4298.0,
+   "cierre_anterior": 4301.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 26.5637,
+   "precio_eur": 24.7892
   },
   {
    "indice": "Nikkei 225",
@@ -17219,12 +17219,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3508.0,
-   "cierre": 3539.0,
-   "cierre_anterior": 3505.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 21.8727,
-   "precio_eur": 20.4116
+   "apertura": 3556.0,
+   "cierre": 3550.0,
+   "cierre_anterior": 3539.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 21.9407,
+   "precio_eur": 20.475
   },
   {
    "indice": "Nikkei 225",
@@ -17238,12 +17238,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3663.0,
-   "cierre": 3680.0,
-   "cierre_anterior": 3660.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 22.7441,
-   "precio_eur": 21.2248
+   "apertura": 3708.0,
+   "cierre": 3682.0,
+   "cierre_anterior": 3680.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 22.7565,
+   "precio_eur": 21.2364
   },
   {
    "indice": "Nikkei 225",
@@ -17257,12 +17257,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2852.0,
-   "cierre": 2880.0,
-   "cierre_anterior": 2846.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 17.7998,
-   "precio_eur": 16.6107
+   "apertura": 2890.0,
+   "cierre": 2880.5,
+   "cierre_anterior": 2880.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 17.8028,
+   "precio_eur": 16.6136
   },
   {
    "indice": "Nikkei 225",
@@ -17277,11 +17277,11 @@
    ],
    "moneda_lista": "JPY",
    "apertura": 1600.0,
-   "cierre": 1593.0,
-   "cierre_anterior": 1593.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 9.8455,
-   "precio_eur": 9.1878
+   "cierre": 1604.0,
+   "cierre_anterior": 1593.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 9.9135,
+   "precio_eur": 9.2513
   },
   {
    "indice": "Nikkei 225",
@@ -17295,10 +17295,10 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1791.0,
+   "apertura": 1805.0,
    "cierre": 1795.5,
-   "cierre_anterior": 1794.0,
-   "fecha": "2026-12-24",
+   "cierre_anterior": 1795.5,
+   "fecha": "2026-12-25",
    "precio_usd": 11.097,
    "precio_eur": 10.3558
   },
@@ -17314,12 +17314,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 730.6,
-   "cierre": 734.8,
-   "cierre_anterior": 732.3,
-   "fecha": "2026-12-24",
-   "precio_usd": 4.5414,
-   "precio_eur": 4.238
+   "apertura": 738.0,
+   "cierre": 731.5,
+   "cierre_anterior": 734.8,
+   "fecha": "2026-12-25",
+   "precio_usd": 4.521,
+   "precio_eur": 4.219
   },
   {
    "indice": "Nikkei 225",
@@ -17333,12 +17333,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1534.0,
-   "cierre": 1567.5,
-   "cierre_anterior": 1537.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 9.6879,
-   "precio_eur": 9.0407
+   "apertura": 1577.5,
+   "cierre": 1560.0,
+   "cierre_anterior": 1567.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 9.6415,
+   "precio_eur": 8.9975
   },
   {
    "indice": "Nikkei 225",
@@ -17352,12 +17352,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4054.0,
-   "cierre": 4059.0,
-   "cierre_anterior": 4057.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 25.0865,
-   "precio_eur": 23.4107
+   "apertura": 4080.0,
+   "cierre": 4067.0,
+   "cierre_anterior": 4059.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 25.136,
+   "precio_eur": 23.4569
   },
   {
    "indice": "Nikkei 225",
@@ -17371,12 +17371,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3323.0,
-   "cierre": 3328.0,
-   "cierre_anterior": 3290.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 20.5686,
-   "precio_eur": 19.1946
+   "apertura": 3333.0,
+   "cierre": 3335.0,
+   "cierre_anterior": 3328.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 20.6119,
+   "precio_eur": 19.235
   },
   {
    "indice": "Nikkei 225",
@@ -17390,12 +17390,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4489.0,
-   "cierre": 4477.0,
-   "cierre_anterior": 4467.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 27.67,
-   "precio_eur": 25.8216
+   "apertura": 4491.0,
+   "cierre": 4462.0,
+   "cierre_anterior": 4477.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 27.5773,
+   "precio_eur": 25.7351
   },
   {
    "indice": "Nikkei 225",
@@ -17409,12 +17409,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2316.0,
-   "cierre": 2323.5,
-   "cierre_anterior": 2308.5,
-   "fecha": "2026-12-24",
-   "precio_usd": 14.3603,
-   "precio_eur": 13.4011
+   "apertura": 2331.5,
+   "cierre": 2343.5,
+   "cierre_anterior": 2323.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 14.4839,
+   "precio_eur": 13.5164
   },
   {
    "indice": "Nikkei 225",
@@ -17428,12 +17428,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6969.0,
-   "cierre": 6978.0,
-   "cierre_anterior": 6979.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 43.1273,
-   "precio_eur": 40.2464
+   "apertura": 6983.0,
+   "cierre": 7000.0,
+   "cierre_anterior": 6978.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 43.2633,
+   "precio_eur": 40.3733
   },
   {
    "indice": "Nikkei 225",
@@ -17447,12 +17447,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7074.0,
-   "cierre": 7066.0,
-   "cierre_anterior": 7073.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 43.6712,
-   "precio_eur": 40.754
+   "apertura": 7075.0,
+   "cierre": 7059.0,
+   "cierre_anterior": 7066.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 43.6279,
+   "precio_eur": 40.7136
   },
   {
    "indice": "Nikkei 225",
@@ -17466,12 +17466,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3224.0,
-   "cierre": 3249.0,
-   "cierre_anterior": 3241.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 20.0803,
-   "precio_eur": 18.739
+   "apertura": 3240.0,
+   "cierre": 3240.0,
+   "cierre_anterior": 3249.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 20.0247,
+   "precio_eur": 18.6871
   },
   {
    "indice": "Nikkei 225",
@@ -17485,12 +17485,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 5671.0,
-   "cierre": 5758.0,
-   "cierre_anterior": 5661.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 35.5871,
-   "precio_eur": 33.2099
+   "apertura": 5758.0,
+   "cierre": 5743.0,
+   "cierre_anterior": 5758.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 35.4944,
+   "precio_eur": 33.1234
   },
   {
    "indice": "Nikkei 225",
@@ -17504,12 +17504,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3720.0,
-   "cierre": 3703.0,
-   "cierre_anterior": 3686.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 22.8863,
-   "precio_eur": 21.3575
+   "apertura": 3707.0,
+   "cierre": 3707.0,
+   "cierre_anterior": 3703.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 22.911,
+   "precio_eur": 21.3805
   },
   {
    "indice": "Nikkei 225",
@@ -17523,12 +17523,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3565.0,
-   "cierre": 3560.0,
-   "cierre_anterior": 3533.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 22.0025,
-   "precio_eur": 20.5327
+   "apertura": 3570.0,
+   "cierre": 3565.0,
+   "cierre_anterior": 3560.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 22.0334,
+   "precio_eur": 20.5615
   },
   {
    "indice": "Nikkei 225",
@@ -17542,12 +17542,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 179.4,
-   "cierre": 180.6,
-   "cierre_anterior": 179.1,
-   "fecha": "2026-12-24",
-   "precio_usd": 1.1162,
-   "precio_eur": 1.0416
+   "apertura": 182.0,
+   "cierre": 182.5,
+   "cierre_anterior": 180.6,
+   "fecha": "2026-12-25",
+   "precio_usd": 1.1279,
+   "precio_eur": 1.0526
   },
   {
    "indice": "Nikkei 225",
@@ -17561,12 +17561,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2874.0,
-   "cierre": 2886.0,
-   "cierre_anterior": 2868.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 17.8368,
-   "precio_eur": 16.6453
+   "apertura": 2892.0,
+   "cierre": 2895.0,
+   "cierre_anterior": 2886.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 17.8925,
+   "precio_eur": 16.6972
   },
   {
    "indice": "Nikkei 225",
@@ -17580,12 +17580,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 251.8,
-   "cierre": 251.8,
-   "cierre_anterior": 250.9,
-   "fecha": "2026-12-24",
-   "precio_usd": 1.5562,
-   "precio_eur": 1.4523
+   "apertura": 252.0,
+   "cierre": 252.0,
+   "cierre_anterior": 251.8,
+   "fecha": "2026-12-25",
+   "precio_usd": 1.5575,
+   "precio_eur": 1.4534
   },
   {
    "indice": "Nikkei 225",
@@ -17599,12 +17599,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 484.8,
-   "cierre": 493.4,
-   "cierre_anterior": 482.6,
-   "fecha": "2026-12-24",
-   "precio_usd": 3.0494,
-   "precio_eur": 2.8457
+   "apertura": 496.0,
+   "cierre": 489.4,
+   "cierre_anterior": 493.4,
+   "fecha": "2026-12-25",
+   "precio_usd": 3.0247,
+   "precio_eur": 2.8227
   },
   {
    "indice": "Nikkei 225",
@@ -17618,12 +17618,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2602.0,
-   "cierre": 2654.5,
-   "cierre_anterior": 2602.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 16.4061,
-   "precio_eur": 15.3101
+   "apertura": 2665.0,
+   "cierre": 2660.0,
+   "cierre_anterior": 2654.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 16.4401,
+   "precio_eur": 15.3419
   },
   {
    "indice": "Nikkei 225",
@@ -17637,12 +17637,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 2773.0,
-   "cierre": 2788.5,
-   "cierre_anterior": 2779.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 17.2342,
-   "precio_eur": 16.083
+   "apertura": 2810.0,
+   "cierre": 2801.5,
+   "cierre_anterior": 2788.5,
+   "fecha": "2026-12-25",
+   "precio_usd": 17.3146,
+   "precio_eur": 16.158
   },
   {
    "indice": "Nikkei 225",
@@ -17656,12 +17656,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7079.0,
-   "cierre": 7087.0,
-   "cierre_anterior": 7165.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 43.801,
-   "precio_eur": 40.8751
+   "apertura": 7107.0,
+   "cierre": 7089.0,
+   "cierre_anterior": 7087.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 43.8134,
+   "precio_eur": 40.8866
   },
   {
    "indice": "Nikkei 225",
@@ -17675,12 +17675,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 6150.0,
-   "cierre": 6132.0,
-   "cierre_anterior": 6200.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 37.8986,
-   "precio_eur": 35.367
+   "apertura": 6172.0,
+   "cierre": 6150.0,
+   "cierre_anterior": 6132.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 38.0099,
+   "precio_eur": 35.4708
   },
   {
    "indice": "Nikkei 225",
@@ -17694,12 +17694,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 1888.0,
-   "cierre": 1878.0,
-   "cierre_anterior": 1888.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 11.6069,
-   "precio_eur": 10.8316
+   "apertura": 1890.0,
+   "cierre": 1868.0,
+   "cierre_anterior": 1878.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 11.5451,
+   "precio_eur": 10.7739
   },
   {
    "indice": "Nikkei 225",
@@ -17713,12 +17713,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4630.0,
-   "cierre": 4629.0,
-   "cierre_anterior": 4630.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 28.6094,
-   "precio_eur": 26.6983
+   "apertura": 4670.0,
+   "cierre": 4661.0,
+   "cierre_anterior": 4629.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 28.8072,
+   "precio_eur": 26.8829
   },
   {
    "indice": "Nikkei 225",
@@ -17732,12 +17732,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 7625.0,
-   "cierre": 7623.0,
-   "cierre_anterior": 7625.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 47.1137,
-   "precio_eur": 43.9665
+   "apertura": 7673.0,
+   "cierre": 7637.0,
+   "cierre_anterior": 7623.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 47.2002,
+   "precio_eur": 44.0473
   },
   {
    "indice": "Nikkei 225",
@@ -17751,12 +17751,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 31990.0,
-   "cierre": 31920.0,
-   "cierre_anterior": 31940.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 197.2806,
-   "precio_eur": 184.1023
+   "apertura": 32120.0,
+   "cierre": 32140.0,
+   "cierre_anterior": 31920.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 198.6403,
+   "precio_eur": 185.3711
   },
   {
    "indice": "Nikkei 225",
@@ -17770,12 +17770,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 3253.0,
-   "cierre": 3322.0,
-   "cierre_anterior": 3258.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 20.5315,
-   "precio_eur": 19.16
+   "apertura": 3321.0,
+   "cierre": 3304.0,
+   "cierre_anterior": 3322.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 20.4203,
+   "precio_eur": 19.0562
   },
   {
    "indice": "Nikkei 225",
@@ -17789,12 +17789,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 76400.0,
-   "cierre": 76050.0,
-   "cierre_anterior": 76280.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 470.0247,
-   "precio_eur": 438.6271
+   "apertura": 76030.0,
+   "cierre": 76420.0,
+   "cierre_anterior": 76050.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 472.3115,
+   "precio_eur": 440.7611
   },
   {
    "indice": "Nikkei 225",
@@ -17808,12 +17808,12 @@
     "Nikkei 225"
    ],
    "moneda_lista": "JPY",
-   "apertura": 4548.0,
-   "cierre": 4517.0,
-   "cierre_anterior": 4429.0,
-   "fecha": "2026-12-24",
-   "precio_usd": 27.9172,
-   "precio_eur": 26.0523
+   "apertura": 4469.0,
+   "cierre": 4439.0,
+   "cierre_anterior": 4517.0,
+   "fecha": "2026-12-25",
+   "precio_usd": 27.4351,
+   "precio_eur": 25.6024
   },
   {
    "indice": "Hang Seng Composite",
