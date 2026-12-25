@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T16:01:08+00:00",
+ "actualizado": "2026-12-25T20:27:21+00:00",
  "fx": {
   "fecha": "2026-12-25",
   "usd_por": {
@@ -7,7 +7,7 @@
    "EUR": 1.0715816,
    "GBP": 1.27916503,
    "JPY": 0.00618047,
-   "HKD": 0.12758845
+   "HKD": 0.12759334
   },
   "fechas": {
    "USD": null,
@@ -13022,7 +13022,7 @@
    "moneda_lista": "GBp",
    "apertura": 970.0,
    "cierre": 968.4,
-   "cierre_anterior": 950.4,
+   "cierre_anterior": 968.0,
    "fecha": "2026-12-24",
    "precio_usd": 12.3874,
    "precio_eur": 11.56
@@ -17831,8 +17831,8 @@
    "cierre": 64.15,
    "cierre_anterior": 64.0,
    "fecha": "2026-12-24",
-   "precio_usd": 8.1848,
-   "precio_eur": 7.6381
+   "precio_usd": 8.1851,
+   "precio_eur": 7.6383
   },
   {
    "indice": "Hang Seng Composite",
@@ -17850,8 +17850,8 @@
    "cierre": 76.7,
    "cierre_anterior": 76.55,
    "fecha": "2026-12-24",
-   "precio_usd": 9.786,
-   "precio_eur": 9.1323
+   "precio_usd": 9.7864,
+   "precio_eur": 9.1327
   },
   {
    "indice": "Hang Seng Composite",
@@ -17869,8 +17869,8 @@
    "cierre": 7.225,
    "cierre_anterior": 7.215,
    "fecha": "2026-12-24",
-   "precio_usd": 0.9218,
-   "precio_eur": 0.8602
+   "precio_usd": 0.9219,
+   "precio_eur": 0.8603
   },
   {
    "indice": "Hang Seng Composite",
@@ -17888,8 +17888,8 @@
    "cierre": 25.42,
    "cierre_anterior": 24.82,
    "fecha": "2026-12-24",
-   "precio_usd": 3.2433,
-   "precio_eur": 3.0266
+   "precio_usd": 3.2434,
+   "precio_eur": 3.0268
   },
   {
    "indice": "Hang Seng Composite",
@@ -17907,8 +17907,8 @@
    "cierre": 123.5,
    "cierre_anterior": 123.0,
    "fecha": "2026-12-24",
-   "precio_usd": 15.7572,
-   "precio_eur": 14.7046
+   "precio_usd": 15.7578,
+   "precio_eur": 14.7052
   },
   {
    "indice": "Hang Seng Composite",
@@ -17926,8 +17926,8 @@
    "cierre": 64.6,
    "cierre_anterior": 64.5,
    "fecha": "2026-12-24",
-   "precio_usd": 8.2422,
-   "precio_eur": 7.6916
+   "precio_usd": 8.2425,
+   "precio_eur": 7.6919
   },
   {
    "indice": "Hang Seng Composite",
@@ -17965,7 +17965,7 @@
    "cierre_anterior": 11.35,
    "fecha": "2026-12-24",
    "precio_usd": 1.4469,
-   "precio_eur": 1.3502
+   "precio_eur": 1.3503
   },
   {
    "indice": "Hang Seng Composite",
@@ -17983,8 +17983,8 @@
    "cierre": 28.66,
    "cierre_anterior": 28.32,
    "fecha": "2026-12-24",
-   "precio_usd": 3.6567,
-   "precio_eur": 3.4124
+   "precio_usd": 3.6568,
+   "precio_eur": 3.4125
   },
   {
    "indice": "Hang Seng Composite",
@@ -18002,8 +18002,8 @@
    "cierre": 22.04,
    "cierre_anterior": 21.9,
    "fecha": "2026-12-24",
-   "precio_usd": 2.812,
-   "precio_eur": 2.6242
+   "precio_usd": 2.8122,
+   "precio_eur": 2.6243
   },
   {
    "indice": "Hang Seng Composite",
@@ -18021,8 +18021,8 @@
    "cierre": 14.89,
    "cierre_anterior": 14.83,
    "fecha": "2026-12-24",
-   "precio_usd": 1.8998,
-   "precio_eur": 1.7729
+   "precio_usd": 1.8999,
+   "precio_eur": 1.773
   },
   {
    "indice": "Hang Seng Composite",
@@ -18040,8 +18040,8 @@
    "cierre": 106.4,
    "cierre_anterior": 105.6,
    "fecha": "2026-12-24",
-   "precio_usd": 13.5754,
-   "precio_eur": 12.6686
+   "precio_usd": 13.5759,
+   "precio_eur": 12.6691
   },
   {
    "indice": "Hang Seng Composite",
@@ -18059,7 +18059,7 @@
    "cierre": 3.115,
    "cierre_anterior": 3.02,
    "fecha": "2026-12-24",
-   "precio_usd": 0.3974,
+   "precio_usd": 0.3975,
    "precio_eur": 0.3709
   },
   {
@@ -18078,8 +18078,8 @@
    "cierre": 105.8,
    "cierre_anterior": 105.1,
    "fecha": "2026-12-24",
-   "precio_usd": 13.4989,
-   "precio_eur": 12.5971
+   "precio_usd": 13.4994,
+   "precio_eur": 12.5976
   },
   {
    "indice": "Hang Seng Composite",
@@ -18116,8 +18116,8 @@
    "cierre": 15.27,
    "cierre_anterior": 15.06,
    "fecha": "2026-12-24",
-   "precio_usd": 1.9483,
-   "precio_eur": 1.8181
+   "precio_usd": 1.9484,
+   "precio_eur": 1.8182
   },
   {
    "indice": "Hang Seng Composite",
@@ -18135,8 +18135,8 @@
    "cierre": 30.94,
    "cierre_anterior": 30.8,
    "fecha": "2026-12-24",
-   "precio_usd": 3.9476,
-   "precio_eur": 3.6839
+   "precio_usd": 3.9477,
+   "precio_eur": 3.684
   },
   {
    "indice": "Hang Seng Composite",
@@ -18154,8 +18154,8 @@
    "cierre": 14.13,
    "cierre_anterior": 13.94,
    "fecha": "2026-12-24",
-   "precio_usd": 1.8028,
-   "precio_eur": 1.6824
+   "precio_usd": 1.8029,
+   "precio_eur": 1.6825
   },
   {
    "indice": "Hang Seng Composite",
@@ -18173,8 +18173,8 @@
    "cierre": 31.16,
    "cierre_anterior": 31.1,
    "fecha": "2026-12-24",
-   "precio_usd": 3.9757,
-   "precio_eur": 3.7101
+   "precio_usd": 3.9758,
+   "precio_eur": 3.7102
   },
   {
    "indice": "Hang Seng Composite",
@@ -18212,7 +18212,7 @@
    "cierre_anterior": 2.515,
    "fecha": "2026-12-24",
    "precio_usd": 0.3209,
-   "precio_eur": 0.2994
+   "precio_eur": 0.2995
   },
   {
    "indice": "Hang Seng Composite",
@@ -18230,8 +18230,8 @@
    "cierre": 10.44,
    "cierre_anterior": 10.38,
    "fecha": "2026-12-24",
-   "precio_usd": 1.332,
-   "precio_eur": 1.243
+   "precio_usd": 1.3321,
+   "precio_eur": 1.2431
   },
   {
    "indice": "Hang Seng Composite",
@@ -18249,8 +18249,8 @@
    "cierre": 15.47,
    "cierre_anterior": 15.49,
    "fecha": "2026-12-24",
-   "precio_usd": 1.9738,
-   "precio_eur": 1.8419
+   "precio_usd": 1.9739,
+   "precio_eur": 1.842
   },
   {
    "indice": "Hang Seng Composite",
@@ -18268,8 +18268,8 @@
    "cierre": 259.0,
    "cierre_anterior": 241.0,
    "fecha": "2026-12-24",
-   "precio_usd": 33.0454,
-   "precio_eur": 30.838
+   "precio_usd": 33.0467,
+   "precio_eur": 30.8392
   },
   {
    "indice": "Hang Seng Composite",
@@ -18382,7 +18382,7 @@
    "cierre": 4.79,
    "cierre_anterior": 4.805,
    "fecha": "2026-12-24",
-   "precio_usd": 0.6111,
+   "precio_usd": 0.6112,
    "precio_eur": 0.5703
   },
   {
@@ -18420,8 +18420,8 @@
    "cierre": 15.5,
    "cierre_anterior": 15.22,
    "fecha": "2026-12-24",
-   "precio_usd": 1.9776,
-   "precio_eur": 1.8455
+   "precio_usd": 1.9777,
+   "precio_eur": 1.8456
   },
   {
    "indice": "Hang Seng Composite",
@@ -18440,7 +18440,7 @@
    "cierre_anterior": 5.52,
    "fecha": "2026-12-24",
    "precio_usd": 0.7062,
-   "precio_eur": 0.659
+   "precio_eur": 0.6591
   },
   {
    "indice": "Hang Seng Composite",
@@ -18477,8 +18477,8 @@
    "cierre": 11.86,
    "cierre_anterior": 11.98,
    "fecha": "2026-12-24",
-   "precio_usd": 1.5132,
-   "precio_eur": 1.4121
+   "precio_usd": 1.5133,
+   "precio_eur": 1.4122
   },
   {
    "indice": "Hang Seng Composite",
@@ -18496,8 +18496,8 @@
    "cierre": 6.29,
    "cierre_anterior": 6.33,
    "fecha": "2026-12-24",
-   "precio_usd": 0.8025,
-   "precio_eur": 0.7489
+   "precio_usd": 0.8026,
+   "precio_eur": 0.749
   },
   {
    "indice": "Hang Seng Composite",
@@ -18515,8 +18515,8 @@
    "cierre": 41.8,
    "cierre_anterior": 41.9,
    "fecha": "2026-12-24",
-   "precio_usd": 5.3332,
-   "precio_eur": 4.9769
+   "precio_usd": 5.3334,
+   "precio_eur": 4.9771
   },
   {
    "indice": "Hang Seng Composite",
@@ -18553,8 +18553,8 @@
    "cierre": 44.22,
    "cierre_anterior": 47.98,
    "fecha": "2026-12-24",
-   "precio_usd": 5.642,
-   "precio_eur": 5.2651
+   "precio_usd": 5.6422,
+   "precio_eur": 5.2653
   },
   {
    "indice": "Hang Seng Composite",
@@ -18572,8 +18572,8 @@
    "cierre": 16.37,
    "cierre_anterior": 16.49,
    "fecha": "2026-12-24",
-   "precio_usd": 2.0886,
-   "precio_eur": 1.9491
+   "precio_usd": 2.0887,
+   "precio_eur": 1.9492
   },
   {
    "indice": "Hang Seng Composite",
@@ -18648,8 +18648,8 @@
    "cierre": 39.52,
    "cierre_anterior": 39.38,
    "fecha": "2026-12-24",
-   "precio_usd": 5.0423,
-   "precio_eur": 4.7055
+   "precio_usd": 5.0425,
+   "precio_eur": 4.7057
   },
   {
    "indice": "Hang Seng Composite",
@@ -18667,8 +18667,8 @@
    "cierre": 57.0,
    "cierre_anterior": 56.55,
    "fecha": "2026-12-24",
-   "precio_usd": 7.2725,
-   "precio_eur": 6.7867
+   "precio_usd": 7.2728,
+   "precio_eur": 6.787
   },
   {
    "indice": "Hang Seng Composite",
@@ -18686,8 +18686,8 @@
    "cierre": 26.04,
    "cierre_anterior": 25.34,
    "fecha": "2026-12-24",
-   "precio_usd": 3.3224,
-   "precio_eur": 3.1005
+   "precio_usd": 3.3225,
+   "precio_eur": 3.1006
   },
   {
    "indice": "Hang Seng Composite",
@@ -18724,8 +18724,8 @@
    "cierre": 41.98,
    "cierre_anterior": 42.3,
    "fecha": "2026-12-24",
-   "precio_usd": 5.3562,
-   "precio_eur": 4.9984
+   "precio_usd": 5.3564,
+   "precio_eur": 4.9986
   },
   {
    "indice": "Hang Seng Composite",
@@ -18800,8 +18800,8 @@
    "cierre": 73.1,
    "cierre_anterior": 73.05,
    "fecha": "2026-12-24",
-   "precio_usd": 9.3267,
-   "precio_eur": 8.7037
+   "precio_usd": 9.3271,
+   "precio_eur": 8.704
   },
   {
    "indice": "Hang Seng Composite",
@@ -18838,8 +18838,8 @@
    "cierre": 44.06,
    "cierre_anterior": 44.26,
    "fecha": "2026-12-24",
-   "precio_usd": 5.6215,
-   "precio_eur": 5.246
+   "precio_usd": 5.6218,
+   "precio_eur": 5.2462
   },
   {
    "indice": "Hang Seng Composite",
@@ -18857,8 +18857,8 @@
    "cierre": 4.67,
    "cierre_anterior": 4.6,
    "fecha": "2026-12-24",
-   "precio_usd": 0.5958,
-   "precio_eur": 0.556
+   "precio_usd": 0.5959,
+   "precio_eur": 0.5561
   },
   {
    "indice": "Hang Seng Composite",
@@ -18896,7 +18896,7 @@
    "cierre_anterior": 4.96,
    "fecha": "2026-12-24",
    "precio_usd": 0.6507,
-   "precio_eur": 0.6072
+   "precio_eur": 0.6073
   },
   {
    "indice": "Hang Seng Composite",
@@ -18914,8 +18914,8 @@
    "cierre": 54.75,
    "cierre_anterior": 55.2,
    "fecha": "2026-12-24",
-   "precio_usd": 6.9855,
-   "precio_eur": 6.5188
+   "precio_usd": 6.9857,
+   "precio_eur": 6.5191
   },
   {
    "indice": "Hang Seng Composite",
@@ -18952,8 +18952,8 @@
    "cierre": 35.92,
    "cierre_anterior": 35.82,
    "fecha": "2026-12-24",
-   "precio_usd": 4.583,
-   "precio_eur": 4.2768
+   "precio_usd": 4.5832,
+   "precio_eur": 4.277
   },
   {
    "indice": "Hang Seng Composite",
@@ -18971,7 +18971,7 @@
    "cierre": 5.235,
    "cierre_anterior": 5.19,
    "fecha": "2026-12-24",
-   "precio_usd": 0.6679,
+   "precio_usd": 0.668,
    "precio_eur": 0.6233
   },
   {
@@ -18990,8 +18990,8 @@
    "cierre": 67.6,
    "cierre_anterior": 66.8,
    "fecha": "2026-12-24",
-   "precio_usd": 8.625,
-   "precio_eur": 8.0488
+   "precio_usd": 8.6253,
+   "precio_eur": 8.0491
   },
   {
    "indice": "Hang Seng Composite",
@@ -19066,8 +19066,8 @@
    "cierre": 23.34,
    "cierre_anterior": 23.26,
    "fecha": "2026-12-24",
-   "precio_usd": 2.9779,
-   "precio_eur": 2.779
+   "precio_usd": 2.978,
+   "precio_eur": 2.7791
   },
   {
    "indice": "Hang Seng Composite",
@@ -19104,8 +19104,8 @@
    "cierre": 17.03,
    "cierre_anterior": 17.47,
    "fecha": "2026-12-24",
-   "precio_usd": 2.1728,
-   "precio_eur": 2.0277
+   "precio_usd": 2.1729,
+   "precio_eur": 2.0278
   },
   {
    "indice": "Hang Seng Composite",
@@ -19123,8 +19123,8 @@
    "cierre": 7.79,
    "cierre_anterior": 7.53,
    "fecha": "2026-12-24",
-   "precio_usd": 0.9939,
-   "precio_eur": 0.9275
+   "precio_usd": 0.994,
+   "precio_eur": 0.9276
   },
   {
    "indice": "Hang Seng Composite",
@@ -19142,7 +19142,7 @@
    "cierre": 21.24,
    "cierre_anterior": 20.9,
    "fecha": "2026-12-24",
-   "precio_usd": 2.71,
+   "precio_usd": 2.7101,
    "precio_eur": 2.529
   },
   {
@@ -19181,7 +19181,7 @@
    "cierre_anterior": 7.93,
    "fecha": "2026-12-24",
    "precio_usd": 1.0182,
-   "precio_eur": 0.9501
+   "precio_eur": 0.9502
   },
   {
    "indice": "Hang Seng Composite",
@@ -19199,8 +19199,8 @@
    "cierre": 35.72,
    "cierre_anterior": 35.18,
    "fecha": "2026-12-24",
-   "precio_usd": 4.5575,
-   "precio_eur": 4.253
+   "precio_usd": 4.5576,
+   "precio_eur": 4.2532
   },
   {
    "indice": "Hang Seng Composite",
@@ -19218,8 +19218,8 @@
    "cierre": 20.48,
    "cierre_anterior": 19.96,
    "fecha": "2026-12-24",
-   "precio_usd": 2.613,
-   "precio_eur": 2.4385
+   "precio_usd": 2.6131,
+   "precio_eur": 2.4386
   },
   {
    "indice": "Hang Seng Composite",
@@ -19238,7 +19238,7 @@
    "cierre_anterior": 4.985,
    "fecha": "2026-12-24",
    "precio_usd": 0.6354,
-   "precio_eur": 0.5929
+   "precio_eur": 0.593
   },
   {
    "indice": "Hang Seng Composite",
@@ -19256,7 +19256,7 @@
    "cierre": 3.34,
    "cierre_anterior": 3.285,
    "fecha": "2026-12-24",
-   "precio_usd": 0.4261,
+   "precio_usd": 0.4262,
    "precio_eur": 0.3977
   },
   {
@@ -19294,8 +19294,8 @@
    "cierre": 53.95,
    "cierre_anterior": 52.85,
    "fecha": "2026-12-24",
-   "precio_usd": 6.8834,
-   "precio_eur": 6.4236
+   "precio_usd": 6.8837,
+   "precio_eur": 6.4238
   },
   {
    "indice": "Hang Seng Composite",
@@ -19313,8 +19313,8 @@
    "cierre": 22.82,
    "cierre_anterior": 22.9,
    "fecha": "2026-12-24",
-   "precio_usd": 2.9116,
-   "precio_eur": 2.7171
+   "precio_usd": 2.9117,
+   "precio_eur": 2.7172
   },
   {
    "indice": "Hang Seng Composite",
@@ -19332,8 +19332,8 @@
    "cierre": 8.32,
    "cierre_anterior": 8.47,
    "fecha": "2026-12-24",
-   "precio_usd": 1.0615,
-   "precio_eur": 0.9906
+   "precio_usd": 1.0616,
+   "precio_eur": 0.9907
   },
   {
    "indice": "Hang Seng Composite",
@@ -19351,7 +19351,7 @@
    "cierre": 13.64,
    "cierre_anterior": 13.69,
    "fecha": "2026-12-24",
-   "precio_usd": 1.7403,
+   "precio_usd": 1.7404,
    "precio_eur": 1.6241
   },
   {
@@ -19370,8 +19370,8 @@
    "cierre": 38.16,
    "cierre_anterior": 36.94,
    "fecha": "2026-12-24",
-   "precio_usd": 4.8688,
-   "precio_eur": 4.5435
+   "precio_usd": 4.869,
+   "precio_eur": 4.5437
   },
   {
    "indice": "Hang Seng Composite",
@@ -19389,8 +19389,8 @@
    "cierre": 16.71,
    "cierre_anterior": 16.9,
    "fecha": "2026-12-24",
-   "precio_usd": 2.132,
-   "precio_eur": 1.9896
+   "precio_usd": 2.1321,
+   "precio_eur": 1.9897
   },
   {
    "indice": "Hang Seng Composite",
@@ -19408,7 +19408,7 @@
    "cierre": 9.455,
    "cierre_anterior": 9.29,
    "fecha": "2026-12-24",
-   "precio_usd": 1.2063,
+   "precio_usd": 1.2064,
    "precio_eur": 1.1258
   },
   {
@@ -19427,8 +19427,8 @@
    "cierre": 44.64,
    "cierre_anterior": 46.38,
    "fecha": "2026-12-24",
-   "precio_usd": 5.6955,
-   "precio_eur": 5.3151
+   "precio_usd": 5.6958,
+   "precio_eur": 5.3153
   },
   {
    "indice": "Hang Seng Composite",
@@ -19465,8 +19465,8 @@
    "cierre": 42.68,
    "cierre_anterior": 40.04,
    "fecha": "2026-12-24",
-   "precio_usd": 5.4455,
-   "precio_eur": 5.0817
+   "precio_usd": 5.4457,
+   "precio_eur": 5.0819
   },
   {
    "indice": "Hang Seng Composite",
@@ -19485,7 +19485,7 @@
    "cierre_anterior": 5.445,
    "fecha": "2026-12-24",
    "precio_usd": 0.7062,
-   "precio_eur": 0.659
+   "precio_eur": 0.6591
   },
   {
    "indice": "Hang Seng Composite",
@@ -19541,8 +19541,8 @@
    "cierre": 16.13,
    "cierre_anterior": 16.39,
    "fecha": "2026-12-24",
-   "precio_usd": 2.058,
-   "precio_eur": 1.9205
+   "precio_usd": 2.0581,
+   "precio_eur": 1.9206
   },
   {
    "indice": "Hang Seng Composite",
@@ -19579,8 +19579,8 @@
    "cierre": 41.9,
    "cierre_anterior": 42.5,
    "fecha": "2026-12-24",
-   "precio_usd": 5.346,
-   "precio_eur": 4.9888
+   "precio_usd": 5.3462,
+   "precio_eur": 4.989
   },
   {
    "indice": "Hang Seng Composite",
@@ -19617,8 +19617,8 @@
    "cierre": 8.845,
    "cierre_anterior": 8.85,
    "fecha": "2026-12-24",
-   "precio_usd": 1.1285,
-   "precio_eur": 1.0531
+   "precio_usd": 1.1286,
+   "precio_eur": 1.0532
   },
   {
    "indice": "Hang Seng Composite",
@@ -19637,7 +19637,7 @@
    "cierre_anterior": 5.78,
    "fecha": "2026-12-24",
    "precio_usd": 0.719,
-   "precio_eur": 0.6709
+   "precio_eur": 0.671
   },
   {
    "indice": "Hang Seng Composite",
@@ -19655,8 +19655,8 @@
    "cierre": 299.0,
    "cierre_anterior": 301.4,
    "fecha": "2026-12-24",
-   "precio_usd": 38.1489,
-   "precio_eur": 35.6006
+   "precio_usd": 38.1504,
+   "precio_eur": 35.602
   },
   {
    "indice": "Hang Seng Composite",
@@ -19674,8 +19674,8 @@
    "cierre": 19.9,
    "cierre_anterior": 19.97,
    "fecha": "2026-12-24",
-   "precio_usd": 2.539,
-   "precio_eur": 2.3694
+   "precio_usd": 2.5391,
+   "precio_eur": 2.3695
   },
   {
    "indice": "Hang Seng Composite",
@@ -19694,7 +19694,7 @@
    "cierre_anterior": 15.4,
    "fecha": "2026-12-24",
    "precio_usd": 1.9751,
-   "precio_eur": 1.8431
+   "precio_eur": 1.8432
   },
   {
    "indice": "Hang Seng Composite",
@@ -19712,8 +19712,8 @@
    "cierre": 32.72,
    "cierre_anterior": 33.28,
    "fecha": "2026-12-24",
-   "precio_usd": 4.1747,
-   "precio_eur": 3.8958
+   "precio_usd": 4.1749,
+   "precio_eur": 3.896
   },
   {
    "indice": "Hang Seng Composite",
@@ -19751,7 +19751,7 @@
    "cierre_anterior": 16.53,
    "fecha": "2026-12-24",
    "precio_usd": 2.1129,
-   "precio_eur": 1.9717
+   "precio_eur": 1.9718
   },
   {
    "indice": "Hang Seng Composite",
@@ -19789,7 +19789,7 @@
    "cierre_anterior": 5.08,
    "fecha": "2026-12-24",
    "precio_usd": 0.6488,
-   "precio_eur": 0.6054
+   "precio_eur": 0.6055
   },
   {
    "indice": "Hang Seng Composite",
@@ -19807,8 +19807,8 @@
    "cierre": 26.94,
    "cierre_anterior": 26.36,
    "fecha": "2026-12-24",
-   "precio_usd": 3.4372,
-   "precio_eur": 3.2076
+   "precio_usd": 3.4374,
+   "precio_eur": 3.2077
   },
   {
    "indice": "Hang Seng Composite",
@@ -19826,7 +19826,7 @@
    "cierre": 3.01,
    "cierre_anterior": 3.005,
    "fecha": "2026-12-24",
-   "precio_usd": 0.384,
+   "precio_usd": 0.3841,
    "precio_eur": 0.3584
   },
   {
@@ -19845,8 +19845,8 @@
    "cierre": 85.35,
    "cierre_anterior": 84.75,
    "fecha": "2026-12-24",
-   "precio_usd": 10.8897,
-   "precio_eur": 10.1622
+   "precio_usd": 10.8901,
+   "precio_eur": 10.1626
   },
   {
    "indice": "Hang Seng Composite",
@@ -19864,8 +19864,8 @@
    "cierre": 25.22,
    "cierre_anterior": 24.7,
    "fecha": "2026-12-24",
-   "precio_usd": 3.2178,
-   "precio_eur": 3.0028
+   "precio_usd": 3.2179,
+   "precio_eur": 3.0029
   },
   {
    "indice": "Hang Seng Composite",
@@ -19902,7 +19902,7 @@
    "cierre": 3.34,
    "cierre_anterior": 3.25,
    "fecha": "2026-12-24",
-   "precio_usd": 0.4261,
+   "precio_usd": 0.4262,
    "precio_eur": 0.3977
   },
   {
@@ -19921,8 +19921,8 @@
    "cierre": 16.22,
    "cierre_anterior": 15.89,
    "fecha": "2026-12-24",
-   "precio_usd": 2.0695,
-   "precio_eur": 1.9312
+   "precio_usd": 2.0696,
+   "precio_eur": 1.9313
   },
   {
    "indice": "Hang Seng Composite",
@@ -19940,8 +19940,8 @@
    "cierre": 36.7,
    "cierre_anterior": 36.22,
    "fecha": "2026-12-24",
-   "precio_usd": 4.6825,
-   "precio_eur": 4.3697
+   "precio_usd": 4.6827,
+   "precio_eur": 4.3699
   },
   {
    "indice": "Hang Seng Composite",
@@ -19978,7 +19978,7 @@
    "cierre": 11.48,
    "cierre_anterior": 11.43,
    "fecha": "2026-12-24",
-   "precio_usd": 1.4647,
+   "precio_usd": 1.4648,
    "precio_eur": 1.3669
   },
   {
@@ -20054,8 +20054,8 @@
    "cierre": 164.6,
    "cierre_anterior": 173.8,
    "fecha": "2026-12-24",
-   "precio_usd": 21.0011,
-   "precio_eur": 19.5982
+   "precio_usd": 21.0019,
+   "precio_eur": 19.5989
   },
   {
    "indice": "Hang Seng Composite",
@@ -20073,8 +20073,8 @@
    "cierre": 39.02,
    "cierre_anterior": 39.42,
    "fecha": "2026-12-24",
-   "precio_usd": 4.9785,
-   "precio_eur": 4.6459
+   "precio_usd": 4.9787,
+   "precio_eur": 4.6461
   },
   {
    "indice": "Hang Seng Composite",
@@ -20092,8 +20092,8 @@
    "cierre": 17.47,
    "cierre_anterior": 17.45,
    "fecha": "2026-12-24",
-   "precio_usd": 2.229,
-   "precio_eur": 2.0801
+   "precio_usd": 2.2291,
+   "precio_eur": 2.0802
   },
   {
    "indice": "Hang Seng Composite",
@@ -20130,8 +20130,8 @@
    "cierre": 20.96,
    "cierre_anterior": 20.76,
    "fecha": "2026-12-24",
-   "precio_usd": 2.6743,
-   "precio_eur": 2.4956
+   "precio_usd": 2.6744,
+   "precio_eur": 2.4957
   },
   {
    "indice": "Hang Seng Composite",
@@ -20206,7 +20206,7 @@
    "cierre": 12.56,
    "cierre_anterior": 12.64,
    "fecha": "2026-12-24",
-   "precio_usd": 1.6025,
+   "precio_usd": 1.6026,
    "precio_eur": 1.4955
   },
   {
@@ -20225,8 +20225,8 @@
    "cierre": 14.42,
    "cierre_anterior": 14.4,
    "fecha": "2026-12-24",
-   "precio_usd": 1.8398,
-   "precio_eur": 1.7169
+   "precio_usd": 1.8399,
+   "precio_eur": 1.717
   },
   {
    "indice": "Hang Seng Composite",
@@ -20244,8 +20244,8 @@
    "cierre": 33.06,
    "cierre_anterior": 33.64,
    "fecha": "2026-12-24",
-   "precio_usd": 4.2181,
-   "precio_eur": 3.9363
+   "precio_usd": 4.2182,
+   "precio_eur": 3.9365
   },
   {
    "indice": "Hang Seng Composite",
@@ -20282,7 +20282,7 @@
    "cierre": 18.24,
    "cierre_anterior": 18.27,
    "fecha": "2026-12-24",
-   "precio_usd": 2.3272,
+   "precio_usd": 2.3273,
    "precio_eur": 2.1718
   },
   {
@@ -20321,7 +20321,7 @@
    "cierre_anterior": 9.6,
    "fecha": "2026-12-24",
    "precio_usd": 1.2236,
-   "precio_eur": 1.1418
+   "precio_eur": 1.1419
   },
   {
    "indice": "Hang Seng Composite",
@@ -20377,8 +20377,8 @@
    "cierre": 21.28,
    "cierre_anterior": 21.02,
    "fecha": "2026-12-24",
-   "precio_usd": 2.7151,
-   "precio_eur": 2.5337
+   "precio_usd": 2.7152,
+   "precio_eur": 2.5338
   },
   {
    "indice": "Hang Seng Composite",
@@ -20396,8 +20396,8 @@
    "cierre": 35.12,
    "cierre_anterior": 36.36,
    "fecha": "2026-12-24",
-   "precio_usd": 4.4809,
-   "precio_eur": 4.1816
+   "precio_usd": 4.4811,
+   "precio_eur": 4.1817
   },
   {
    "indice": "Hang Seng Composite",
@@ -20434,8 +20434,8 @@
    "cierre": 24.44,
    "cierre_anterior": 24.5,
    "fecha": "2026-12-24",
-   "precio_usd": 3.1183,
-   "precio_eur": 2.91
+   "precio_usd": 3.1184,
+   "precio_eur": 2.9101
   },
   {
    "indice": "Hang Seng Composite",
@@ -20472,8 +20472,8 @@
    "cierre": 33.12,
    "cierre_anterior": 32.82,
    "fecha": "2026-12-24",
-   "precio_usd": 4.2257,
-   "precio_eur": 3.9435
+   "precio_usd": 4.2259,
+   "precio_eur": 3.9436
   },
   {
    "indice": "Hang Seng Composite",
@@ -20567,8 +20567,8 @@
    "cierre": 48.76,
    "cierre_anterior": 48.28,
    "fecha": "2026-12-24",
-   "precio_usd": 6.2212,
-   "precio_eur": 5.8056
+   "precio_usd": 6.2215,
+   "precio_eur": 5.8059
   },
   {
    "indice": "Hang Seng Composite",
@@ -20605,8 +20605,8 @@
    "cierre": 36.64,
    "cierre_anterior": 35.12,
    "fecha": "2026-12-24",
-   "precio_usd": 4.6748,
-   "precio_eur": 4.3626
+   "precio_usd": 4.675,
+   "precio_eur": 4.3627
   },
   {
    "indice": "Hang Seng Composite",
@@ -20624,8 +20624,8 @@
    "cierre": 79.75,
    "cierre_anterior": 79.25,
    "fecha": "2026-12-24",
-   "precio_usd": 10.1752,
-   "precio_eur": 9.4955
+   "precio_usd": 10.1756,
+   "precio_eur": 9.4958
   },
   {
    "indice": "Hang Seng Composite",
@@ -20643,8 +20643,8 @@
    "cierre": 23.62,
    "cierre_anterior": 22.9,
    "fecha": "2026-12-24",
-   "precio_usd": 3.0136,
-   "precio_eur": 2.8123
+   "precio_usd": 3.0138,
+   "precio_eur": 2.8124
   },
   {
    "indice": "Hang Seng Composite",
@@ -20700,8 +20700,8 @@
    "cierre": 23.46,
    "cierre_anterior": 22.06,
    "fecha": "2026-12-24",
-   "precio_usd": 2.9932,
-   "precio_eur": 2.7933
+   "precio_usd": 2.9933,
+   "precio_eur": 2.7934
   },
   {
    "indice": "Hang Seng Composite",
@@ -20719,8 +20719,8 @@
    "cierre": 166.0,
    "cierre_anterior": 166.3,
    "fecha": "2026-12-24",
-   "precio_usd": 21.1797,
-   "precio_eur": 19.7649
+   "precio_usd": 21.1805,
+   "precio_eur": 19.7656
   },
   {
    "indice": "Hang Seng Composite",
@@ -20738,8 +20738,8 @@
    "cierre": 59.25,
    "cierre_anterior": 58.9,
    "fecha": "2026-12-24",
-   "precio_usd": 7.5596,
-   "precio_eur": 7.0546
+   "precio_usd": 7.5599,
+   "precio_eur": 7.0549
   },
   {
    "indice": "Hang Seng Composite",
@@ -20776,8 +20776,8 @@
    "cierre": 190.0,
    "cierre_anterior": 190.8,
    "fecha": "2026-12-24",
-   "precio_usd": 24.2418,
-   "precio_eur": 22.6225
+   "precio_usd": 24.2427,
+   "precio_eur": 22.6233
   },
   {
    "indice": "Hang Seng Composite",
@@ -20795,8 +20795,8 @@
    "cierre": 143.2,
    "cierre_anterior": 140.9,
    "fecha": "2026-12-24",
-   "precio_usd": 18.2707,
-   "precio_eur": 17.0502
+   "precio_usd": 18.2714,
+   "precio_eur": 17.0508
   },
   {
    "indice": "Hang Seng Composite",
@@ -20833,7 +20833,7 @@
    "cierre": 9.99,
    "cierre_anterior": 10.13,
    "fecha": "2026-12-24",
-   "precio_usd": 1.2746,
+   "precio_usd": 1.2747,
    "precio_eur": 1.1895
   },
   {
@@ -20852,8 +20852,8 @@
    "cierre": 29.44,
    "cierre_anterior": 27.14,
    "fecha": "2026-12-24",
-   "precio_usd": 3.7562,
-   "precio_eur": 3.5053
+   "precio_usd": 3.7563,
+   "precio_eur": 3.5054
   },
   {
    "indice": "Hang Seng Composite",
@@ -20891,7 +20891,7 @@
    "cierre_anterior": 2.285,
    "fecha": "2026-12-24",
    "precio_usd": 0.2947,
-   "precio_eur": 0.275
+   "precio_eur": 0.2751
   },
   {
    "indice": "Hang Seng Composite",
@@ -20909,8 +20909,8 @@
    "cierre": 77.35,
    "cierre_anterior": 76.75,
    "fecha": "2026-12-24",
-   "precio_usd": 9.869,
-   "precio_eur": 9.2097
+   "precio_usd": 9.8693,
+   "precio_eur": 9.2101
   },
   {
    "indice": "Hang Seng Composite",
@@ -20928,7 +20928,7 @@
    "cierre": 8.885,
    "cierre_anterior": 8.815,
    "fecha": "2026-12-24",
-   "precio_usd": 1.1336,
+   "precio_usd": 1.1337,
    "precio_eur": 1.0579
   },
   {
@@ -20947,7 +20947,7 @@
    "cierre": 8.055,
    "cierre_anterior": 8.055,
    "fecha": "2026-12-24",
-   "precio_usd": 1.0277,
+   "precio_usd": 1.0278,
    "precio_eur": 0.9591
   },
   {
@@ -21004,7 +21004,7 @@
    "cierre": 16.1,
    "cierre_anterior": 15.93,
    "fecha": "2026-12-24",
-   "precio_usd": 2.0542,
+   "precio_usd": 2.0543,
    "precio_eur": 1.917
   },
   {
@@ -21062,7 +21062,7 @@
    "cierre_anterior": 5.18,
    "fecha": "2026-12-24",
    "precio_usd": 0.6788,
-   "precio_eur": 0.6334
+   "precio_eur": 0.6335
   },
   {
    "indice": "Hang Seng Composite",
@@ -21081,7 +21081,7 @@
    "cierre_anterior": 8.42,
    "fecha": "2026-12-24",
    "precio_usd": 1.1024,
-   "precio_eur": 1.0287
+   "precio_eur": 1.0288
   },
   {
    "indice": "Hang Seng Composite",
@@ -21137,8 +21137,8 @@
    "cierre": 21.18,
    "cierre_anterior": 21.18,
    "fecha": "2026-12-24",
-   "precio_usd": 2.7023,
-   "precio_eur": 2.5218
+   "precio_usd": 2.7024,
+   "precio_eur": 2.5219
   },
   {
    "indice": "Hang Seng Composite",
@@ -21156,8 +21156,8 @@
    "cierre": 113.6,
    "cierre_anterior": 113.3,
    "fecha": "2026-12-24",
-   "precio_usd": 14.494,
-   "precio_eur": 13.5258
+   "precio_usd": 14.4946,
+   "precio_eur": 13.5264
   },
   {
    "indice": "Hang Seng Composite",
@@ -21175,8 +21175,8 @@
    "cierre": 68.05,
    "cierre_anterior": 66.05,
    "fecha": "2026-12-24",
-   "precio_usd": 8.6824,
-   "precio_eur": 8.1024
+   "precio_usd": 8.6827,
+   "precio_eur": 8.1027
   },
   {
    "indice": "Hang Seng Composite",
@@ -21194,8 +21194,8 @@
    "cierre": 52.6,
    "cierre_anterior": 50.65,
    "fecha": "2026-12-24",
-   "precio_usd": 6.7112,
-   "precio_eur": 6.2628
+   "precio_usd": 6.7114,
+   "precio_eur": 6.2631
   },
   {
    "indice": "Hang Seng Composite",
@@ -21213,8 +21213,8 @@
    "cierre": 474.4,
    "cierre_anterior": 472.2,
    "fecha": "2026-12-24",
-   "precio_usd": 60.528,
-   "precio_eur": 56.4847
+   "precio_usd": 60.5303,
+   "precio_eur": 56.4869
   },
   {
    "indice": "Hang Seng Composite",
@@ -21232,8 +21232,8 @@
    "cierre": 24.58,
    "cierre_anterior": 24.6,
    "fecha": "2026-12-24",
-   "precio_usd": 3.1361,
-   "precio_eur": 2.9266
+   "precio_usd": 3.1362,
+   "precio_eur": 2.9267
   },
   {
    "indice": "Hang Seng Composite",
@@ -21251,8 +21251,8 @@
    "cierre": 38.82,
    "cierre_anterior": 39.0,
    "fecha": "2026-12-24",
-   "precio_usd": 4.953,
-   "precio_eur": 4.6221
+   "precio_usd": 4.9532,
+   "precio_eur": 4.6223
   },
   {
    "indice": "Hang Seng Composite",
@@ -21270,7 +21270,7 @@
    "cierre": 9.555,
    "cierre_anterior": 9.45,
    "fecha": "2026-12-24",
-   "precio_usd": 1.2191,
+   "precio_usd": 1.2192,
    "precio_eur": 1.1377
   },
   {
@@ -21289,8 +21289,8 @@
    "cierre": 33.2,
    "cierre_anterior": 30.56,
    "fecha": "2026-12-24",
-   "precio_usd": 4.2359,
-   "precio_eur": 3.953
+   "precio_usd": 4.2361,
+   "precio_eur": 3.9531
   },
   {
    "indice": "Hang Seng Composite",
@@ -21308,8 +21308,8 @@
    "cierre": 43.7,
    "cierre_anterior": 43.72,
    "fecha": "2026-12-24",
-   "precio_usd": 5.5756,
-   "precio_eur": 5.2032
+   "precio_usd": 5.5758,
+   "precio_eur": 5.2034
   },
   {
    "indice": "Hang Seng Composite",
@@ -21327,7 +21327,7 @@
    "cierre": 3.01,
    "cierre_anterior": 2.94,
    "fecha": "2026-12-24",
-   "precio_usd": 0.384,
+   "precio_usd": 0.3841,
    "precio_eur": 0.3584
   },
   {
@@ -21346,8 +21346,8 @@
    "cierre": 51.25,
    "cierre_anterior": 50.85,
    "fecha": "2026-12-24",
-   "precio_usd": 6.5389,
-   "precio_eur": 6.1021
+   "precio_usd": 6.5392,
+   "precio_eur": 6.1023
   },
   {
    "indice": "Hang Seng Composite",
@@ -21365,8 +21365,8 @@
    "cierre": 21.7,
    "cierre_anterior": 21.74,
    "fecha": "2026-12-24",
-   "precio_usd": 2.7687,
-   "precio_eur": 2.5837
+   "precio_usd": 2.7688,
+   "precio_eur": 2.5838
   },
   {
    "indice": "Hang Seng Composite",
@@ -21384,7 +21384,7 @@
    "cierre": 17.05,
    "cierre_anterior": 16.98,
    "fecha": "2026-12-24",
-   "precio_usd": 2.1754,
+   "precio_usd": 2.1755,
    "precio_eur": 2.0301
   },
   {
@@ -21403,8 +21403,8 @@
    "cierre": 13.01,
    "cierre_anterior": 12.99,
    "fecha": "2026-12-24",
-   "precio_usd": 1.6599,
-   "precio_eur": 1.549
+   "precio_usd": 1.66,
+   "precio_eur": 1.5491
   },
   {
    "indice": "Hang Seng Composite",
@@ -21422,8 +21422,8 @@
    "cierre": 6.065,
    "cierre_anterior": 5.93,
    "fecha": "2026-12-24",
-   "precio_usd": 0.7738,
-   "precio_eur": 0.7221
+   "precio_usd": 0.7739,
+   "precio_eur": 0.7222
   },
   {
    "indice": "Hang Seng Composite",
@@ -21441,7 +21441,7 @@
    "cierre": 16.2,
    "cierre_anterior": 16.56,
    "fecha": "2026-12-24",
-   "precio_usd": 2.0669,
+   "precio_usd": 2.067,
    "precio_eur": 1.9289
   },
   {
@@ -21460,8 +21460,8 @@
    "cierre": 21.14,
    "cierre_anterior": 20.88,
    "fecha": "2026-12-24",
-   "precio_usd": 2.6972,
-   "precio_eur": 2.517
+   "precio_usd": 2.6973,
+   "precio_eur": 2.5171
   },
   {
    "indice": "Hang Seng Composite",
@@ -21499,7 +21499,7 @@
    "cierre_anterior": 13.5,
    "fecha": "2026-12-24",
    "precio_usd": 1.7416,
-   "precio_eur": 1.6252
+   "precio_eur": 1.6253
   },
   {
    "indice": "Hang Seng Composite",
@@ -21536,8 +21536,8 @@
    "cierre": 201.8,
    "cierre_anterior": 198.4,
    "fecha": "2026-12-24",
-   "precio_usd": 25.7473,
-   "precio_eur": 24.0274
+   "precio_usd": 25.7483,
+   "precio_eur": 24.0283
   },
   {
    "indice": "Hang Seng Composite",
@@ -21555,8 +21555,8 @@
    "cierre": 18.31,
    "cierre_anterior": 18.29,
    "fecha": "2026-12-24",
-   "precio_usd": 2.3361,
-   "precio_eur": 2.1801
+   "precio_usd": 2.3362,
+   "precio_eur": 2.1802
   },
   {
    "indice": "Hang Seng Composite",
@@ -21574,8 +21574,8 @@
    "cierre": 95.75,
    "cierre_anterior": 93.15,
    "fecha": "2026-12-24",
-   "precio_usd": 12.2166,
-   "precio_eur": 11.4005
+   "precio_usd": 12.2171,
+   "precio_eur": 11.401
   },
   {
    "indice": "Hang Seng Composite",
@@ -21612,8 +21612,8 @@
    "cierre": 66.85,
    "cierre_anterior": 65.2,
    "fecha": "2026-12-24",
-   "precio_usd": 8.5293,
-   "precio_eur": 7.9595
+   "precio_usd": 8.5296,
+   "precio_eur": 7.9598
   },
   {
    "indice": "Hang Seng Composite",
@@ -21632,7 +21632,7 @@
    "cierre_anterior": 6.19,
    "fecha": "2026-12-24",
    "precio_usd": 0.7853,
-   "precio_eur": 0.7328
+   "precio_eur": 0.7329
   },
   {
    "indice": "Hang Seng Composite",
@@ -21650,8 +21650,8 @@
    "cierre": 44.82,
    "cierre_anterior": 44.7,
    "fecha": "2026-12-24",
-   "precio_usd": 5.7185,
-   "precio_eur": 5.3365
+   "precio_usd": 5.7187,
+   "precio_eur": 5.3367
   },
   {
    "indice": "Hang Seng Composite",
@@ -21669,8 +21669,8 @@
    "cierre": 47.68,
    "cierre_anterior": 46.14,
    "fecha": "2026-12-24",
-   "precio_usd": 6.0834,
-   "precio_eur": 5.677
+   "precio_usd": 6.0837,
+   "precio_eur": 5.6773
   },
   {
    "indice": "Hang Seng Composite",
@@ -21688,8 +21688,8 @@
    "cierre": 51.9,
    "cierre_anterior": 52.3,
    "fecha": "2026-12-24",
-   "precio_usd": 6.6218,
-   "precio_eur": 6.1795
+   "precio_usd": 6.6221,
+   "precio_eur": 6.1797
   },
   {
    "indice": "Hang Seng Composite",
@@ -21707,8 +21707,8 @@
    "cierre": 50.05,
    "cierre_anterior": 50.5,
    "fecha": "2026-12-24",
-   "precio_usd": 6.3858,
-   "precio_eur": 5.9592
+   "precio_usd": 6.386,
+   "precio_eur": 5.9595
   },
   {
    "indice": "Hang Seng Composite",
@@ -21726,7 +21726,7 @@
    "cierre": 18.77,
    "cierre_anterior": 17.37,
    "fecha": "2026-12-24",
-   "precio_usd": 2.3948,
+   "precio_usd": 2.3949,
    "precio_eur": 2.2349
   },
   {
@@ -21783,8 +21783,8 @@
    "cierre": 96.7,
    "cierre_anterior": 96.9,
    "fecha": "2026-12-24",
-   "precio_usd": 12.3378,
-   "precio_eur": 11.5136
+   "precio_usd": 12.3383,
+   "precio_eur": 11.5141
   },
   {
    "indice": "Hang Seng Composite",
@@ -21821,7 +21821,7 @@
    "cierre": 14.27,
    "cierre_anterior": 13.98,
    "fecha": "2026-12-24",
-   "precio_usd": 1.8207,
+   "precio_usd": 1.8208,
    "precio_eur": 1.6991
   },
   {
@@ -21840,8 +21840,8 @@
    "cierre": 89.45,
    "cierre_anterior": 85.45,
    "fecha": "2026-12-24",
-   "precio_usd": 11.4128,
-   "precio_eur": 10.6504
+   "precio_usd": 11.4132,
+   "precio_eur": 10.6508
   },
   {
    "indice": "Hang Seng Composite",
@@ -21859,8 +21859,8 @@
    "cierre": 38.34,
    "cierre_anterior": 38.34,
    "fecha": "2026-12-24",
-   "precio_usd": 4.8917,
-   "precio_eur": 4.565
+   "precio_usd": 4.8919,
+   "precio_eur": 4.5651
   },
   {
    "indice": "Hang Seng Composite",
@@ -21897,8 +21897,8 @@
    "cierre": 470.6,
    "cierre_anterior": 452.6,
    "fecha": "2026-12-24",
-   "precio_usd": 60.0431,
-   "precio_eur": 56.0322
+   "precio_usd": 60.0454,
+   "precio_eur": 56.0344
   },
   {
    "indice": "Hang Seng Composite",
@@ -21935,8 +21935,8 @@
    "cierre": 17.98,
    "cierre_anterior": 17.18,
    "fecha": "2026-12-24",
-   "precio_usd": 2.294,
-   "precio_eur": 2.1408
+   "precio_usd": 2.2941,
+   "precio_eur": 2.1409
   },
   {
    "indice": "Hang Seng Composite",
@@ -21954,8 +21954,8 @@
    "cierre": 46.16,
    "cierre_anterior": 48.4,
    "fecha": "2026-12-24",
-   "precio_usd": 5.8895,
-   "precio_eur": 5.4961
+   "precio_usd": 5.8897,
+   "precio_eur": 5.4963
   },
   {
    "indice": "Hang Seng Composite",
@@ -21992,8 +21992,8 @@
    "cierre": 17.77,
    "cierre_anterior": 17.42,
    "fecha": "2026-12-24",
-   "precio_usd": 2.2672,
-   "precio_eur": 2.1158
+   "precio_usd": 2.2673,
+   "precio_eur": 2.1159
   },
   {
    "indice": "Hang Seng Composite",
@@ -22030,8 +22030,8 @@
    "cierre": 37.7,
    "cierre_anterior": 37.38,
    "fecha": "2026-12-24",
-   "precio_usd": 4.8101,
-   "precio_eur": 4.4888
+   "precio_usd": 4.8103,
+   "precio_eur": 4.4889
   },
   {
    "indice": "Hang Seng Composite",
@@ -22087,8 +22087,8 @@
    "cierre": 21.66,
    "cierre_anterior": 21.38,
    "fecha": "2026-12-24",
-   "precio_usd": 2.7636,
-   "precio_eur": 2.579
+   "precio_usd": 2.7637,
+   "precio_eur": 2.5791
   },
   {
    "indice": "Hang Seng Composite",
@@ -22107,7 +22107,7 @@
    "cierre_anterior": 8.26,
    "fecha": "2026-12-24",
    "precio_usd": 1.0737,
-   "precio_eur": 1.0019
+   "precio_eur": 1.002
   },
   {
    "indice": "Hang Seng Composite",
@@ -22125,7 +22125,7 @@
    "cierre": 15.45,
    "cierre_anterior": 16.78,
    "fecha": "2026-12-24",
-   "precio_usd": 1.9712,
+   "precio_usd": 1.9713,
    "precio_eur": 1.8396
   },
   {
@@ -22144,7 +22144,7 @@
    "cierre": 7.74,
    "cierre_anterior": 7.85,
    "fecha": "2026-12-24",
-   "precio_usd": 0.9875,
+   "precio_usd": 0.9876,
    "precio_eur": 0.9216
   },
   {
@@ -22163,8 +22163,8 @@
    "cierre": 81.75,
    "cierre_anterior": 81.95,
    "fecha": "2026-12-24",
-   "precio_usd": 10.4304,
-   "precio_eur": 9.7336
+   "precio_usd": 10.4308,
+   "precio_eur": 9.734
   },
   {
    "indice": "Hang Seng Composite",
@@ -22182,8 +22182,8 @@
    "cierre": 55.45,
    "cierre_anterior": 54.7,
    "fecha": "2026-12-24",
-   "precio_usd": 7.0748,
-   "precio_eur": 6.6022
+   "precio_usd": 7.0751,
+   "precio_eur": 6.6024
   },
   {
    "indice": "Hang Seng Composite",
@@ -22239,8 +22239,8 @@
    "cierre": 23.92,
    "cierre_anterior": 23.28,
    "fecha": "2026-12-24",
-   "precio_usd": 3.0519,
-   "precio_eur": 2.848
+   "precio_usd": 3.052,
+   "precio_eur": 2.8482
   },
   {
    "indice": "Hang Seng Composite",
@@ -22259,7 +22259,7 @@
    "cierre_anterior": 5.93,
    "fecha": "2026-12-24",
    "precio_usd": 0.7464,
-   "precio_eur": 0.6965
+   "precio_eur": 0.6966
   },
   {
    "indice": "Hang Seng Composite",
@@ -22277,8 +22277,8 @@
    "cierre": 26.42,
    "cierre_anterior": 26.44,
    "fecha": "2026-12-24",
-   "precio_usd": 3.3709,
-   "precio_eur": 3.1457
+   "precio_usd": 3.371,
+   "precio_eur": 3.1458
   },
   {
    "indice": "Hang Seng Composite",
@@ -22296,8 +22296,8 @@
    "cierre": 18.17,
    "cierre_anterior": 18.13,
    "fecha": "2026-12-24",
-   "precio_usd": 2.3183,
-   "precio_eur": 2.1634
+   "precio_usd": 2.3184,
+   "precio_eur": 2.1635
   },
   {
    "indice": "Hang Seng Composite",
@@ -22353,8 +22353,8 @@
    "cierre": 19.07,
    "cierre_anterior": 19.15,
    "fecha": "2026-12-24",
-   "precio_usd": 2.4331,
-   "precio_eur": 2.2706
+   "precio_usd": 2.4332,
+   "precio_eur": 2.2707
   },
   {
    "indice": "Hang Seng Composite",
@@ -22372,7 +22372,7 @@
    "cierre": 11.8,
    "cierre_anterior": 11.82,
    "fecha": "2026-12-24",
-   "precio_usd": 1.5055,
+   "precio_usd": 1.5056,
    "precio_eur": 1.405
   },
   {
@@ -22391,7 +22391,7 @@
    "cierre": 4.17,
    "cierre_anterior": 4.2,
    "fecha": "2026-12-24",
-   "precio_usd": 0.532,
+   "precio_usd": 0.5321,
    "precio_eur": 0.4965
   },
   {
@@ -22410,8 +22410,8 @@
    "cierre": 6.265,
    "cierre_anterior": 6.35,
    "fecha": "2026-12-24",
-   "precio_usd": 0.7993,
-   "precio_eur": 0.7459
+   "precio_usd": 0.7994,
+   "precio_eur": 0.746
   },
   {
    "indice": "Hang Seng Composite",
@@ -22429,7 +22429,7 @@
    "cierre": 9.635,
    "cierre_anterior": 9.49,
    "fecha": "2026-12-24",
-   "precio_usd": 1.2293,
+   "precio_usd": 1.2294,
    "precio_eur": 1.1472
   },
   {
@@ -22448,8 +22448,8 @@
    "cierre": 22.8,
    "cierre_anterior": 22.7,
    "fecha": "2026-12-24",
-   "precio_usd": 2.909,
-   "precio_eur": 2.7147
+   "precio_usd": 2.9091,
+   "precio_eur": 2.7148
   },
   {
    "indice": "Hang Seng Composite",
@@ -22467,8 +22467,8 @@
    "cierre": 36.78,
    "cierre_anterior": 37.52,
    "fecha": "2026-12-24",
-   "precio_usd": 4.6927,
-   "precio_eur": 4.3792
+   "precio_usd": 4.6929,
+   "precio_eur": 4.3794
   },
   {
    "indice": "Hang Seng Composite",
@@ -22505,8 +22505,8 @@
    "cierre": 134.4,
    "cierre_anterior": 136.1,
    "fecha": "2026-12-24",
-   "precio_usd": 17.1479,
-   "precio_eur": 16.0024
+   "precio_usd": 17.1485,
+   "precio_eur": 16.003
   },
   {
    "indice": "Hang Seng Composite",
@@ -22600,8 +22600,8 @@
    "cierre": 8.515,
    "cierre_anterior": 8.465,
    "fecha": "2026-12-24",
-   "precio_usd": 1.0864,
-   "precio_eur": 1.0138
+   "precio_usd": 1.0865,
+   "precio_eur": 1.0139
   },
   {
    "indice": "Hang Seng Composite",
@@ -22638,7 +22638,7 @@
    "cierre": 9.03,
    "cierre_anterior": 8.905,
    "fecha": "2026-12-24",
-   "precio_usd": 1.1521,
+   "precio_usd": 1.1522,
    "precio_eur": 1.0752
   },
   {
@@ -22676,7 +22676,7 @@
    "cierre": 1.245,
    "cierre_anterior": 1.215,
    "fecha": "2026-12-24",
-   "precio_usd": 0.1588,
+   "precio_usd": 0.1589,
    "precio_eur": 0.1482
   },
   {
@@ -22696,7 +22696,7 @@
    "cierre_anterior": 4.76,
    "fecha": "2026-12-24",
    "precio_usd": 0.6099,
-   "precio_eur": 0.5691
+   "precio_eur": 0.5692
   },
   {
    "indice": "Hang Seng Composite",
@@ -22734,7 +22734,7 @@
    "cierre_anterior": 15.05,
    "fecha": "2026-12-24",
    "precio_usd": 1.9113,
-   "precio_eur": 1.7836
+   "precio_eur": 1.7837
   },
   {
    "indice": "Hang Seng Composite",
@@ -22752,8 +22752,8 @@
    "cierre": 25.02,
    "cierre_anterior": 25.3,
    "fecha": "2026-12-24",
-   "precio_usd": 3.1923,
-   "precio_eur": 2.979
+   "precio_usd": 3.1924,
+   "precio_eur": 2.9791
   },
   {
    "indice": "Hang Seng Composite",
@@ -22771,7 +22771,7 @@
    "cierre": 1.745,
    "cierre_anterior": 1.62,
    "fecha": "2026-12-24",
-   "precio_usd": 0.2226,
+   "precio_usd": 0.2227,
    "precio_eur": 0.2078
   },
   {
@@ -22790,8 +22790,8 @@
    "cierre": 35.28,
    "cierre_anterior": 37.8,
    "fecha": "2026-12-24",
-   "precio_usd": 4.5013,
-   "precio_eur": 4.2006
+   "precio_usd": 4.5015,
+   "precio_eur": 4.2008
   },
   {
    "indice": "Hang Seng Composite",
@@ -22809,8 +22809,8 @@
    "cierre": 50.85,
    "cierre_anterior": 50.85,
    "fecha": "2026-12-24",
-   "precio_usd": 6.4879,
-   "precio_eur": 6.0545
+   "precio_usd": 6.4881,
+   "precio_eur": 6.0547
   },
   {
    "indice": "Hang Seng Composite",
@@ -22829,7 +22829,7 @@
    "cierre_anterior": 4.02,
    "fecha": "2026-12-24",
    "precio_usd": 0.5544,
-   "precio_eur": 0.5173
+   "precio_eur": 0.5174
   },
   {
    "indice": "Hang Seng Composite",
@@ -22847,8 +22847,8 @@
    "cierre": 48.68,
    "cierre_anterior": 50.0,
    "fecha": "2026-12-24",
-   "precio_usd": 6.211,
-   "precio_eur": 5.7961
+   "precio_usd": 6.2112,
+   "precio_eur": 5.7963
   },
   {
    "indice": "Hang Seng Composite",
@@ -22866,8 +22866,8 @@
    "cierre": 34.92,
    "cierre_anterior": 35.28,
    "fecha": "2026-12-24",
-   "precio_usd": 4.4554,
-   "precio_eur": 4.1578
+   "precio_usd": 4.4556,
+   "precio_eur": 4.1579
   },
   {
    "indice": "Hang Seng Composite",
@@ -22885,8 +22885,8 @@
    "cierre": 28.74,
    "cierre_anterior": 28.72,
    "fecha": "2026-12-24",
-   "precio_usd": 3.6669,
-   "precio_eur": 3.4219
+   "precio_usd": 3.667,
+   "precio_eur": 3.4221
   },
   {
    "indice": "Hang Seng Composite",
@@ -22904,8 +22904,8 @@
    "cierre": 23.02,
    "cierre_anterior": 23.5,
    "fecha": "2026-12-24",
-   "precio_usd": 2.9371,
-   "precio_eur": 2.7409
+   "precio_usd": 2.9372,
+   "precio_eur": 2.741
   },
   {
    "indice": "Hang Seng Composite",
@@ -22923,8 +22923,8 @@
    "cierre": 37.34,
    "cierre_anterior": 38.04,
    "fecha": "2026-12-24",
-   "precio_usd": 4.7642,
-   "precio_eur": 4.4459
+   "precio_usd": 4.7643,
+   "precio_eur": 4.4461
   },
   {
    "indice": "Hang Seng Composite",
@@ -22942,8 +22942,8 @@
    "cierre": 21.44,
    "cierre_anterior": 20.32,
    "fecha": "2026-12-24",
-   "precio_usd": 2.7355,
-   "precio_eur": 2.5528
+   "precio_usd": 2.7356,
+   "precio_eur": 2.5529
   },
   {
    "indice": "Hang Seng Composite",
@@ -22961,8 +22961,8 @@
    "cierre": 71.55,
    "cierre_anterior": 67.45,
    "fecha": "2026-12-24",
-   "precio_usd": 9.129,
-   "precio_eur": 8.5191
+   "precio_usd": 9.1293,
+   "precio_eur": 8.5195
   },
   {
    "indice": "Hang Seng Composite",
@@ -22980,8 +22980,8 @@
    "cierre": 103.4,
    "cierre_anterior": 104.5,
    "fecha": "2026-12-24",
-   "precio_usd": 13.1926,
-   "precio_eur": 12.3114
+   "precio_usd": 13.1932,
+   "precio_eur": 12.3118
   },
   {
    "indice": "Hang Seng Composite",
@@ -23056,8 +23056,8 @@
    "cierre": 13.71,
    "cierre_anterior": 13.96,
    "fecha": "2026-12-24",
-   "precio_usd": 1.7492,
-   "precio_eur": 1.6324
+   "precio_usd": 1.7493,
+   "precio_eur": 1.6325
   },
   {
    "indice": "Hang Seng Composite",
@@ -23132,7 +23132,7 @@
    "cierre": 8.82,
    "cierre_anterior": 8.77,
    "fecha": "2026-12-24",
-   "precio_usd": 1.1253,
+   "precio_usd": 1.1254,
    "precio_eur": 1.0502
   },
   {
@@ -23151,8 +23151,8 @@
    "cierre": 7.225,
    "cierre_anterior": 7.26,
    "fecha": "2026-12-24",
-   "precio_usd": 0.9218,
-   "precio_eur": 0.8602
+   "precio_usd": 0.9219,
+   "precio_eur": 0.8603
   },
   {
    "indice": "Hang Seng Composite",
@@ -23170,8 +23170,8 @@
    "cierre": 191.8,
    "cierre_anterior": 190.5,
    "fecha": "2026-12-24",
-   "precio_usd": 24.4715,
-   "precio_eur": 22.8368
+   "precio_usd": 24.4724,
+   "precio_eur": 22.8376
   },
   {
    "indice": "Hang Seng Composite",
@@ -23189,8 +23189,8 @@
    "cierre": 24.9,
    "cierre_anterior": 25.4,
    "fecha": "2026-12-24",
-   "precio_usd": 3.177,
-   "precio_eur": 2.9647
+   "precio_usd": 3.1771,
+   "precio_eur": 2.9648
   },
   {
    "indice": "Hang Seng Composite",
@@ -23208,8 +23208,8 @@
    "cierre": 24.94,
    "cierre_anterior": 24.9,
    "fecha": "2026-12-24",
-   "precio_usd": 3.1821,
-   "precio_eur": 2.9695
+   "precio_usd": 3.1822,
+   "precio_eur": 2.9696
   },
   {
    "indice": "Hang Seng Composite",
@@ -23246,8 +23246,8 @@
    "cierre": 50.35,
    "cierre_anterior": 49.94,
    "fecha": "2026-12-24",
-   "precio_usd": 6.4241,
-   "precio_eur": 5.995
+   "precio_usd": 6.4243,
+   "precio_eur": 5.9952
   },
   {
    "indice": "Hang Seng Composite",
@@ -23265,8 +23265,8 @@
    "cierre": 27.96,
    "cierre_anterior": 28.08,
    "fecha": "2026-12-24",
-   "precio_usd": 3.5674,
-   "precio_eur": 3.3291
+   "precio_usd": 3.5675,
+   "precio_eur": 3.3292
   },
   {
    "indice": "Hang Seng Composite",
@@ -23284,8 +23284,8 @@
    "cierre": 22.6,
    "cierre_anterior": 22.66,
    "fecha": "2026-12-24",
-   "precio_usd": 2.8835,
-   "precio_eur": 2.6909
+   "precio_usd": 2.8836,
+   "precio_eur": 2.691
   },
   {
    "indice": "Hang Seng Composite",
@@ -23303,8 +23303,8 @@
    "cierre": 14.55,
    "cierre_anterior": 14.44,
    "fecha": "2026-12-24",
-   "precio_usd": 1.8564,
-   "precio_eur": 1.7324
+   "precio_usd": 1.8565,
+   "precio_eur": 1.7325
   },
   {
    "indice": "Hang Seng Composite",
@@ -23341,8 +23341,8 @@
    "cierre": 53.65,
    "cierre_anterior": 54.65,
    "fecha": "2026-12-24",
-   "precio_usd": 6.8451,
-   "precio_eur": 6.3879
+   "precio_usd": 6.8454,
+   "precio_eur": 6.3881
   },
   {
    "indice": "Hang Seng Composite",
@@ -23379,7 +23379,7 @@
    "cierre": 2.68,
    "cierre_anterior": 2.705,
    "fecha": "2026-12-24",
-   "precio_usd": 0.3419,
+   "precio_usd": 0.342,
    "precio_eur": 0.3191
   },
   {
@@ -23417,7 +23417,7 @@
    "cierre": 14.37,
    "cierre_anterior": 14.38,
    "fecha": "2026-12-24",
-   "precio_usd": 1.8334,
+   "precio_usd": 1.8335,
    "precio_eur": 1.711
   },
   {
@@ -23455,8 +23455,8 @@
    "cierre": 36.34,
    "cierre_anterior": 37.0,
    "fecha": "2026-12-24",
-   "precio_usd": 4.6366,
-   "precio_eur": 4.3268
+   "precio_usd": 4.6367,
+   "precio_eur": 4.327
   },
   {
    "indice": "Hang Seng Composite",
@@ -23474,7 +23474,7 @@
    "cierre": 5.605,
    "cierre_anterior": 5.555,
    "fecha": "2026-12-24",
-   "precio_usd": 0.7151,
+   "precio_usd": 0.7152,
    "precio_eur": 0.6674
   },
   {
@@ -23512,7 +23512,7 @@
    "cierre": 10.11,
    "cierre_anterior": 9.87,
    "fecha": "2026-12-24",
-   "precio_usd": 1.2899,
+   "precio_usd": 1.29,
    "precio_eur": 1.2038
   },
   {
@@ -23569,8 +23569,8 @@
    "cierre": 54.0,
    "cierre_anterior": 53.7,
    "fecha": "2026-12-24",
-   "precio_usd": 6.8898,
-   "precio_eur": 6.4295
+   "precio_usd": 6.89,
+   "precio_eur": 6.4298
   },
   {
    "indice": "Hang Seng Composite",
@@ -23589,7 +23589,7 @@
    "cierre_anterior": 5.705,
    "fecha": "2026-12-24",
    "precio_usd": 0.7317,
-   "precio_eur": 0.6828
+   "precio_eur": 0.6829
   },
   {
    "indice": "Hang Seng Composite",
@@ -23608,7 +23608,7 @@
    "cierre_anterior": 6.64,
    "fecha": "2026-12-24",
    "precio_usd": 0.8542,
-   "precio_eur": 0.7971
+   "precio_eur": 0.7972
   },
   {
    "indice": "Hang Seng Composite",
@@ -23626,8 +23626,8 @@
    "cierre": 31.46,
    "cierre_anterior": 30.9,
    "fecha": "2026-12-24",
-   "precio_usd": 4.0139,
-   "precio_eur": 3.7458
+   "precio_usd": 4.0141,
+   "precio_eur": 3.7459
   },
   {
    "indice": "Hang Seng Composite",
@@ -23664,8 +23664,8 @@
    "cierre": 27.28,
    "cierre_anterior": 26.52,
    "fecha": "2026-12-24",
-   "precio_usd": 3.4806,
-   "precio_eur": 3.2481
+   "precio_usd": 3.4807,
+   "precio_eur": 3.2482
   },
   {
    "indice": "Hang Seng Composite",
@@ -23683,8 +23683,8 @@
    "cierre": 32.56,
    "cierre_anterior": 32.66,
    "fecha": "2026-12-24",
-   "precio_usd": 4.1543,
-   "precio_eur": 3.8768
+   "precio_usd": 4.1544,
+   "precio_eur": 3.8769
   },
   {
    "indice": "Hang Seng Composite",
@@ -23702,7 +23702,7 @@
    "cierre": 3.51,
    "cierre_anterior": 3.38,
    "fecha": "2026-12-24",
-   "precio_usd": 0.4478,
+   "precio_usd": 0.4479,
    "precio_eur": 0.4179
   },
   {
@@ -23721,8 +23721,8 @@
    "cierre": 71.4,
    "cierre_anterior": 70.95,
    "fecha": "2026-12-24",
-   "precio_usd": 9.1098,
-   "precio_eur": 8.5013
+   "precio_usd": 9.1102,
+   "precio_eur": 8.5016
   },
   {
    "indice": "Hang Seng Composite",
@@ -23740,8 +23740,8 @@
    "cierre": 34.04,
    "cierre_anterior": 34.22,
    "fecha": "2026-12-24",
-   "precio_usd": 4.3431,
-   "precio_eur": 4.053
+   "precio_usd": 4.3433,
+   "precio_eur": 4.0531
   },
   {
    "indice": "Hang Seng Composite",
@@ -23759,8 +23759,8 @@
    "cierre": 27.38,
    "cierre_anterior": 30.12,
    "fecha": "2026-12-24",
-   "precio_usd": 3.4934,
-   "precio_eur": 3.26
+   "precio_usd": 3.4935,
+   "precio_eur": 3.2601
   },
   {
    "indice": "Hang Seng Composite",
@@ -23816,8 +23816,8 @@
    "cierre": 303.6,
    "cierre_anterior": 304.0,
    "fecha": "2026-12-24",
-   "precio_usd": 38.7359,
-   "precio_eur": 36.1483
+   "precio_usd": 38.7373,
+   "precio_eur": 36.1497
   },
   {
    "indice": "Hang Seng Composite",
@@ -23835,8 +23835,8 @@
    "cierre": 52.7,
    "cierre_anterior": 48.5,
    "fecha": "2026-12-24",
-   "precio_usd": 6.7239,
-   "precio_eur": 6.2748
+   "precio_usd": 6.7242,
+   "precio_eur": 6.275
   },
   {
    "indice": "Hang Seng Composite",
@@ -23873,8 +23873,8 @@
    "cierre": 39.0,
    "cierre_anterior": 38.8,
    "fecha": "2026-12-24",
-   "precio_usd": 4.9759,
-   "precio_eur": 4.6436
+   "precio_usd": 4.9761,
+   "precio_eur": 4.6437
   },
   {
    "indice": "Hang Seng Composite",
@@ -23892,8 +23892,8 @@
    "cierre": 30.26,
    "cierre_anterior": 31.5,
    "fecha": "2026-12-24",
-   "precio_usd": 3.8608,
-   "precio_eur": 3.6029
+   "precio_usd": 3.861,
+   "precio_eur": 3.6031
   },
   {
    "indice": "Hang Seng Composite",
@@ -23949,7 +23949,7 @@
    "cierre": 6.95,
    "cierre_anterior": 6.53,
    "fecha": "2026-12-24",
-   "precio_usd": 0.8867,
+   "precio_usd": 0.8868,
    "precio_eur": 0.8275
   },
   {
@@ -23987,8 +23987,8 @@
    "cierre": 19.82,
    "cierre_anterior": 20.26,
    "fecha": "2026-12-24",
-   "precio_usd": 2.5288,
-   "precio_eur": 2.3599
+   "precio_usd": 2.5289,
+   "precio_eur": 2.36
   },
   {
    "indice": "Hang Seng Composite",
@@ -24007,7 +24007,7 @@
    "cierre_anterior": 3.61,
    "fecha": "2026-12-24",
    "precio_usd": 0.4574,
-   "precio_eur": 0.4268
+   "precio_eur": 0.4269
   },
   {
    "indice": "Hang Seng Composite",
@@ -24025,8 +24025,8 @@
    "cierre": 31.6,
    "cierre_anterior": 31.2,
    "fecha": "2026-12-24",
-   "precio_usd": 4.0318,
-   "precio_eur": 3.7625
+   "precio_usd": 4.0319,
+   "precio_eur": 3.7626
   },
   {
    "indice": "Hang Seng Composite",
@@ -24044,8 +24044,8 @@
    "cierre": 7.25,
    "cierre_anterior": 7.415,
    "fecha": "2026-12-24",
-   "precio_usd": 0.925,
-   "precio_eur": 0.8632
+   "precio_usd": 0.9251,
+   "precio_eur": 0.8633
   },
   {
    "indice": "Hang Seng Composite",
@@ -24063,7 +24063,7 @@
    "cierre": 4.695,
    "cierre_anterior": 4.765,
    "fecha": "2026-12-24",
-   "precio_usd": 0.599,
+   "precio_usd": 0.5991,
    "precio_eur": 0.559
   },
   {
@@ -24140,7 +24140,7 @@
    "cierre_anterior": 6.805,
    "fecha": "2026-12-24",
    "precio_usd": 0.8676,
-   "precio_eur": 0.8096
+   "precio_eur": 0.8097
   },
   {
    "indice": "Hang Seng Composite",
@@ -24158,8 +24158,8 @@
    "cierre": 12.73,
    "cierre_anterior": 12.59,
    "fecha": "2026-12-24",
-   "precio_usd": 1.6242,
-   "precio_eur": 1.5157
+   "precio_usd": 1.6243,
+   "precio_eur": 1.5158
   },
   {
    "indice": "Hang Seng Composite",
@@ -24177,8 +24177,8 @@
    "cierre": 53.9,
    "cierre_anterior": 53.5,
    "fecha": "2026-12-24",
-   "precio_usd": 6.877,
-   "precio_eur": 6.4176
+   "precio_usd": 6.8773,
+   "precio_eur": 6.4179
   },
   {
    "indice": "Hang Seng Composite",
@@ -24215,8 +24215,8 @@
    "cierre": 227.2,
    "cierre_anterior": 229.0,
    "fecha": "2026-12-24",
-   "precio_usd": 28.9881,
-   "precio_eur": 27.0517
+   "precio_usd": 28.9892,
+   "precio_eur": 27.0527
   },
   {
    "indice": "Hang Seng Composite",
@@ -24234,7 +24234,7 @@
    "cierre": 6.08,
    "cierre_anterior": 6.015,
    "fecha": "2026-12-24",
-   "precio_usd": 0.7757,
+   "precio_usd": 0.7758,
    "precio_eur": 0.7239
   },
   {
@@ -24253,8 +24253,8 @@
    "cierre": 11.32,
    "cierre_anterior": 11.29,
    "fecha": "2026-12-24",
-   "precio_usd": 1.4443,
-   "precio_eur": 1.3478
+   "precio_usd": 1.4444,
+   "precio_eur": 1.3479
   },
   {
    "indice": "Hang Seng Composite",
@@ -24310,8 +24310,8 @@
    "cierre": 19.84,
    "cierre_anterior": 19.77,
    "fecha": "2026-12-24",
-   "precio_usd": 2.5314,
-   "precio_eur": 2.3623
+   "precio_usd": 2.5315,
+   "precio_eur": 2.3624
   },
   {
    "indice": "Hang Seng Composite",
@@ -24329,8 +24329,8 @@
    "cierre": 15.82,
    "cierre_anterior": 15.63,
    "fecha": "2026-12-24",
-   "precio_usd": 2.0184,
-   "precio_eur": 1.8836
+   "precio_usd": 2.0185,
+   "precio_eur": 1.8837
   },
   {
    "indice": "Hang Seng Composite",
@@ -24348,8 +24348,8 @@
    "cierre": 26.5,
    "cierre_anterior": 26.54,
    "fecha": "2026-12-24",
-   "precio_usd": 3.3811,
-   "precio_eur": 3.1552
+   "precio_usd": 3.3812,
+   "precio_eur": 3.1554
   },
   {
    "indice": "Hang Seng Composite",
@@ -24367,8 +24367,8 @@
    "cierre": 24.22,
    "cierre_anterior": 24.2,
    "fecha": "2026-12-24",
-   "precio_usd": 3.0902,
-   "precio_eur": 2.8838
+   "precio_usd": 3.0903,
+   "precio_eur": 2.8839
   },
   {
    "indice": "Hang Seng Composite",
@@ -24386,7 +24386,7 @@
    "cierre": 8.045,
    "cierre_anterior": 8.09,
    "fecha": "2026-12-24",
-   "precio_usd": 1.0264,
+   "precio_usd": 1.0265,
    "precio_eur": 0.9579
   },
   {
@@ -24443,7 +24443,7 @@
    "cierre": 10.4,
    "cierre_anterior": 10.44,
    "fecha": "2026-12-24",
-   "precio_usd": 1.3269,
+   "precio_usd": 1.327,
    "precio_eur": 1.2383
   },
   {
@@ -24462,8 +24462,8 @@
    "cierre": 15.04,
    "cierre_anterior": 14.92,
    "fecha": "2026-12-24",
-   "precio_usd": 1.9189,
-   "precio_eur": 1.7907
+   "precio_usd": 1.919,
+   "precio_eur": 1.7908
   },
   {
    "indice": "Hang Seng Composite",
@@ -24482,7 +24482,7 @@
    "cierre_anterior": 2.255,
    "fecha": "2026-12-24",
    "precio_usd": 0.2947,
-   "precio_eur": 0.275
+   "precio_eur": 0.2751
   },
   {
    "indice": "Hang Seng Composite",
@@ -24500,8 +24500,8 @@
    "cierre": 27.9,
    "cierre_anterior": 28.0,
    "fecha": "2026-12-24",
-   "precio_usd": 3.5597,
-   "precio_eur": 3.3219
+   "precio_usd": 3.5599,
+   "precio_eur": 3.3221
   },
   {
    "indice": "Hang Seng Composite",
@@ -24538,7 +24538,7 @@
    "cierre": 11.57,
    "cierre_anterior": 11.6,
    "fecha": "2026-12-24",
-   "precio_usd": 1.4762,
+   "precio_usd": 1.4763,
    "precio_eur": 1.3776
   },
   {
@@ -24557,8 +24557,8 @@
    "cierre": 54.85,
    "cierre_anterior": 50.4,
    "fecha": "2026-12-24",
-   "precio_usd": 6.9982,
-   "precio_eur": 6.5307
+   "precio_usd": 6.9985,
+   "precio_eur": 6.531
   },
   {
    "indice": "Hang Seng Composite",
@@ -24595,8 +24595,8 @@
    "cierre": 273.0,
    "cierre_anterior": 272.2,
    "fecha": "2026-12-24",
-   "precio_usd": 34.8316,
-   "precio_eur": 32.5049
+   "precio_usd": 34.833,
+   "precio_eur": 32.5061
   },
   {
    "indice": "Hang Seng Composite",
@@ -24633,8 +24633,8 @@
    "cierre": 253.0,
    "cierre_anterior": 252.2,
    "fecha": "2026-12-24",
-   "precio_usd": 32.2799,
-   "precio_eur": 30.1236
+   "precio_usd": 32.2811,
+   "precio_eur": 30.1247
   },
   {
    "indice": "Hang Seng Composite",
@@ -24671,8 +24671,8 @@
    "cierre": 32.16,
    "cierre_anterior": 30.58,
    "fecha": "2026-12-24",
-   "precio_usd": 4.1032,
-   "precio_eur": 3.8291
+   "precio_usd": 4.1034,
+   "precio_eur": 3.8293
   },
   {
    "indice": "Hang Seng Composite",
@@ -24690,8 +24690,8 @@
    "cierre": 37.32,
    "cierre_anterior": 36.8,
    "fecha": "2026-12-24",
-   "precio_usd": 4.7616,
-   "precio_eur": 4.4435
+   "precio_usd": 4.7618,
+   "precio_eur": 4.4437
   },
   {
    "indice": "Hang Seng Composite",
@@ -24709,8 +24709,8 @@
    "cierre": 57.6,
    "cierre_anterior": 60.55,
    "fecha": "2026-12-24",
-   "precio_usd": 7.3491,
-   "precio_eur": 6.8582
+   "precio_usd": 7.3494,
+   "precio_eur": 6.8584
   },
   {
    "indice": "Hang Seng Composite",
@@ -24728,8 +24728,8 @@
    "cierre": 35.62,
    "cierre_anterior": 36.3,
    "fecha": "2026-12-24",
-   "precio_usd": 4.5447,
-   "precio_eur": 4.2411
+   "precio_usd": 4.5449,
+   "precio_eur": 4.2413
   },
   {
    "indice": "Hang Seng Composite",
@@ -24747,7 +24747,7 @@
    "cierre": 19.09,
    "cierre_anterior": 18.93,
    "fecha": "2026-12-24",
-   "precio_usd": 2.4357,
+   "precio_usd": 2.4358,
    "precio_eur": 2.273
   },
   {
@@ -24766,8 +24766,8 @@
    "cierre": 18.71,
    "cierre_anterior": 18.96,
    "fecha": "2026-12-24",
-   "precio_usd": 2.3872,
-   "precio_eur": 2.2277
+   "precio_usd": 2.3873,
+   "precio_eur": 2.2278
   },
   {
    "indice": "Hang Seng Composite",
@@ -24785,8 +24785,8 @@
    "cierre": 135.4,
    "cierre_anterior": 128.6,
    "fecha": "2026-12-24",
-   "precio_usd": 17.2755,
-   "precio_eur": 16.1215
+   "precio_usd": 17.2761,
+   "precio_eur": 16.1221
   },
   {
    "indice": "Hang Seng Composite",
@@ -24823,8 +24823,8 @@
    "cierre": 11.97,
    "cierre_anterior": 12.0,
    "fecha": "2026-12-24",
-   "precio_usd": 1.5272,
-   "precio_eur": 1.4252
+   "precio_usd": 1.5273,
+   "precio_eur": 1.4253
   },
   {
    "indice": "Hang Seng Composite",
@@ -24861,8 +24861,8 @@
    "cierre": 21.08,
    "cierre_anterior": 20.84,
    "fecha": "2026-12-24",
-   "precio_usd": 2.6896,
-   "precio_eur": 2.5099
+   "precio_usd": 2.6897,
+   "precio_eur": 2.51
   },
   {
    "indice": "Hang Seng Composite",
@@ -24918,8 +24918,8 @@
    "cierre": 22.46,
    "cierre_anterior": 22.3,
    "fecha": "2026-12-24",
-   "precio_usd": 2.8656,
-   "precio_eur": 2.6742
+   "precio_usd": 2.8657,
+   "precio_eur": 2.6743
   },
   {
    "indice": "Hang Seng Composite",
@@ -24937,8 +24937,8 @@
    "cierre": 80.6,
    "cierre_anterior": 81.3,
    "fecha": "2026-12-24",
-   "precio_usd": 10.2836,
-   "precio_eur": 9.5967
+   "precio_usd": 10.284,
+   "precio_eur": 9.5971
   },
   {
    "indice": "Hang Seng Composite",
@@ -24956,8 +24956,8 @@
    "cierre": 42.84,
    "cierre_anterior": 42.8,
    "fecha": "2026-12-24",
-   "precio_usd": 5.4659,
-   "precio_eur": 5.1008
+   "precio_usd": 5.4661,
+   "precio_eur": 5.101
   },
   {
    "indice": "Hang Seng Composite",
@@ -24994,8 +24994,8 @@
    "cierre": 154.1,
    "cierre_anterior": 159.0,
    "fecha": "2026-12-24",
-   "precio_usd": 19.6614,
-   "precio_eur": 18.348
+   "precio_usd": 19.6621,
+   "precio_eur": 18.3487
   },
   {
    "indice": "Hang Seng Composite",
@@ -25013,8 +25013,8 @@
    "cierre": 299.2,
    "cierre_anterior": 292.0,
    "fecha": "2026-12-24",
-   "precio_usd": 38.1745,
-   "precio_eur": 35.6244
+   "precio_usd": 38.1759,
+   "precio_eur": 35.6258
   },
   {
    "indice": "Hang Seng Composite",
@@ -25052,7 +25052,7 @@
    "cierre_anterior": 12.03,
    "fecha": "2026-12-24",
    "precio_usd": 1.5362,
-   "precio_eur": 1.4335
+   "precio_eur": 1.4336
   },
   {
    "indice": "Hang Seng Composite",
@@ -25070,8 +25070,8 @@
    "cierre": 31.46,
    "cierre_anterior": 31.28,
    "fecha": "2026-12-24",
-   "precio_usd": 4.0139,
-   "precio_eur": 3.7458
+   "precio_usd": 4.0141,
+   "precio_eur": 3.7459
   },
   {
    "indice": "Hang Seng Composite",
@@ -25089,8 +25089,8 @@
    "cierre": 10.57,
    "cierre_anterior": 10.66,
    "fecha": "2026-12-24",
-   "precio_usd": 1.3486,
-   "precio_eur": 1.2585
+   "precio_usd": 1.3487,
+   "precio_eur": 1.2586
   },
   {
    "indice": "Hang Seng Composite",
@@ -25108,8 +25108,8 @@
    "cierre": 75.65,
    "cierre_anterior": 76.6,
    "fecha": "2026-12-24",
-   "precio_usd": 9.6521,
-   "precio_eur": 9.0073
+   "precio_usd": 9.6524,
+   "precio_eur": 9.0077
   },
   {
    "indice": "Hang Seng Composite",
@@ -25127,8 +25127,8 @@
    "cierre": 42.58,
    "cierre_anterior": 46.0,
    "fecha": "2026-12-24",
-   "precio_usd": 5.4327,
-   "precio_eur": 5.0698
+   "precio_usd": 5.4329,
+   "precio_eur": 5.07
   },
   {
    "indice": "Hang Seng Composite",
@@ -25165,8 +25165,8 @@
    "cierre": 13.97,
    "cierre_anterior": 13.8,
    "fecha": "2026-12-24",
-   "precio_usd": 1.7824,
-   "precio_eur": 1.6633
+   "precio_usd": 1.7825,
+   "precio_eur": 1.6634
   },
   {
    "indice": "Hang Seng Composite",
@@ -25184,8 +25184,8 @@
    "cierre": 46.66,
    "cierre_anterior": 46.78,
    "fecha": "2026-12-24",
-   "precio_usd": 5.9533,
-   "precio_eur": 5.5556
+   "precio_usd": 5.9535,
+   "precio_eur": 5.5558
   },
   {
    "indice": "Hang Seng Composite",
@@ -25203,7 +25203,7 @@
    "cierre": 3.445,
    "cierre_anterior": 3.395,
    "fecha": "2026-12-24",
-   "precio_usd": 0.4395,
+   "precio_usd": 0.4396,
    "precio_eur": 0.4102
   },
   {
@@ -25222,8 +25222,8 @@
    "cierre": 7.465,
    "cierre_anterior": 7.44,
    "fecha": "2026-12-24",
-   "precio_usd": 0.9524,
-   "precio_eur": 0.8888
+   "precio_usd": 0.9525,
+   "precio_eur": 0.8889
   },
   {
    "indice": "Hang Seng Composite",
@@ -25241,8 +25241,8 @@
    "cierre": 7.225,
    "cierre_anterior": 7.29,
    "fecha": "2026-12-24",
-   "precio_usd": 0.9218,
-   "precio_eur": 0.8602
+   "precio_usd": 0.9219,
+   "precio_eur": 0.8603
   },
   {
    "indice": "Hang Seng Composite",
@@ -25260,8 +25260,8 @@
    "cierre": 442.2,
    "cierre_anterior": 439.8,
    "fecha": "2026-12-24",
-   "precio_usd": 56.4196,
-   "precio_eur": 52.6508
+   "precio_usd": 56.4218,
+   "precio_eur": 52.6528
   },
   {
    "indice": "Hang Seng Composite",
@@ -25336,7 +25336,7 @@
    "cierre": 7.805,
    "cierre_anterior": 7.68,
    "fecha": "2026-12-24",
-   "precio_usd": 0.9958,
+   "precio_usd": 0.9959,
    "precio_eur": 0.9293
   },
   {
@@ -25355,8 +25355,8 @@
    "cierre": 8.08,
    "cierre_anterior": 7.785,
    "fecha": "2026-12-24",
-   "precio_usd": 1.0309,
-   "precio_eur": 0.962
+   "precio_usd": 1.031,
+   "precio_eur": 0.9621
   },
   {
    "indice": "Hang Seng Composite",
@@ -25374,8 +25374,8 @@
    "cierre": 91.75,
    "cierre_anterior": 95.3,
    "fecha": "2026-12-24",
-   "precio_usd": 11.7062,
-   "precio_eur": 10.9243
+   "precio_usd": 11.7067,
+   "precio_eur": 10.9247
   },
   {
    "indice": "Hang Seng Composite",
@@ -25393,8 +25393,8 @@
    "cierre": 107.1,
    "cierre_anterior": 107.0,
    "fecha": "2026-12-24",
-   "precio_usd": 13.6647,
-   "precio_eur": 12.7519
+   "precio_usd": 13.6652,
+   "precio_eur": 12.7524
   },
   {
    "indice": "Hang Seng Composite",
@@ -25412,8 +25412,8 @@
    "cierre": 101.6,
    "cierre_anterior": 102.7,
    "fecha": "2026-12-24",
-   "precio_usd": 12.963,
-   "precio_eur": 12.0971
+   "precio_usd": 12.9635,
+   "precio_eur": 12.0975
   },
   {
    "indice": "Hang Seng Composite",
@@ -25431,8 +25431,8 @@
    "cierre": 48.48,
    "cierre_anterior": 48.46,
    "fecha": "2026-12-24",
-   "precio_usd": 6.1855,
-   "precio_eur": 5.7723
+   "precio_usd": 6.1857,
+   "precio_eur": 5.7725
   },
   {
    "indice": "Hang Seng Composite",
@@ -25450,8 +25450,8 @@
    "cierre": 24.04,
    "cierre_anterior": 23.54,
    "fecha": "2026-12-24",
-   "precio_usd": 3.0672,
-   "precio_eur": 2.8623
+   "precio_usd": 3.0673,
+   "precio_eur": 2.8624
   },
   {
    "indice": "Hang Seng Composite",
@@ -25469,8 +25469,8 @@
    "cierre": 22.48,
    "cierre_anterior": 21.64,
    "fecha": "2026-12-24",
-   "precio_usd": 2.8682,
-   "precio_eur": 2.6766
+   "precio_usd": 2.8683,
+   "precio_eur": 2.6767
   },
   {
    "indice": "Hang Seng Composite",
@@ -25526,8 +25526,8 @@
    "cierre": 48.52,
    "cierre_anterior": 48.92,
    "fecha": "2026-12-24",
-   "precio_usd": 6.1906,
-   "precio_eur": 5.7771
+   "precio_usd": 6.1908,
+   "precio_eur": 5.7773
   },
   {
    "indice": "Hang Seng Composite",
@@ -25545,8 +25545,8 @@
    "cierre": 18.9,
    "cierre_anterior": 18.63,
    "fecha": "2026-12-24",
-   "precio_usd": 2.4114,
-   "precio_eur": 2.2503
+   "precio_usd": 2.4115,
+   "precio_eur": 2.2504
   },
   {
    "indice": "Hang Seng Composite",
@@ -25565,7 +25565,7 @@
    "cierre_anterior": 11.38,
    "fecha": "2026-12-24",
    "precio_usd": 1.4469,
-   "precio_eur": 1.3502
+   "precio_eur": 1.3503
   },
   {
    "indice": "Hang Seng Composite",
@@ -25583,7 +25583,7 @@
    "cierre": 13.3,
    "cierre_anterior": 13.27,
    "fecha": "2026-12-24",
-   "precio_usd": 1.6969,
+   "precio_usd": 1.697,
    "precio_eur": 1.5836
   },
   {
@@ -25603,7 +25603,7 @@
    "cierre_anterior": 7.415,
    "fecha": "2026-12-24",
    "precio_usd": 0.9359,
-   "precio_eur": 0.8733
+   "precio_eur": 0.8734
   },
   {
    "indice": "Hang Seng Composite",
@@ -25640,8 +25640,8 @@
    "cierre": 28.68,
    "cierre_anterior": 28.54,
    "fecha": "2026-12-24",
-   "precio_usd": 3.6592,
-   "precio_eur": 3.4148
+   "precio_usd": 3.6594,
+   "precio_eur": 3.4149
   },
   {
    "indice": "Hang Seng Composite",
@@ -25659,8 +25659,8 @@
    "cierre": 20.7,
    "cierre_anterior": 21.42,
    "fecha": "2026-12-24",
-   "precio_usd": 2.6411,
-   "precio_eur": 2.4647
+   "precio_usd": 2.6412,
+   "precio_eur": 2.4648
   },
   {
    "indice": "Hang Seng Composite",
@@ -25678,8 +25678,8 @@
    "cierre": 38.36,
    "cierre_anterior": 38.38,
    "fecha": "2026-12-24",
-   "precio_usd": 4.8943,
-   "precio_eur": 4.5674
+   "precio_usd": 4.8945,
+   "precio_eur": 4.5675
   },
   {
    "indice": "Hang Seng Composite",
@@ -25697,8 +25697,8 @@
    "cierre": 78.35,
    "cierre_anterior": 73.35,
    "fecha": "2026-12-24",
-   "precio_usd": 9.9966,
-   "precio_eur": 9.3288
+   "precio_usd": 9.9969,
+   "precio_eur": 9.3291
   },
   {
    "indice": "Hang Seng Composite",
@@ -25716,8 +25716,8 @@
    "cierre": 35.04,
    "cierre_anterior": 34.94,
    "fecha": "2026-12-24",
-   "precio_usd": 4.4707,
-   "precio_eur": 4.1721
+   "precio_usd": 4.4709,
+   "precio_eur": 4.1722
   },
   {
    "indice": "Hang Seng Composite",
@@ -25735,8 +25735,8 @@
    "cierre": 62.05,
    "cierre_anterior": 62.55,
    "fecha": "2026-12-24",
-   "precio_usd": 7.9169,
-   "precio_eur": 7.388
+   "precio_usd": 7.9172,
+   "precio_eur": 7.3883
   },
   {
    "indice": "Hang Seng Composite",
@@ -25755,7 +25755,7 @@
    "cierre_anterior": 5.615,
    "fecha": "2026-12-24",
    "precio_usd": 0.7196,
-   "precio_eur": 0.6715
+   "precio_eur": 0.6716
   },
   {
    "indice": "Hang Seng Composite",
@@ -25773,7 +25773,7 @@
    "cierre": 18.78,
    "cierre_anterior": 19.1,
    "fecha": "2026-12-24",
-   "precio_usd": 2.3961,
+   "precio_usd": 2.3962,
    "precio_eur": 2.2361
   },
   {
@@ -25792,8 +25792,8 @@
    "cierre": 40.6,
    "cierre_anterior": 40.9,
    "fecha": "2026-12-24",
-   "precio_usd": 5.1801,
-   "precio_eur": 4.8341
+   "precio_usd": 5.1803,
+   "precio_eur": 4.8342
   },
   {
    "indice": "Hang Seng Composite",
@@ -25811,8 +25811,8 @@
    "cierre": 98.85,
    "cierre_anterior": 97.95,
    "fecha": "2026-12-24",
-   "precio_usd": 12.6121,
-   "precio_eur": 11.7696
+   "precio_usd": 12.6126,
+   "precio_eur": 11.7701
   },
   {
    "indice": "Hang Seng Composite",
@@ -25830,8 +25830,8 @@
    "cierre": 35.2,
    "cierre_anterior": 35.74,
    "fecha": "2026-12-24",
-   "precio_usd": 4.4911,
-   "precio_eur": 4.1911
+   "precio_usd": 4.4913,
+   "precio_eur": 4.1913
   },
   {
    "indice": "Hang Seng Composite",
@@ -25849,8 +25849,8 @@
    "cierre": 45.42,
    "cierre_anterior": 45.32,
    "fecha": "2026-12-24",
-   "precio_usd": 5.7951,
-   "precio_eur": 5.408
+   "precio_usd": 5.7953,
+   "precio_eur": 5.4082
   },
   {
    "indice": "Hang Seng Composite",
@@ -25868,7 +25868,7 @@
    "cierre": 7.83,
    "cierre_anterior": 7.985,
    "fecha": "2026-12-24",
-   "precio_usd": 0.999,
+   "precio_usd": 0.9991,
    "precio_eur": 0.9323
   },
   {
@@ -25887,8 +25887,8 @@
    "cierre": 82.15,
    "cierre_anterior": 81.65,
    "fecha": "2026-12-24",
-   "precio_usd": 10.4814,
-   "precio_eur": 9.7812
+   "precio_usd": 10.4818,
+   "precio_eur": 9.7816
   },
   {
    "indice": "Hang Seng Composite",
@@ -25906,8 +25906,8 @@
    "cierre": 26.22,
    "cierre_anterior": 25.88,
    "fecha": "2026-12-24",
-   "precio_usd": 3.3454,
-   "precio_eur": 3.1219
+   "precio_usd": 3.3455,
+   "precio_eur": 3.122
   },
   {
    "indice": "Hang Seng Composite",
@@ -25925,8 +25925,8 @@
    "cierre": 337.4,
    "cierre_anterior": 338.4,
    "fecha": "2026-12-24",
-   "precio_usd": 43.0483,
-   "precio_eur": 40.1727
+   "precio_usd": 43.05,
+   "precio_eur": 40.1743
   },
   {
    "indice": "Hang Seng Composite",
@@ -25944,8 +25944,8 @@
    "cierre": 10.27,
    "cierre_anterior": 10.25,
    "fecha": "2026-12-24",
-   "precio_usd": 1.3103,
-   "precio_eur": 1.2228
+   "precio_usd": 1.3104,
+   "precio_eur": 1.2229
   },
   {
    "indice": "Hang Seng Composite",
@@ -25963,8 +25963,8 @@
    "cierre": 21.48,
    "cierre_anterior": 21.16,
    "fecha": "2026-12-24",
-   "precio_usd": 2.7406,
-   "precio_eur": 2.5575
+   "precio_usd": 2.7407,
+   "precio_eur": 2.5576
   },
   {
    "indice": "Hang Seng Composite",
@@ -25983,7 +25983,7 @@
    "cierre_anterior": 6.96,
    "fecha": "2026-12-24",
    "precio_usd": 0.881,
-   "precio_eur": 0.8221
+   "precio_eur": 0.8222
   },
   {
    "indice": "Hang Seng Composite",
@@ -26001,8 +26001,8 @@
    "cierre": 412.6,
    "cierre_anterior": 413.0,
    "fecha": "2026-12-24",
-   "precio_usd": 52.643,
-   "precio_eur": 49.1264
+   "precio_usd": 52.645,
+   "precio_eur": 49.1283
   },
   {
    "indice": "Hang Seng Composite",
@@ -26020,8 +26020,8 @@
    "cierre": 83.65,
    "cierre_anterior": 83.85,
    "fecha": "2026-12-24",
-   "precio_usd": 10.6728,
-   "precio_eur": 9.9598
+   "precio_usd": 10.6732,
+   "precio_eur": 9.9602
   },
   {
    "indice": "Hang Seng Composite",
@@ -26039,8 +26039,8 @@
    "cierre": 141.3,
    "cierre_anterior": 141.6,
    "fecha": "2026-12-24",
-   "precio_usd": 18.0282,
-   "precio_eur": 16.824
+   "precio_usd": 18.0289,
+   "precio_eur": 16.8246
   },
   {
    "indice": "Hang Seng Composite",
@@ -26077,8 +26077,8 @@
    "cierre": 57.9,
    "cierre_anterior": 59.1,
    "fecha": "2026-12-24",
-   "precio_usd": 7.3874,
-   "precio_eur": 6.8939
+   "precio_usd": 7.3877,
+   "precio_eur": 6.8942
   },
   {
    "indice": "Hang Seng Composite",
@@ -26096,8 +26096,8 @@
    "cierre": 176.1,
    "cierre_anterior": 176.0,
    "fecha": "2026-12-24",
-   "precio_usd": 22.4683,
-   "precio_eur": 20.9674
+   "precio_usd": 22.4692,
+   "precio_eur": 20.9682
   }
  ]
 }

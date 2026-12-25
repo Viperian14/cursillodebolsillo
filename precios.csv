@@ -681,7 +681,7 @@ FTSE 100,Rio Tinto,LON:RIO,RIO.L,Reino Unido,LSE,GBp,FTSE 100,GBp,6114.0,6072.0,
 FTSE 100,Rolls-Royce,LON:RR,RR.L,Reino Unido,LSE,GBp,FTSE 100,GBp,1502.0,1500.0,1494.4,2026-12-24,19.1875,17.9058
 FTSE 100,Sage,LON:SGE,SGE.L,Reino Unido,LSE,GBp,FTSE 100,GBp,1161.5,1163.0,1164.5,2026-12-24,14.8767,13.8829
 FTSE 100,Sainsbury's,LON:SBRY,SBRY.L,Reino Unido,LSE,GBp,FTSE 100,GBp,304.1,307.5,305.2,2026-12-24,3.9334,3.6707
-FTSE 100,Segro,LON:SGRO,SGRO.L,Reino Unido,LSE,GBp,FTSE 100,GBp,970.0,968.4,950.4,2026-12-24,12.3874,11.56
+FTSE 100,Segro,LON:SGRO,SGRO.L,Reino Unido,LSE,GBp,FTSE 100,GBp,970.0,968.4,968.0,2026-12-24,12.3874,11.56
 FTSE 100,Severn Trent,LON:SVT,SVT.L,Reino Unido,LSE,GBp,FTSE 100,GBp,3178.0,3224.0,3188.0,2026-12-24,41.2403,38.4854
 FTSE 100,Shell,LON:SHEL,SHEL.L,Reino Unido,LSE,GBp,FTSE 100,GBp,3808.5,3836.0,3821.5,2026-12-24,49.0688,45.791
 FTSE 100,Smith & Nephew,LON:SN,SN.L,Reino Unido,LSE,GBp,FTSE 100,GBp,1263.0,1265.0,1258.5,2026-12-24,16.1814,15.1005
@@ -934,439 +934,439 @@ Nikkei 225,Konami Group Corp.,TYO:9766,9766.T,Japón,Bolsa de Tokio,JPY,Nikkei 2
 Nikkei 225,Nitori Holdings Co.,TYO:9843,9843.T,Japón,Bolsa de Tokio,JPY,Nikkei 225,JPY,3253.0,3322.0,3258.0,2026-12-24,20.5315,19.16
 Nikkei 225,Fast Retailing Co.,TYO:9983,9983.T,Japón,Bolsa de Tokio,JPY,Nikkei 225,JPY,76400.0,76050.0,76280.0,2026-12-24,470.0247,438.6271
 Nikkei 225,Softbank Group Corp.,TYO:9984,9984.T,Japón,Bolsa de Tokio,JPY,Nikkei 225,JPY,4548.0,4517.0,4429.0,2026-12-24,27.9172,26.0523
-Hang Seng Composite,CKH HOLDINGS,HKG:0001,0001.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,64.15,64.15,64.0,2026-12-24,8.1848,7.6381
-Hang Seng Composite,CLP HOLDINGS,HKG:0002,0002.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,76.7,76.7,76.55,2026-12-24,9.786,9.1323
-Hang Seng Composite,HK & CHINA GAS,HKG:0003,0003.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.225,7.225,7.215,2026-12-24,0.9218,0.8602
-Hang Seng Composite,WHARF HOLDINGS,HKG:0004,0004.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,25.42,25.42,24.82,2026-12-24,3.2433,3.0266
-Hang Seng Composite,HSBC HOLDINGS,HKG:0005,0005.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,123.5,123.5,123.0,2026-12-24,15.7572,14.7046
-Hang Seng Composite,POWER ASSETS,HKG:0006,0006.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,64.6,64.6,64.5,2026-12-24,8.2422,7.6916
+Hang Seng Composite,CKH HOLDINGS,HKG:0001,0001.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,64.15,64.15,64.0,2026-12-24,8.1851,7.6383
+Hang Seng Composite,CLP HOLDINGS,HKG:0002,0002.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,76.7,76.7,76.55,2026-12-24,9.7864,9.1327
+Hang Seng Composite,HK & CHINA GAS,HKG:0003,0003.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.225,7.225,7.215,2026-12-24,0.9219,0.8603
+Hang Seng Composite,WHARF HOLDINGS,HKG:0004,0004.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,25.42,25.42,24.82,2026-12-24,3.2434,3.0268
+Hang Seng Composite,HSBC HOLDINGS,HKG:0005,0005.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,123.5,123.5,123.0,2026-12-24,15.7578,14.7052
+Hang Seng Composite,POWER ASSETS,HKG:0006,0006.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,64.6,64.6,64.5,2026-12-24,8.2425,7.6919
 Hang Seng Composite,PCCW,HKG:0008,0008.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.905,4.905,4.865,2026-12-24,0.6258,0.584
-Hang Seng Composite,HANG LUNG,HKG:0010,0010.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.34,11.34,11.35,2026-12-24,1.4469,1.3502
-Hang Seng Composite,HENDERSON LAND,HKG:0012,0012.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,28.66,28.66,28.32,2026-12-24,3.6567,3.4124
-Hang Seng Composite,HUTCHMED,HKG:0013,0013.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.04,22.04,21.9,2026-12-24,2.812,2.6242
-Hang Seng Composite,HYSAN DEV,HKG:0014,0014.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.89,14.89,14.83,2026-12-24,1.8998,1.7729
-Hang Seng Composite,SHK PPT,HKG:0016,0016.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,106.4,106.4,105.6,2026-12-24,13.5754,12.6686
-Hang Seng Composite,NEW WORLD DEV,HKG:0017,0017.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.115,3.115,3.02,2026-12-24,0.3974,0.3709
-Hang Seng Composite,SWIRE PACIFIC A,HKG:0019,0019.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,105.8,105.8,105.1,2026-12-24,13.4989,12.5971
+Hang Seng Composite,HANG LUNG,HKG:0010,0010.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.34,11.34,11.35,2026-12-24,1.4469,1.3503
+Hang Seng Composite,HENDERSON LAND,HKG:0012,0012.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,28.66,28.66,28.32,2026-12-24,3.6568,3.4125
+Hang Seng Composite,HUTCHMED,HKG:0013,0013.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.04,22.04,21.9,2026-12-24,2.8122,2.6243
+Hang Seng Composite,HYSAN DEV,HKG:0014,0014.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.89,14.89,14.83,2026-12-24,1.8999,1.773
+Hang Seng Composite,SHK PPT,HKG:0016,0016.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,106.4,106.4,105.6,2026-12-24,13.5759,12.6691
+Hang Seng Composite,NEW WORLD DEV,HKG:0017,0017.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.115,3.115,3.02,2026-12-24,0.3975,0.3709
+Hang Seng Composite,SWIRE PACIFIC A,HKG:0019,0019.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,105.8,105.8,105.1,2026-12-24,13.4994,12.5976
 Hang Seng Composite,SENSETIME,HKG:0020,0020.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.0,1.0,0.99,2026-12-24,0.1276,0.1191
-Hang Seng Composite,BANK OF E ASIA,HKG:0023,0023.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.27,15.27,15.06,2026-12-24,1.9483,1.8181
-Hang Seng Composite,GALAXY ENT,HKG:0027,0027.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,30.94,30.94,30.8,2026-12-24,3.9476,3.6839
-Hang Seng Composite,GREAT EAGLE H,HKG:0041,0041.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.13,14.13,13.94,2026-12-24,1.8028,1.6824
-Hang Seng Composite,MTR,HKG:0066,0066.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,31.16,31.16,31.1,2026-12-24,3.9757,3.7101
+Hang Seng Composite,BANK OF E ASIA,HKG:0023,0023.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.27,15.27,15.06,2026-12-24,1.9484,1.8182
+Hang Seng Composite,GALAXY ENT,HKG:0027,0027.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,30.94,30.94,30.8,2026-12-24,3.9477,3.684
+Hang Seng Composite,GREAT EAGLE H,HKG:0041,0041.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.13,14.13,13.94,2026-12-24,1.8029,1.6825
+Hang Seng Composite,MTR,HKG:0066,0066.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,31.16,31.16,31.1,2026-12-24,3.9758,3.7102
 Hang Seng Composite,MANYCORE TECH,HKG:0068,0068.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.31,3.31,3.175,2026-12-24,0.4223,0.3941
-Hang Seng Composite,CH OVS G OCEANS,HKG:0081,0081.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.515,2.515,2.515,2026-12-24,0.3209,0.2994
-Hang Seng Composite,SINO LAND,HKG:0083,0083.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.44,10.44,10.38,2026-12-24,1.332,1.243
-Hang Seng Composite,SWIRE PACIFIC B,HKG:0087,0087.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.47,15.47,15.49,2026-12-24,1.9738,1.8419
-Hang Seng Composite,MINIMAX,HKG:0100,0100.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,259.0,259.0,241.0,2026-12-24,33.0454,30.838
+Hang Seng Composite,CH OVS G OCEANS,HKG:0081,0081.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.515,2.515,2.515,2026-12-24,0.3209,0.2995
+Hang Seng Composite,SINO LAND,HKG:0083,0083.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.44,10.44,10.38,2026-12-24,1.3321,1.2431
+Hang Seng Composite,SWIRE PACIFIC B,HKG:0087,0087.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.47,15.47,15.49,2026-12-24,1.9739,1.842
+Hang Seng Composite,MINIMAX,HKG:0100,0100.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,259.0,259.0,241.0,2026-12-24,33.0467,30.8392
 Hang Seng Composite,HANG LUNG PPT,HKG:0101,0101.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.025,6.025,6.02,2026-12-24,0.7687,0.7174
 Hang Seng Composite,POLY PROPERTY,HKG:0119,0119.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.845,0.845,0.845,2026-12-24,0.1078,0.1006
 Hang Seng Composite,YUEXIU PROPERTY,HKG:0123,0123.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.765,2.765,2.75,2026-12-24,0.3528,0.3292
 Hang Seng Composite,KUNLUN ENERGY,HKG:0135,0135.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.835,7.835,7.93,2026-12-24,0.9997,0.9329
 Hang Seng Composite,CHINA RUYI,HKG:0136,0136.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.18,1.18,1.165,2026-12-24,0.1506,0.1405
-Hang Seng Composite,FIRST PACIFIC,HKG:0142,0142.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.79,4.79,4.805,2026-12-24,0.6111,0.5703
+Hang Seng Composite,FIRST PACIFIC,HKG:0142,0142.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.79,4.79,4.805,2026-12-24,0.6112,0.5703
 Hang Seng Composite,HARBIN ELECTRIC,HKG:1133,1133.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.75,10.75,10.67,2026-12-24,1.3716,1.28
-Hang Seng Composite,COSCO SHIP ENGY,HKG:1138,1138.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.5,15.5,15.22,2026-12-24,1.9776,1.8455
-Hang Seng Composite,ZOOMLION,HKG:1157,1157.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.535,5.535,5.52,2026-12-24,0.7062,0.659
+Hang Seng Composite,COSCO SHIP ENGY,HKG:1138,1138.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.5,15.5,15.22,2026-12-24,1.9777,1.8456
+Hang Seng Composite,ZOOMLION,HKG:1157,1157.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.535,5.535,5.52,2026-12-24,0.7062,0.6591
 Hang Seng Composite,CGN MINING,HKG:1164,1164.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.965,1.965,1.915,2026-12-24,0.2507,0.234
-Hang Seng Composite,YANKUANG,HKG:1171,1171.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.86,11.86,11.98,2026-12-24,1.5132,1.4121
-Hang Seng Composite,SBP GROUP,HKG:1177,1177.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.29,6.29,6.33,2026-12-24,0.8025,0.7489
-Hang Seng Composite,HWORLD,HKG:1179,1179.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,41.8,41.8,41.9,2026-12-24,5.3332,4.9769
+Hang Seng Composite,YANKUANG,HKG:1171,1171.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.86,11.86,11.98,2026-12-24,1.5133,1.4122
+Hang Seng Composite,SBP GROUP,HKG:1177,1177.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.29,6.29,6.33,2026-12-24,0.8026,0.749
+Hang Seng Composite,HWORLD,HKG:1179,1179.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,41.8,41.8,41.9,2026-12-24,5.3334,4.9771
 Hang Seng Composite,CHINA RAIL CONS,HKG:1186,1186.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.87,3.87,3.87,2026-12-24,0.4938,0.4608
-Hang Seng Composite,CREALIGHTS,HKG:1191,1191.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,44.22,44.22,47.98,2026-12-24,5.642,5.2651
-Hang Seng Composite,CHINA RES GAS,HKG:1193,1193.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.37,16.37,16.49,2026-12-24,2.0886,1.9491
+Hang Seng Composite,CREALIGHTS,HKG:1191,1191.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,44.22,44.22,47.98,2026-12-24,5.6422,5.2653
+Hang Seng Composite,CHINA RES GAS,HKG:1193,1193.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.37,16.37,16.49,2026-12-24,2.0887,1.9492
 Hang Seng Composite,REALORD TECH,HKG:1196,1196.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.142,0.142,0.144,2026-12-24,0.0181,0.0169
 Hang Seng Composite,COSCO SHIP PORT,HKG:1199,1199.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.955,6.955,6.935,2026-12-24,0.8874,0.8281
 Hang Seng Composite,MMG,HKG:1208,1208.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.875,5.875,5.82,2026-12-24,0.7496,0.6995
-Hang Seng Composite,CHINA RES MIXC,HKG:1209,1209.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,39.52,39.52,39.38,2026-12-24,5.0423,4.7055
-Hang Seng Composite,BYD COMPANY,HKG:1211,1211.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,57.0,57.0,56.55,2026-12-24,7.2725,6.7867
-Hang Seng Composite,LDROBOT,HKG:1236,1236.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.04,26.04,25.34,2026-12-24,3.3224,3.1005
+Hang Seng Composite,CHINA RES MIXC,HKG:1209,1209.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,39.52,39.52,39.38,2026-12-24,5.0425,4.7057
+Hang Seng Composite,BYD COMPANY,HKG:1211,1211.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,57.0,57.0,56.55,2026-12-24,7.2728,6.787
+Hang Seng Composite,LDROBOT,HKG:1236,1236.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.04,26.04,25.34,2026-12-24,3.3225,3.1006
 Hang Seng Composite,CHINFMINING,HKG:1258,1258.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.75,9.75,9.745,2026-12-24,1.244,1.1609
-Hang Seng Composite,HENGRUI PHARMA,HKG:1276,1276.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,41.98,41.98,42.3,2026-12-24,5.3562,4.9984
+Hang Seng Composite,HENGRUI PHARMA,HKG:1276,1276.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,41.98,41.98,42.3,2026-12-24,5.3564,4.9986
 Hang Seng Composite,KINETIC DEV,HKG:1277,1277.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.79,1.79,1.78,2026-12-24,0.2284,0.2131
 Hang Seng Composite,IMPRO PRECISION,HKG:1286,1286.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.65,4.65,4.42,2026-12-24,0.5933,0.5537
 Hang Seng Composite,ABC,HKG:1288,1288.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.995,6.995,6.88,2026-12-24,0.8925,0.8329
-Hang Seng Composite,AIA,HKG:1299,1299.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,73.1,73.1,73.05,2026-12-24,9.3267,8.7037
+Hang Seng Composite,AIA,HKG:1299,1299.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,73.1,73.1,73.05,2026-12-24,9.3271,8.704
 Hang Seng Composite,LIFETECH SCI,HKG:1302,1302.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.755,1.755,1.675,2026-12-24,0.2239,0.209
-Hang Seng Composite,SITC,HKG:1308,1308.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,44.06,44.06,44.26,2026-12-24,5.6215,5.246
-Hang Seng Composite,HKBN,HKG:1310,1310.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.67,4.67,4.6,2026-12-24,0.5958,0.556
+Hang Seng Composite,SITC,HKG:1308,1308.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,44.06,44.06,44.26,2026-12-24,5.6218,5.2462
+Hang Seng Composite,HKBN,HKG:1310,1310.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.67,4.67,4.6,2026-12-24,0.5959,0.5561
 Hang Seng Composite,CR BLDG MAT TEC,HKG:1313,1313.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.93,0.93,0.945,2026-12-24,0.1187,0.1107
-Hang Seng Composite,NEXTEER,HKG:1316,1316.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.1,5.1,4.96,2026-12-24,0.6507,0.6072
-Hang Seng Composite,MAO GEPING,HKG:1318,1318.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,54.75,54.75,55.2,2026-12-24,6.9855,6.5188
+Hang Seng Composite,NEXTEER,HKG:1316,1316.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.1,5.1,4.96,2026-12-24,0.6507,0.6073
+Hang Seng Composite,MAO GEPING,HKG:1318,1318.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,54.75,54.75,55.2,2026-12-24,6.9857,6.5191
 Hang Seng Composite,BRETON,HKG:1333,1333.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.845,3.845,3.805,2026-12-24,0.4906,0.4578
-Hang Seng Composite,NCI,HKG:1336,1336.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.92,35.92,35.82,2026-12-24,4.583,4.2768
-Hang Seng Composite,PICC GROUP,HKG:1339,1339.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.235,5.235,5.19,2026-12-24,0.6679,0.6233
-Hang Seng Composite,HUA HONG GRACE,HKG:1347,1347.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,67.6,67.6,66.8,2026-12-24,8.625,8.0488
+Hang Seng Composite,NCI,HKG:1336,1336.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.92,35.92,35.82,2026-12-24,4.5832,4.277
+Hang Seng Composite,PICC GROUP,HKG:1339,1339.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.235,5.235,5.19,2026-12-24,0.668,0.6233
+Hang Seng Composite,HUA HONG GRACE,HKG:1347,1347.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,67.6,67.6,66.8,2026-12-24,8.6253,8.0491
 Hang Seng Composite,MEITU,HKG:1357,1357.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.625,3.625,3.59,2026-12-24,0.4625,0.4316
 Hang Seng Composite,CHINA CINDA,HKG:1359,1359.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.84,0.84,0.835,2026-12-24,0.1072,0.1
 Hang Seng Composite,361 DEGREES,HKG:1361,1361.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.425,4.425,4.405,2026-12-24,0.5646,0.5269
-Hang Seng Composite,GUMING,HKG:1364,1364.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.34,23.34,23.26,2026-12-24,2.9779,2.779
+Hang Seng Composite,GUMING,HKG:1364,1364.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.34,23.34,23.26,2026-12-24,2.978,2.7791
 Hang Seng Composite,XTEP INT'L,HKG:1368,1368.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.74,3.74,3.755,2026-12-24,0.4772,0.4453
-Hang Seng Composite,CHINAHONGQIAO,HKG:1378,1378.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.03,17.03,17.47,2026-12-24,2.1728,2.0277
-Hang Seng Composite,DEEPEXI TECH,HKG:1384,1384.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.79,7.79,7.53,2026-12-24,0.9939,0.9275
-Hang Seng Composite,SHANGHAI FUDAN,HKG:1385,1385.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.24,21.24,20.9,2026-12-24,2.71,2.529
+Hang Seng Composite,CHINAHONGQIAO,HKG:1378,1378.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.03,17.03,17.47,2026-12-24,2.1729,2.0278
+Hang Seng Composite,DEEPEXI TECH,HKG:1384,1384.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.79,7.79,7.53,2026-12-24,0.994,0.9276
+Hang Seng Composite,SHANGHAI FUDAN,HKG:1385,1385.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.24,21.24,20.9,2026-12-24,2.7101,2.529
 Hang Seng Composite,HQVT,HKG:1392,1392.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.075,5.075,5.6,2026-12-24,0.6475,0.6043
-Hang Seng Composite,ICBC,HKG:1398,1398.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.98,7.98,7.93,2026-12-24,1.0182,0.9501
-Hang Seng Composite,DPC DASH,HKG:1405,1405.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.72,35.72,35.18,2026-12-24,4.5575,4.253
-Hang Seng Composite,COWELL,HKG:1415,1415.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,20.48,20.48,19.96,2026-12-24,2.613,2.4385
-Hang Seng Composite,BRIGHT SMART,HKG:1428,1428.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.98,4.98,4.985,2026-12-24,0.6354,0.5929
-Hang Seng Composite,STAR SHINE HLDG,HKG:1440,1440.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.34,3.34,3.285,2026-12-24,0.4261,0.3977
+Hang Seng Composite,ICBC,HKG:1398,1398.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.98,7.98,7.93,2026-12-24,1.0182,0.9502
+Hang Seng Composite,DPC DASH,HKG:1405,1405.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.72,35.72,35.18,2026-12-24,4.5576,4.2532
+Hang Seng Composite,COWELL,HKG:1415,1415.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,20.48,20.48,19.96,2026-12-24,2.6131,2.4386
+Hang Seng Composite,BRIGHT SMART,HKG:1428,1428.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.98,4.98,4.985,2026-12-24,0.6354,0.593
+Hang Seng Composite,STAR SHINE HLDG,HKG:1440,1440.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.34,3.34,3.285,2026-12-24,0.4262,0.3977
 Hang Seng Composite,Q TECH,HKG:1478,1478.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.845,3.845,3.71,2026-12-24,0.4906,0.4578
-Hang Seng Composite,UISEE TECH,HKG:1511,1511.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,53.95,53.95,52.85,2026-12-24,6.8834,6.4236
-Hang Seng Composite,LIVZON PHARMA,HKG:1513,1513.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.82,22.82,22.9,2026-12-24,2.9116,2.7171
-Hang Seng Composite,J&T EXPRESS,HKG:1519,1519.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.32,8.32,8.47,2026-12-24,1.0615,0.9906
-Hang Seng Composite,3SBIO,HKG:1530,1530.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.64,13.64,13.69,2026-12-24,1.7403,1.6241
-Hang Seng Composite,GENSCRIPT BIO,HKG:1548,1548.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,38.16,38.16,36.94,2026-12-24,4.8688,4.5435
-Hang Seng Composite,YIHAI INTL,HKG:1579,1579.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.71,16.71,16.9,2026-12-24,2.132,1.9896
-Hang Seng Composite,YADEA,HKG:1585,1585.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.455,9.455,9.29,2026-12-24,1.2063,1.1258
-Hang Seng Composite,STAR SPORTS MED,HKG:1609,1609.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,44.64,44.64,46.38,2026-12-24,5.6955,5.3151
+Hang Seng Composite,UISEE TECH,HKG:1511,1511.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,53.95,53.95,52.85,2026-12-24,6.8837,6.4238
+Hang Seng Composite,LIVZON PHARMA,HKG:1513,1513.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.82,22.82,22.9,2026-12-24,2.9117,2.7172
+Hang Seng Composite,J&T EXPRESS,HKG:1519,1519.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.32,8.32,8.47,2026-12-24,1.0616,0.9907
+Hang Seng Composite,3SBIO,HKG:1530,1530.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.64,13.64,13.69,2026-12-24,1.7404,1.6241
+Hang Seng Composite,GENSCRIPT BIO,HKG:1548,1548.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,38.16,38.16,36.94,2026-12-24,4.869,4.5437
+Hang Seng Composite,YIHAI INTL,HKG:1579,1579.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.71,16.71,16.9,2026-12-24,2.1321,1.9897
+Hang Seng Composite,YADEA,HKG:1585,1585.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.455,9.455,9.29,2026-12-24,1.2064,1.1258
+Hang Seng Composite,STAR SPORTS MED,HKG:1609,1609.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,44.64,44.64,46.38,2026-12-24,5.6958,5.3153
 Hang Seng Composite,COFCO JOYCOME,HKG:1610,1610.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.79,0.79,0.8,2026-12-24,0.1008,0.0941
-Hang Seng Composite,TSUGAMI CHINA,HKG:1651,1651.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,42.68,42.68,40.04,2026-12-24,5.4455,5.0817
-Hang Seng Composite,PSBC,HKG:1658,1658.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.535,5.535,5.445,2026-12-24,0.7062,0.659
+Hang Seng Composite,TSUGAMI CHINA,HKG:1651,1651.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,42.68,42.68,40.04,2026-12-24,5.4457,5.0819
+Hang Seng Composite,PSBC,HKG:1658,1658.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.535,5.535,5.445,2026-12-24,0.7062,0.6591
 Hang Seng Composite,ASCLETIS,HKG:1672,1672.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.31,4.31,4.215,2026-12-24,0.5499,0.5132
 Hang Seng Composite,ASIAINFO TECH,HKG:1675,1675.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.805,2.805,2.76,2026-12-24,0.3579,0.334
-Hang Seng Composite,CONSUN PHARMA,HKG:1681,1681.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.13,16.13,16.39,2026-12-24,2.058,1.9205
+Hang Seng Composite,CONSUN PHARMA,HKG:1681,1681.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.13,16.13,16.39,2026-12-24,2.0581,1.9206
 Hang Seng Composite,SUNEVISION,HKG:1686,1686.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.075,4.075,4.085,2026-12-24,0.5199,0.4852
-Hang Seng Composite,TME ‑ SW,HKG:1698,1698.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,41.9,41.9,42.5,2026-12-24,5.346,4.9888
+Hang Seng Composite,TME ‑ SW,HKG:1698,1698.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,41.9,41.9,42.5,2026-12-24,5.3462,4.989
 Hang Seng Composite,TIME INTERCON,HKG:1729,1729.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.435,9.435,9.06,2026-12-24,1.2038,1.1234
-Hang Seng Composite,CENTRAL NEW EGY,HKG:1735,1735.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.845,8.845,8.85,2026-12-24,1.1285,1.0531
-Hang Seng Composite,CRRC,HKG:1766,1766.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.635,5.635,5.78,2026-12-24,0.719,0.6709
-Hang Seng Composite,BUSYMING,HKG:1768,1768.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,299.0,299.0,301.4,2026-12-24,38.1489,35.6006
-Hang Seng Composite,GANFENGLITHIUM,HKG:1772,1772.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.9,19.9,19.97,2026-12-24,2.539,2.3694
-Hang Seng Composite,GF SEC,HKG:1776,1776.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.48,15.48,15.4,2026-12-24,1.9751,1.8431
-Hang Seng Composite,LONGBIO ‑ B,HKG:1779,1779.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,32.72,32.72,33.28,2026-12-24,4.1747,3.8958
+Hang Seng Composite,CENTRAL NEW EGY,HKG:1735,1735.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.845,8.845,8.85,2026-12-24,1.1286,1.0532
+Hang Seng Composite,CRRC,HKG:1766,1766.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.635,5.635,5.78,2026-12-24,0.719,0.671
+Hang Seng Composite,BUSYMING,HKG:1768,1768.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,299.0,299.0,301.4,2026-12-24,38.1504,35.602
+Hang Seng Composite,GANFENGLITHIUM,HKG:1772,1772.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.9,19.9,19.97,2026-12-24,2.5391,2.3695
+Hang Seng Composite,GF SEC,HKG:1776,1776.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.48,15.48,15.4,2026-12-24,1.9751,1.8432
+Hang Seng Composite,LONGBIO ‑ B,HKG:1779,1779.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,32.72,32.72,33.28,2026-12-24,4.1749,3.896
 Hang Seng Composite,ENVISION GREEN,HKG:1783,1783.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.03,3.03,3.065,2026-12-24,0.3866,0.3608
-Hang Seng Composite,SD GOLD,HKG:1787,1787.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.56,16.56,16.53,2026-12-24,2.1129,1.9717
+Hang Seng Composite,SD GOLD,HKG:1787,1787.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.56,16.56,16.53,2026-12-24,2.1129,1.9718
 Hang Seng Composite,GUOTAI JUNAN I,HKG:1788,1788.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.975,2.975,2.975,2026-12-24,0.3796,0.3542
-Hang Seng Composite,AK MEDICAL,HKG:1789,1789.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.085,5.085,5.08,2026-12-24,0.6488,0.6054
-Hang Seng Composite,EAST BUY,HKG:1797,1797.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.94,26.94,26.36,2026-12-24,3.4372,3.2076
-Hang Seng Composite,CHINA COMM,HKG:1800,1800.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.01,3.01,3.005,2026-12-24,0.384,0.3584
-Hang Seng Composite,INNOVENT BIO,HKG:1801,1801.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,85.35,85.35,84.75,2026-12-24,10.8897,10.1622
-Hang Seng Composite,XIAOMI,HKG:1810,1810.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,25.22,25.22,24.7,2026-12-24,3.2178,3.0028
+Hang Seng Composite,AK MEDICAL,HKG:1789,1789.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.085,5.085,5.08,2026-12-24,0.6488,0.6055
+Hang Seng Composite,EAST BUY,HKG:1797,1797.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.94,26.94,26.36,2026-12-24,3.4374,3.2077
+Hang Seng Composite,CHINA COMM,HKG:1800,1800.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.01,3.01,3.005,2026-12-24,0.3841,0.3584
+Hang Seng Composite,INNOVENT BIO,HKG:1801,1801.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,85.35,85.35,84.75,2026-12-24,10.8901,10.1626
+Hang Seng Composite,XIAOMI,HKG:1810,1810.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,25.22,25.22,24.7,2026-12-24,3.2179,3.0029
 Hang Seng Composite,CGN NEW ENERGY,HKG:1811,1811.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.015,2.015,2.005,2026-12-24,0.2571,0.2399
-Hang Seng Composite,CGN POWER,HKG:1816,1816.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.34,3.34,3.25,2026-12-24,0.4261,0.3977
-Hang Seng Composite,ZHAOJIN MINING,HKG:1818,1818.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.22,16.22,15.89,2026-12-24,2.0695,1.9312
-Hang Seng Composite,FWD,HKG:1828,1828.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,36.7,36.7,36.22,2026-12-24,4.6825,4.3697
+Hang Seng Composite,CGN POWER,HKG:1816,1816.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.34,3.34,3.25,2026-12-24,0.4262,0.3977
+Hang Seng Composite,ZHAOJIN MINING,HKG:1818,1818.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.22,16.22,15.89,2026-12-24,2.0696,1.9313
+Hang Seng Composite,FWD,HKG:1828,1828.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,36.7,36.7,36.22,2026-12-24,4.6827,4.3699
 Hang Seng Composite,PA GOODDOCTOR,HKG:1833,1833.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.81,4.81,4.805,2026-12-24,0.6137,0.5727
-Hang Seng Composite,STELLA HOLDINGS,HKG:1836,1836.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.48,11.48,11.43,2026-12-24,1.4647,1.3669
+Hang Seng Composite,STELLA HOLDINGS,HKG:1836,1836.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.48,11.48,11.43,2026-12-24,1.4648,1.3669
 Hang Seng Composite,MOBVISTA,HKG:1860,1860.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.285,8.285,8.12,2026-12-24,1.0571,0.9865
 Hang Seng Composite,CHINA XLX FERT,HKG:1866,1866.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.245,9.245,9.145,2026-12-24,1.1796,1.1008
 Hang Seng Composite,BUD APAC,HKG:1876,1876.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.19,6.19,6.15,2026-12-24,0.7898,0.737
-Hang Seng Composite,XIZHI TECH,HKG:1879,1879.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,164.6,164.6,173.8,2026-12-24,21.0011,19.5982
-Hang Seng Composite,CTG DUTY‑FREE,HKG:1880,1880.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,39.02,39.02,39.42,2026-12-24,4.9785,4.6459
-Hang Seng Composite,HAITIAN INT'L,HKG:1882,1882.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.47,17.47,17.45,2026-12-24,2.229,2.0801
+Hang Seng Composite,XIZHI TECH,HKG:1879,1879.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,164.6,164.6,173.8,2026-12-24,21.0019,19.5989
+Hang Seng Composite,CTG DUTY‑FREE,HKG:1880,1880.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,39.02,39.02,39.42,2026-12-24,4.9787,4.6461
+Hang Seng Composite,HAITIAN INT'L,HKG:1882,1882.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.47,17.47,17.45,2026-12-24,2.2291,2.0802
 Hang Seng Composite,CITIC TELECOM,HKG:1883,1883.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.34,2.34,2.33,2026-12-24,0.2986,0.2786
-Hang Seng Composite,KB LAMINATES,HKG:1888,1888.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,20.96,20.96,20.76,2026-12-24,2.6743,2.4956
+Hang Seng Composite,KB LAMINATES,HKG:1888,1888.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,20.96,20.96,20.76,2026-12-24,2.6744,2.4957
 Hang Seng Composite,MAOYAN ENT,HKG:1896,1896.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.855,2.855,2.955,2026-12-24,0.3643,0.3399
 Hang Seng Composite,CHINA COAL,HKG:1898,1898.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.54,10.54,10.66,2026-12-24,1.3448,1.255
 Hang Seng Composite,CHINA RISUN GP,HKG:1907,1907.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.415,1.415,1.36,2026-12-24,0.1805,0.1685
-Hang Seng Composite,C&D INTL GROUP,HKG:1908,1908.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,12.56,12.56,12.64,2026-12-24,1.6025,1.4955
-Hang Seng Composite,SAMSONITE,HKG:1910,1910.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.42,14.42,14.4,2026-12-24,1.8398,1.7169
-Hang Seng Composite,PRADA,HKG:1913,1913.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,33.06,33.06,33.64,2026-12-24,4.2181,3.9363
+Hang Seng Composite,C&D INTL GROUP,HKG:1908,1908.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,12.56,12.56,12.64,2026-12-24,1.6026,1.4955
+Hang Seng Composite,SAMSONITE,HKG:1910,1910.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.42,14.42,14.4,2026-12-24,1.8399,1.717
+Hang Seng Composite,PRADA,HKG:1913,1913.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,33.06,33.06,33.64,2026-12-24,4.2182,3.9365
 Hang Seng Composite,SUNAC,HKG:1918,1918.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.3,0.3,0.3,2026-12-24,0.0383,0.0357
-Hang Seng Composite,COSCO SHIP HOLD,HKG:1919,1919.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.24,18.24,18.27,2026-12-24,2.3272,2.1718
+Hang Seng Composite,COSCO SHIP HOLD,HKG:1919,1919.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.24,18.24,18.27,2026-12-24,2.3273,2.1718
 Hang Seng Composite,DALIPAL HLDG,HKG:1921,1921.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.19,3.19,3.215,2026-12-24,0.407,0.3798
-Hang Seng Composite,SANDS CHINA LTD,HKG:1928,1928.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.59,9.59,9.6,2026-12-24,1.2236,1.1418
+Hang Seng Composite,SANDS CHINA LTD,HKG:1928,1928.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.59,9.59,9.6,2026-12-24,1.2236,1.1419
 Hang Seng Composite,CHOW TAI FOOK,HKG:1929,1929.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.78,11.78,11.69,2026-12-24,1.503,1.4026
 Hang Seng Composite,JXR,HKG:1951,1951.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.14,2.14,2.14,2026-12-24,0.273,0.2548
-Hang Seng Composite,EVEREST MED,HKG:1952,1952.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.28,21.28,21.02,2026-12-24,2.7151,2.5337
-Hang Seng Composite,WENGE AI,HKG:1956,1956.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.12,35.12,36.36,2026-12-24,4.4809,4.1816
+Hang Seng Composite,EVEREST MED,HKG:1952,1952.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.28,21.28,21.02,2026-12-24,2.7152,2.5338
+Hang Seng Composite,WENGE AI,HKG:1956,1956.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.12,35.12,36.36,2026-12-24,4.4811,4.1817
 Hang Seng Composite,BCQ,HKG:1963,1963.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.245,8.245,8.25,2026-12-24,1.052,0.9817
-Hang Seng Composite,SWIREPROPERTIES,HKG:1972,1972.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.44,24.44,24.5,2026-12-24,3.1183,2.91
+Hang Seng Composite,SWIREPROPERTIES,HKG:1972,1972.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.44,24.44,24.5,2026-12-24,3.1184,2.9101
 Hang Seng Composite,MINSHENG BANK,HKG:1988,1988.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.13,3.13,3.12,2026-12-24,0.3994,0.3727
-Hang Seng Composite,WHARF REIC,HKG:1997,1997.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,33.12,33.12,32.82,2026-12-24,4.2257,3.9435
+Hang Seng Composite,WHARF REIC,HKG:1997,1997.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,33.12,33.12,32.82,2026-12-24,4.2259,3.9436
 Hang Seng Composite,MAN WAH HLDGS,HKG:1999,1999.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.995,1.995,1.995,2026-12-24,0.2545,0.2375
 Hang Seng Composite,SSY GROUP,HKG:2005,2005.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.33,2.33,2.35,2026-12-24,0.2973,0.2774
 Hang Seng Composite,COUNTRY GARDEN,HKG:2007,2007.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.094,0.094,0.095,2026-12-24,0.012,0.0112
 Hang Seng Composite,WEIMOB INC,HKG:2013,2013.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.49,0.49,0.485,2026-12-24,0.0625,0.0583
-Hang Seng Composite,LI AUTO,HKG:2015,2015.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,48.76,48.76,48.28,2026-12-24,6.2212,5.8056
+Hang Seng Composite,LI AUTO,HKG:2015,2015.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,48.76,48.76,48.28,2026-12-24,6.2215,5.8059
 Hang Seng Composite,CZBANK,HKG:2016,2016.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.455,2.455,2.44,2026-12-24,0.3132,0.2923
-Hang Seng Composite,AAC TECH,HKG:2018,2018.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,36.64,36.64,35.12,2026-12-24,4.6748,4.3626
-Hang Seng Composite,ANTA SPORTS,HKG:2020,2020.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,79.75,79.75,79.25,2026-12-24,10.1752,9.4955
-Hang Seng Composite,PONY,HKG:2026,2026.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.62,23.62,22.9,2026-12-24,3.0136,2.8123
+Hang Seng Composite,AAC TECH,HKG:2018,2018.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,36.64,36.64,35.12,2026-12-24,4.675,4.3627
+Hang Seng Composite,ANTA SPORTS,HKG:2020,2020.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,79.75,79.75,79.25,2026-12-24,10.1756,9.4958
+Hang Seng Composite,PONY,HKG:2026,2026.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.62,23.62,22.9,2026-12-24,3.0138,2.8124
 Hang Seng Composite,FIH,HKG:2038,2038.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.82,14.82,14.45,2026-12-24,1.8909,1.7646
 Hang Seng Composite,CIMC,HKG:2039,2039.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.915,8.915,8.955,2026-12-24,1.1375,1.0615
-Hang Seng Composite,SANHUA,HKG:2050,2050.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.46,23.46,22.06,2026-12-24,2.9932,2.7933
-Hang Seng Composite,ZTO EXPRESS,HKG:2057,2057.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,166.0,166.0,166.3,2026-12-24,21.1797,19.7649
-Hang Seng Composite,BOSS ZHIPIN,HKG:2076,2076.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,59.25,59.25,58.9,2026-12-24,7.5596,7.0546
+Hang Seng Composite,SANHUA,HKG:2050,2050.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.46,23.46,22.06,2026-12-24,2.9933,2.7934
+Hang Seng Composite,ZTO EXPRESS,HKG:2057,2057.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,166.0,166.0,166.3,2026-12-24,21.1805,19.7656
+Hang Seng Composite,BOSS ZHIPIN,HKG:2076,2076.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,59.25,59.25,58.9,2026-12-24,7.5599,7.0549
 Hang Seng Composite,SIMCERE PHARMA,HKG:2096,2096.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.43,9.43,9.53,2026-12-24,1.2032,1.1228
-Hang Seng Composite,MIXUE GROUP,HKG:2097,2097.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,190.0,190.0,190.8,2026-12-24,24.2418,22.6225
-Hang Seng Composite,CHINAGOLDINTL,HKG:2099,2099.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,143.2,143.2,140.9,2026-12-24,18.2707,17.0502
+Hang Seng Composite,MIXUE GROUP,HKG:2097,2097.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,190.0,190.0,190.8,2026-12-24,24.2427,22.6233
+Hang Seng Composite,CHINAGOLDINTL,HKG:2099,2099.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,143.2,143.2,140.9,2026-12-24,18.2714,17.0508
 Hang Seng Composite,CHINA LESSO,HKG:2128,2128.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.765,2.765,2.765,2026-12-24,0.3528,0.3292
-Hang Seng Composite,HBM HOLDINGS,HKG:2142,2142.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.99,9.99,10.13,2026-12-24,1.2746,1.1895
-Hang Seng Composite,CHICMAX,HKG:2145,2145.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,29.44,29.44,27.14,2026-12-24,3.7562,3.5053
+Hang Seng Composite,HBM HOLDINGS,HKG:2142,2142.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.99,9.99,10.13,2026-12-24,1.2747,1.1895
+Hang Seng Composite,CHICMAX,HKG:2145,2145.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,29.44,29.44,27.14,2026-12-24,3.7563,3.5054
 Hang Seng Composite,MORIMATSU INTL,HKG:2155,2155.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.875,5.875,5.83,2026-12-24,0.7496,0.6995
-Hang Seng Composite,LEPU BIO,HKG:2157,2157.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.31,2.31,2.285,2026-12-24,0.2947,0.275
-Hang Seng Composite,KEYMED BIO ‑ B,HKG:2162,2162.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,77.35,77.35,76.75,2026-12-24,9.869,9.2097
-Hang Seng Composite,CARSGEN ‑ B,HKG:2171,2171.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.885,8.885,8.815,2026-12-24,1.1336,1.0579
-Hang Seng Composite,MICROPORT,HKG:2172,2172.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.055,8.055,8.055,2026-12-24,1.0277,0.9591
+Hang Seng Composite,LEPU BIO,HKG:2157,2157.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.31,2.31,2.285,2026-12-24,0.2947,0.2751
+Hang Seng Composite,KEYMED BIO ‑ B,HKG:2162,2162.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,77.35,77.35,76.75,2026-12-24,9.8693,9.2101
+Hang Seng Composite,CARSGEN ‑ B,HKG:2171,2171.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.885,8.885,8.815,2026-12-24,1.1337,1.0579
+Hang Seng Composite,MICROPORT,HKG:2172,2172.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.055,8.055,8.055,2026-12-24,1.0278,0.9591
 Hang Seng Composite,LUYE PHARMA,HKG:2186,2186.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.65,1.65,1.64,2026-12-24,0.2105,0.1965
 Hang Seng Composite,MEDLIVE,HKG:2192,2192.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.415,7.415,7.22,2026-12-24,0.9461,0.8829
-Hang Seng Composite,FOSUN PHARMA,HKG:2196,2196.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.1,16.1,15.93,2026-12-24,2.0542,1.917
+Hang Seng Composite,FOSUN PHARMA,HKG:2196,2196.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.1,16.1,15.93,2026-12-24,2.0543,1.917
 Hang Seng Composite,CHINA VANKE,HKG:2202,2202.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.76,1.76,1.8,2026-12-24,0.2246,0.2096
 Hang Seng Composite,JINHAI MED TECH,HKG:2225,2225.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.635,3.635,3.59,2026-12-24,0.4638,0.4328
-Hang Seng Composite,XTALPI,HKG:2228,2228.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.32,5.32,5.18,2026-12-24,0.6788,0.6334
-Hang Seng Composite,CRYSTAL INTL,HKG:2232,2232.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.64,8.64,8.42,2026-12-24,1.1024,1.0287
+Hang Seng Composite,XTALPI,HKG:2228,2228.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.32,5.32,5.18,2026-12-24,0.6788,0.6335
+Hang Seng Composite,CRYSTAL INTL,HKG:2232,2232.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.64,8.64,8.42,2026-12-24,1.1024,1.0288
 Hang Seng Composite,WESTCHINACEME,HKG:2233,2233.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.705,1.705,1.705,2026-12-24,0.2175,0.203
 Hang Seng Composite,GAC GROUP,HKG:2238,2238.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.91,1.91,1.885,2026-12-24,0.2437,0.2274
-Hang Seng Composite,MEDBOT ‑ B,HKG:2252,2252.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.18,21.18,21.18,2026-12-24,2.7023,2.5218
-Hang Seng Composite,ZIJIN GOLD INTL,HKG:2259,2259.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,113.6,113.6,113.3,2026-12-24,14.494,13.5258
-Hang Seng Composite,WUXI XDC,HKG:2268,2268.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,68.05,68.05,66.05,2026-12-24,8.6824,8.1024
-Hang Seng Composite,WUXI BIO,HKG:2269,2269.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,52.6,52.6,50.65,2026-12-24,6.7112,6.2628
-Hang Seng Composite,KEYTOP PARKING,HKG:2272,2272.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,474.4,474.4,472.2,2026-12-24,60.528,56.4847
-Hang Seng Composite,GUSHENGTANG,HKG:2273,2273.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.58,24.58,24.6,2026-12-24,3.1361,2.9266
-Hang Seng Composite,CONANT OPTICAL,HKG:2276,2276.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,38.82,38.82,39.0,2026-12-24,4.953,4.6221
-Hang Seng Composite,MGM CHINA,HKG:2282,2282.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.555,9.555,9.45,2026-12-24,1.2191,1.1377
-Hang Seng Composite,CHERVON,HKG:2285,2285.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,33.2,33.2,30.56,2026-12-24,4.2359,3.953
-Hang Seng Composite,SHENZHOU INTL,HKG:2313,2313.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,43.7,43.7,43.72,2026-12-24,5.5756,5.2032
-Hang Seng Composite,LEE & MAN PAPER,HKG:2314,2314.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.01,3.01,2.94,2026-12-24,0.384,0.3584
-Hang Seng Composite,PING AN,HKG:2318,2318.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,51.25,51.25,50.85,2026-12-24,6.5389,6.1021
-Hang Seng Composite,MENGNIU DAIRY,HKG:2319,2319.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.7,21.7,21.74,2026-12-24,2.7687,2.5837
-Hang Seng Composite,PICC P&C,HKG:2328,2328.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.05,17.05,16.98,2026-12-24,2.1754,2.0301
-Hang Seng Composite,LI NING,HKG:2331,2331.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.01,13.01,12.99,2026-12-24,1.6599,1.549
-Hang Seng Composite,GWMOTOR,HKG:2333,2333.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.065,6.065,5.93,2026-12-24,0.7738,0.7221
-Hang Seng Composite,MICOT PHARMA,HKG:2335,2335.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.2,16.2,16.56,2026-12-24,2.0669,1.9289
-Hang Seng Composite,WEICHAI POWER,HKG:2338,2338.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.14,21.14,20.88,2026-12-24,2.6972,2.517
+Hang Seng Composite,MEDBOT ‑ B,HKG:2252,2252.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.18,21.18,21.18,2026-12-24,2.7024,2.5219
+Hang Seng Composite,ZIJIN GOLD INTL,HKG:2259,2259.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,113.6,113.6,113.3,2026-12-24,14.4946,13.5264
+Hang Seng Composite,WUXI XDC,HKG:2268,2268.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,68.05,68.05,66.05,2026-12-24,8.6827,8.1027
+Hang Seng Composite,WUXI BIO,HKG:2269,2269.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,52.6,52.6,50.65,2026-12-24,6.7114,6.2631
+Hang Seng Composite,KEYTOP PARKING,HKG:2272,2272.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,474.4,474.4,472.2,2026-12-24,60.5303,56.4869
+Hang Seng Composite,GUSHENGTANG,HKG:2273,2273.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.58,24.58,24.6,2026-12-24,3.1362,2.9267
+Hang Seng Composite,CONANT OPTICAL,HKG:2276,2276.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,38.82,38.82,39.0,2026-12-24,4.9532,4.6223
+Hang Seng Composite,MGM CHINA,HKG:2282,2282.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.555,9.555,9.45,2026-12-24,1.2192,1.1377
+Hang Seng Composite,CHERVON,HKG:2285,2285.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,33.2,33.2,30.56,2026-12-24,4.2361,3.9531
+Hang Seng Composite,SHENZHOU INTL,HKG:2313,2313.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,43.7,43.7,43.72,2026-12-24,5.5758,5.2034
+Hang Seng Composite,LEE & MAN PAPER,HKG:2314,2314.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.01,3.01,2.94,2026-12-24,0.3841,0.3584
+Hang Seng Composite,PING AN,HKG:2318,2318.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,51.25,51.25,50.85,2026-12-24,6.5392,6.1023
+Hang Seng Composite,MENGNIU DAIRY,HKG:2319,2319.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.7,21.7,21.74,2026-12-24,2.7688,2.5838
+Hang Seng Composite,PICC P&C,HKG:2328,2328.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.05,17.05,16.98,2026-12-24,2.1755,2.0301
+Hang Seng Composite,LI NING,HKG:2331,2331.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.01,13.01,12.99,2026-12-24,1.66,1.5491
+Hang Seng Composite,GWMOTOR,HKG:2333,2333.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.065,6.065,5.93,2026-12-24,0.7739,0.7222
+Hang Seng Composite,MICOT PHARMA,HKG:2335,2335.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,16.2,16.2,16.56,2026-12-24,2.067,1.9289
+Hang Seng Composite,WEICHAI POWER,HKG:2338,2338.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.14,21.14,20.88,2026-12-24,2.6973,2.5171
 Hang Seng Composite,PACIFIC BASIN,HKG:2343,2343.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.62,3.62,3.645,2026-12-24,0.4619,0.431
-Hang Seng Composite,DAHSING BANKING,HKG:2356,2356.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.65,13.65,13.5,2026-12-24,1.7416,1.6252
+Hang Seng Composite,DAHSING BANKING,HKG:2356,2356.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.65,13.65,13.5,2026-12-24,1.7416,1.6253
 Hang Seng Composite,AVICHINA,HKG:2357,2357.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.77,2.77,2.78,2026-12-24,0.3534,0.3298
-Hang Seng Composite,WUXI APPTEC,HKG:2359,2359.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,201.8,201.8,198.4,2026-12-24,25.7473,24.0274
-Hang Seng Composite,GIANT BIOGENE,HKG:2367,2367.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.31,18.31,18.29,2026-12-24,2.3361,2.1801
-Hang Seng Composite,PRU,HKG:2378,2378.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,95.75,95.75,93.15,2026-12-24,12.2166,11.4005
+Hang Seng Composite,WUXI APPTEC,HKG:2359,2359.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,201.8,201.8,198.4,2026-12-24,25.7483,24.0283
+Hang Seng Composite,GIANT BIOGENE,HKG:2367,2367.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.31,18.31,18.29,2026-12-24,2.3362,2.1802
+Hang Seng Composite,PRU,HKG:2378,2378.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,95.75,95.75,93.15,2026-12-24,12.2171,11.401
 Hang Seng Composite,CHINA POWER,HKG:2380,2380.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.675,2.675,2.665,2026-12-24,0.3413,0.3185
-Hang Seng Composite,SUNNY OPTICAL,HKG:2382,2382.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,66.85,66.85,65.2,2026-12-24,8.5293,7.9595
-Hang Seng Composite,SINOPEC SEG,HKG:2386,2386.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.155,6.155,6.19,2026-12-24,0.7853,0.7328
-Hang Seng Composite,BOC HONG KONG,HKG:2388,2388.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,44.82,44.82,44.7,2026-12-24,5.7185,5.3365
-Hang Seng Composite,XD INC,HKG:2400,2400.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,47.68,47.68,46.14,2026-12-24,6.0834,5.677
-Hang Seng Composite,DEKON AGR,HKG:2419,2419.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,51.9,51.9,52.3,2026-12-24,6.6218,6.1795
-Hang Seng Composite,BEKE,HKG:2423,2423.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,50.05,50.05,50.5,2026-12-24,6.3858,5.9592
-Hang Seng Composite,DOBOT,HKG:2432,2432.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.77,18.77,17.37,2026-12-24,2.3948,2.2349
+Hang Seng Composite,SUNNY OPTICAL,HKG:2382,2382.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,66.85,66.85,65.2,2026-12-24,8.5296,7.9598
+Hang Seng Composite,SINOPEC SEG,HKG:2386,2386.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.155,6.155,6.19,2026-12-24,0.7853,0.7329
+Hang Seng Composite,BOC HONG KONG,HKG:2388,2388.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,44.82,44.82,44.7,2026-12-24,5.7187,5.3367
+Hang Seng Composite,XD INC,HKG:2400,2400.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,47.68,47.68,46.14,2026-12-24,6.0837,5.6773
+Hang Seng Composite,DEKON AGR,HKG:2419,2419.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,51.9,51.9,52.3,2026-12-24,6.6221,6.1797
+Hang Seng Composite,BEKE,HKG:2423,2423.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,50.05,50.05,50.5,2026-12-24,6.386,5.9595
+Hang Seng Composite,DOBOT,HKG:2432,2432.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.77,18.77,17.37,2026-12-24,2.3949,2.2349
 Hang Seng Composite,CR BEVERAGE,HKG:2460,2460.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.535,7.535,7.55,2026-12-24,0.9614,0.8972
 Hang Seng Composite,XXF,HKG:2473,2473.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.166,0.166,0.166,2026-12-24,0.0212,0.0198
-Hang Seng Composite,VGT,HKG:2476,2476.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,96.7,96.7,96.9,2026-12-24,12.3378,11.5136
+Hang Seng Composite,VGT,HKG:2476,2476.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,96.7,96.7,96.9,2026-12-24,12.3383,11.5141
 Hang Seng Composite,WELLCELL HOLD,HKG:2477,2477.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.08,0.08,0.075,2026-12-24,0.0102,0.0095
-Hang Seng Composite,ROBOSENSE,HKG:2498,2498.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.27,14.27,13.98,2026-12-24,1.8207,1.6991
-Hang Seng Composite,XUNFEIHEALTH,HKG:2506,2506.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,89.45,89.45,85.45,2026-12-24,11.4128,10.6504
-Hang Seng Composite,CIRRUS,HKG:2507,2507.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,38.34,38.34,38.34,2026-12-24,4.8917,4.565
+Hang Seng Composite,ROBOSENSE,HKG:2498,2498.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.27,14.27,13.98,2026-12-24,1.8208,1.6991
+Hang Seng Composite,XUNFEIHEALTH,HKG:2506,2506.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,89.45,89.45,85.45,2026-12-24,11.4132,10.6508
+Hang Seng Composite,CIRRUS,HKG:2507,2507.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,38.34,38.34,38.34,2026-12-24,4.8919,4.5651
 Hang Seng Composite,TS LINES,HKG:2510,2510.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,12.46,12.46,12.48,2026-12-24,1.5898,1.4836
-Hang Seng Composite,Z.AI,HKG:2513,2513.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,470.6,470.6,452.6,2026-12-24,60.0431,56.0322
+Hang Seng Composite,Z.AI,HKG:2513,2513.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,470.6,470.6,452.6,2026-12-24,60.0454,56.0344
 Hang Seng Composite,GUOQUAN,HKG:2517,2517.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.87,0.87,0.87,2026-12-24,0.111,0.1036
-Hang Seng Composite,HESAI,HKG:2525,2525.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.98,17.98,17.18,2026-12-24,2.294,2.1408
-Hang Seng Composite,DIAGENS,HKG:2526,2526.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,46.16,46.16,48.4,2026-12-24,5.8895,5.4961
+Hang Seng Composite,HESAI,HKG:2525,2525.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.98,17.98,17.18,2026-12-24,2.2941,2.1409
+Hang Seng Composite,DIAGENS,HKG:2526,2526.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,46.16,46.16,48.4,2026-12-24,5.8897,5.4963
 Hang Seng Composite,BLACK SESAME,HKG:2533,2533.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.02,5.02,4.89,2026-12-24,0.6405,0.5977
-Hang Seng Composite,SHOUGANG LANZA,HKG:2553,2553.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.77,17.77,17.42,2026-12-24,2.2672,2.1158
+Hang Seng Composite,SHOUGANG LANZA,HKG:2553,2553.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,17.77,17.77,17.42,2026-12-24,2.2673,2.1159
 Hang Seng Composite,CHABAIDAO,HKG:2555,2555.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.86,3.86,3.86,2026-12-24,0.4925,0.4596
-Hang Seng Composite,MARKETINGFORCE,HKG:2556,2556.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,37.7,37.7,37.38,2026-12-24,4.8101,4.4888
+Hang Seng Composite,MARKETINGFORCE,HKG:2556,2556.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,37.7,37.7,37.38,2026-12-24,4.8103,4.4889
 Hang Seng Composite,PEGBIO CO,HKG:2565,2565.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.94,1.94,2.015,2026-12-24,0.2475,0.231
 Hang Seng Composite,XUANZHUBIO,HKG:2575,2575.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.19,7.19,7.26,2026-12-24,0.9174,0.8561
-Hang Seng Composite,INNOSCIENCE,HKG:2577,2577.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.66,21.66,21.38,2026-12-24,2.7636,2.579
-Hang Seng Composite,AUX ELECTRIC,HKG:2580,2580.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.415,8.415,8.26,2026-12-24,1.0737,1.0019
-Hang Seng Composite,HIPINE,HKG:2583,2583.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.45,15.45,16.78,2026-12-24,1.9712,1.8396
-Hang Seng Composite,DMALL,HKG:2586,2586.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.74,7.74,7.85,2026-12-24,0.9875,0.9216
-Hang Seng Composite,BOC AVIATION,HKG:2588,2588.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,81.75,81.75,81.95,2026-12-24,10.4304,9.7336
-Hang Seng Composite,AUNTEA JENNY,HKG:2589,2589.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,55.45,55.45,54.7,2026-12-24,7.0748,6.6022
+Hang Seng Composite,INNOSCIENCE,HKG:2577,2577.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.66,21.66,21.38,2026-12-24,2.7637,2.5791
+Hang Seng Composite,AUX ELECTRIC,HKG:2580,2580.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.415,8.415,8.26,2026-12-24,1.0737,1.002
+Hang Seng Composite,HIPINE,HKG:2583,2583.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.45,15.45,16.78,2026-12-24,1.9713,1.8396
+Hang Seng Composite,DMALL,HKG:2586,2586.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.74,7.74,7.85,2026-12-24,0.9876,0.9216
+Hang Seng Composite,BOC AVIATION,HKG:2588,2588.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,81.75,81.75,81.95,2026-12-24,10.4308,9.734
+Hang Seng Composite,AUNTEA JENNY,HKG:2589,2589.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,55.45,55.45,54.7,2026-12-24,7.0751,6.6024
 Hang Seng Composite,GEEKPLUS,HKG:2590,2590.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.63,6.63,6.005,2026-12-24,0.8459,0.7894
 Hang Seng Composite,INNOGEN ‑ B,HKG:2591,2591.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.175,3.175,3.235,2026-12-24,0.4051,0.378
-Hang Seng Composite,GENFLEET ‑ B,HKG:2595,2595.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.92,23.92,23.28,2026-12-24,3.0519,2.848
-Hang Seng Composite,CHALCO,HKG:2600,2600.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.85,5.85,5.93,2026-12-24,0.7464,0.6965
-Hang Seng Composite,CPIC,HKG:2601,2601.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.42,26.42,26.44,2026-12-24,3.3709,3.1457
-Hang Seng Composite,ONEWO,HKG:2602,2602.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.17,18.17,18.13,2026-12-24,2.3183,2.1634
+Hang Seng Composite,GENFLEET ‑ B,HKG:2595,2595.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.92,23.92,23.28,2026-12-24,3.052,2.8482
+Hang Seng Composite,CHALCO,HKG:2600,2600.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.85,5.85,5.93,2026-12-24,0.7464,0.6966
+Hang Seng Composite,CPIC,HKG:2601,2601.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.42,26.42,26.44,2026-12-24,3.371,3.1458
+Hang Seng Composite,ONEWO,HKG:2602,2602.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.17,18.17,18.13,2026-12-24,2.3184,2.1635
 Hang Seng Composite,SH PHARMA,HKG:2607,2607.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.63,10.63,10.6,2026-12-24,1.3563,1.2657
 Hang Seng Composite,BAYZED HEALTH,HKG:2609,2609.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.135,1.135,1.2,2026-12-24,0.1448,0.1351
-Hang Seng Composite,NANSHAN AL INTL,HKG:2610,2610.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.07,19.07,19.15,2026-12-24,2.4331,2.2706
-Hang Seng Composite,GTHT,HKG:2611,2611.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.8,11.8,11.82,2026-12-24,1.5055,1.405
-Hang Seng Composite,CSTONE PHARMA,HKG:2616,2616.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.17,4.17,4.2,2026-12-24,0.532,0.4965
-Hang Seng Composite,TRANSTHERA,HKG:2617,2617.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.265,6.265,6.35,2026-12-24,0.7993,0.7459
-Hang Seng Composite,JD LOGISTICS,HKG:2618,2618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.635,9.635,9.49,2026-12-24,1.2293,1.1472
-Hang Seng Composite,CHINA LIFE,HKG:2628,2628.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.8,22.8,22.7,2026-12-24,2.909,2.7147
-Hang Seng Composite,NEW VISION CO,HKG:2632,2632.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,36.78,36.78,37.52,2026-12-24,4.6927,4.3792
+Hang Seng Composite,NANSHAN AL INTL,HKG:2610,2610.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.07,19.07,19.15,2026-12-24,2.4332,2.2707
+Hang Seng Composite,GTHT,HKG:2611,2611.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.8,11.8,11.82,2026-12-24,1.5056,1.405
+Hang Seng Composite,CSTONE PHARMA,HKG:2616,2616.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.17,4.17,4.2,2026-12-24,0.5321,0.4965
+Hang Seng Composite,TRANSTHERA,HKG:2617,2617.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.265,6.265,6.35,2026-12-24,0.7994,0.746
+Hang Seng Composite,JD LOGISTICS,HKG:2618,2618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.635,9.635,9.49,2026-12-24,1.2294,1.1472
+Hang Seng Composite,CHINA LIFE,HKG:2628,2628.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.8,22.8,22.7,2026-12-24,2.9091,2.7148
+Hang Seng Composite,NEW VISION CO,HKG:2632,2632.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,36.78,36.78,37.52,2026-12-24,4.6929,4.3794
 Hang Seng Composite,NUOBIKAN,HKG:2635,2635.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.99,2.99,3.0,2026-12-24,0.3815,0.356
-Hang Seng Composite,HAIXI PHARMA,HKG:2637,2637.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,134.4,134.4,136.1,2026-12-24,17.1479,16.0024
+Hang Seng Composite,HAIXI PHARMA,HKG:2637,2637.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,134.4,134.4,136.1,2026-12-24,17.1485,16.003
 Hang Seng Composite,HKELECTRIC ‑ SS,HKG:2638,2638.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.215,6.215,6.22,2026-12-24,0.793,0.74
 Hang Seng Composite,CAOCAO INC,HKG:2643,2643.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.34,8.34,8.295,2026-12-24,1.0641,0.993
 Hang Seng Composite,ZHIDA TECH,HKG:2650,2650.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.255,5.255,5.275,2026-12-24,0.6705,0.6257
 Hang Seng Composite,CF PHARMTECH,HKG:2652,2652.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.285,3.285,3.795,2026-12-24,0.4191,0.3911
-Hang Seng Composite,GUOXIA TECH,HKG:2655,2655.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.515,8.515,8.465,2026-12-24,1.0864,1.0138
+Hang Seng Composite,GUOXIA TECH,HKG:2655,2655.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.515,8.515,8.465,2026-12-24,1.0865,1.0139
 Hang Seng Composite,160 HEALTH,HKG:2656,2656.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.225,2.225,2.29,2026-12-24,0.2839,0.2649
-Hang Seng Composite,BAO PHARMA ‑ B,HKG:2659,2659.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.03,9.03,8.905,2026-12-24,1.1521,1.0752
+Hang Seng Composite,BAO PHARMA ‑ B,HKG:2659,2659.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.03,9.03,8.905,2026-12-24,1.1522,1.0752
 Hang Seng Composite,QINGSONG,HKG:2661,2661.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.645,2.645,2.755,2026-12-24,0.3375,0.3149
-Hang Seng Composite,SEYOND,HKG:2665,2665.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.245,1.245,1.215,2026-12-24,0.1588,0.1482
-Hang Seng Composite,UNI MEDICAL,HKG:2666,2666.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.78,4.78,4.76,2026-12-24,0.6099,0.5691
+Hang Seng Composite,SEYOND,HKG:2665,2665.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.245,1.245,1.215,2026-12-24,0.1589,0.1482
+Hang Seng Composite,UNI MEDICAL,HKG:2666,2666.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.78,4.78,4.76,2026-12-24,0.6099,0.5692
 Hang Seng Composite,CHINA OVS PPT,HKG:2669,2669.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.4,3.4,3.41,2026-12-24,0.4338,0.4048
-Hang Seng Composite,BAIGE DIGITAL,HKG:2672,2672.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.98,14.98,15.05,2026-12-24,1.9113,1.7836
-Hang Seng Composite,EDGE MEDICAL,HKG:2675,2675.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,25.02,25.02,25.3,2026-12-24,3.1923,2.979
-Hang Seng Composite,QUANTGROUP,HKG:2685,2685.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.745,1.745,1.62,2026-12-24,0.2226,0.2078
-Hang Seng Composite,ABLE DIGITAL,HKG:2687,2687.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.28,35.28,37.8,2026-12-24,4.5013,4.2006
-Hang Seng Composite,ENN ENERGY,HKG:2688,2688.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,50.85,50.85,50.85,2026-12-24,6.4879,6.0545
-Hang Seng Composite,ND PAPER,HKG:2689,2689.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.345,4.345,4.02,2026-12-24,0.5544,0.5173
-Hang Seng Composite,HENLIUS,HKG:2696,2696.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,48.68,48.68,50.0,2026-12-24,6.211,5.7961
-Hang Seng Composite,TH MEDICAL ‑ B,HKG:2697,2697.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,34.92,34.92,35.28,2026-12-24,4.4554,4.1578
-Hang Seng Composite,SOFTCARE,HKG:2698,2698.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,28.74,28.74,28.72,2026-12-24,3.6669,3.4219
-Hang Seng Composite,HAIZHI TECH GP,HKG:2706,2706.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.02,23.02,23.5,2026-12-24,2.9371,2.7409
-Hang Seng Composite,MUYUAN,HKG:2714,2714.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,37.34,37.34,38.04,2026-12-24,4.7642,4.4459
-Hang Seng Composite,MININGLAMP,HKG:2718,2718.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.44,21.44,20.32,2026-12-24,2.7355,2.5528
-Hang Seng Composite,DEEPZERO,HKG:2723,2723.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,71.55,71.55,67.45,2026-12-24,9.129,8.5191
-Hang Seng Composite,EPIWORLD,HKG:2726,2726.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,103.4,103.4,104.5,2026-12-24,13.1926,12.3114
+Hang Seng Composite,BAIGE DIGITAL,HKG:2672,2672.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.98,14.98,15.05,2026-12-24,1.9113,1.7837
+Hang Seng Composite,EDGE MEDICAL,HKG:2675,2675.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,25.02,25.02,25.3,2026-12-24,3.1924,2.9791
+Hang Seng Composite,QUANTGROUP,HKG:2685,2685.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.745,1.745,1.62,2026-12-24,0.2227,0.2078
+Hang Seng Composite,ABLE DIGITAL,HKG:2687,2687.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.28,35.28,37.8,2026-12-24,4.5015,4.2008
+Hang Seng Composite,ENN ENERGY,HKG:2688,2688.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,50.85,50.85,50.85,2026-12-24,6.4881,6.0547
+Hang Seng Composite,ND PAPER,HKG:2689,2689.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.345,4.345,4.02,2026-12-24,0.5544,0.5174
+Hang Seng Composite,HENLIUS,HKG:2696,2696.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,48.68,48.68,50.0,2026-12-24,6.2112,5.7963
+Hang Seng Composite,TH MEDICAL ‑ B,HKG:2697,2697.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,34.92,34.92,35.28,2026-12-24,4.4556,4.1579
+Hang Seng Composite,SOFTCARE,HKG:2698,2698.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,28.74,28.74,28.72,2026-12-24,3.667,3.4221
+Hang Seng Composite,HAIZHI TECH GP,HKG:2706,2706.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,23.02,23.02,23.5,2026-12-24,2.9372,2.741
+Hang Seng Composite,MUYUAN,HKG:2714,2714.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,37.34,37.34,38.04,2026-12-24,4.7643,4.4461
+Hang Seng Composite,MININGLAMP,HKG:2718,2718.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.44,21.44,20.32,2026-12-24,2.7356,2.5529
+Hang Seng Composite,DEEPZERO,HKG:2723,2723.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,71.55,71.55,67.45,2026-12-24,9.1293,8.5195
+Hang Seng Composite,EPIWORLD,HKG:2726,2726.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,103.4,103.4,104.5,2026-12-24,13.1932,12.3118
 Hang Seng Composite,SH ELECTRIC,HKG:2727,2727.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.1,2.1,2.095,2026-12-24,0.2679,0.25
 Hang Seng Composite,GALAXIS TECH,HKG:2729,2729.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.8,7.8,5.93,2026-12-24,0.9952,0.9287
 Hang Seng Composite,CHAMPION REIT,HKG:2778,2778.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.16,2.16,2.15,2026-12-24,0.2756,0.2572
-Hang Seng Composite,CHUANGXIN IND,HKG:2788,2788.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.71,13.71,13.96,2026-12-24,1.7492,1.6324
+Hang Seng Composite,CHUANGXIN IND,HKG:2788,2788.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.71,13.71,13.96,2026-12-24,1.7493,1.6325
 Hang Seng Composite,CITIC FAMC,HKG:2799,2799.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.53,0.53,0.525,2026-12-24,0.0676,0.0631
 Hang Seng Composite,YIXIN,HKG:2858,2858.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.52,0.52,0.505,2026-12-24,0.0663,0.0619
 Hang Seng Composite,GREENTOWN SER,HKG:2869,2869.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.465,4.465,4.48,2026-12-24,0.5697,0.5316
-Hang Seng Composite,SHINEWAY PHARM,HKG:2877,2877.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.82,8.82,8.77,2026-12-24,1.1253,1.0502
-Hang Seng Composite,CHINA OILFIELD,HKG:2883,2883.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.225,7.225,7.26,2026-12-24,0.9218,0.8602
-Hang Seng Composite,STANCHART,HKG:2888,2888.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,191.8,191.8,190.5,2026-12-24,24.4715,22.8368
-Hang Seng Composite,PATEO,HKG:2889,2889.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.9,24.9,25.4,2026-12-24,3.177,2.9647
-Hang Seng Composite,ZIJIN MINING,HKG:2899,2899.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.94,24.94,24.9,2026-12-24,3.1821,2.9695
+Hang Seng Composite,SHINEWAY PHARM,HKG:2877,2877.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.82,8.82,8.77,2026-12-24,1.1254,1.0502
+Hang Seng Composite,CHINA OILFIELD,HKG:2883,2883.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.225,7.225,7.26,2026-12-24,0.9219,0.8603
+Hang Seng Composite,STANCHART,HKG:2888,2888.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,191.8,191.8,190.5,2026-12-24,24.4724,22.8376
+Hang Seng Composite,PATEO,HKG:2889,2889.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.9,24.9,25.4,2026-12-24,3.1771,2.9648
+Hang Seng Composite,ZIJIN MINING,HKG:2899,2899.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.94,24.94,24.9,2026-12-24,3.1822,2.9696
 Hang Seng Composite,YUNJI,HKG:2670,2670.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.005,3.005,2.765,2026-12-24,0.3834,0.3578
-Hang Seng Composite,GPIXEL,HKG:3277,3277.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,50.35,50.35,49.94,2026-12-24,6.4241,5.995
-Hang Seng Composite,HAITIAN FLAV,HKG:3288,3288.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,27.96,27.96,28.08,2026-12-24,3.5674,3.3291
-Hang Seng Composite,JNBY,HKG:3306,3306.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.6,22.6,22.66,2026-12-24,2.8835,2.6909
-Hang Seng Composite,VIEWTRIX TECH,HKG:3310,3310.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.55,14.55,14.44,2026-12-24,1.8564,1.7324
+Hang Seng Composite,GPIXEL,HKG:3277,3277.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,50.35,50.35,49.94,2026-12-24,6.4243,5.9952
+Hang Seng Composite,HAITIAN FLAV,HKG:3288,3288.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,27.96,27.96,28.08,2026-12-24,3.5675,3.3292
+Hang Seng Composite,JNBY,HKG:3306,3306.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.6,22.6,22.66,2026-12-24,2.8836,2.691
+Hang Seng Composite,VIEWTRIX TECH,HKG:3310,3310.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.55,14.55,14.44,2026-12-24,1.8565,1.7325
 Hang Seng Composite,CHINA STATE CON,HKG:3311,3311.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.92,8.92,8.915,2026-12-24,1.1381,1.0621
-Hang Seng Composite,XUNCE,HKG:3317,3317.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,53.65,53.65,54.65,2026-12-24,6.8451,6.3879
+Hang Seng Composite,XUNCE,HKG:3317,3317.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,53.65,53.65,54.65,2026-12-24,6.8454,6.3881
 Hang Seng Composite,CHINARES,HKG:3320,3320.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.69,4.69,4.685,2026-12-24,0.5984,0.5584
-Hang Seng Composite,CNBM,HKG:3323,3323.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.68,2.68,2.705,2026-12-24,0.3419,0.3191
+Hang Seng Composite,CNBM,HKG:3323,3323.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.68,2.68,2.705,2026-12-24,0.342,0.3191
 Hang Seng Composite,BANKCOMM,HKG:3328,3328.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.695,8.695,8.68,2026-12-24,1.1094,1.0353
-Hang Seng Composite,LINGBAO GOLD,HKG:3330,3330.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.37,14.37,14.38,2026-12-24,1.8334,1.711
+Hang Seng Composite,LINGBAO GOLD,HKG:3330,3330.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.37,14.37,14.38,2026-12-24,1.8335,1.711
 Hang Seng Composite,LONKING,HKG:3339,3339.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.675,2.675,2.63,2026-12-24,0.3413,0.3185
-Hang Seng Composite,FS.COM,HKG:3355,3355.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,36.34,36.34,37.0,2026-12-24,4.6366,4.3268
-Hang Seng Composite,FE HORIZON,HKG:3360,3360.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.605,5.605,5.555,2026-12-24,0.7151,0.6674
+Hang Seng Composite,FS.COM,HKG:3355,3355.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,36.34,36.34,37.0,2026-12-24,4.6367,4.327
+Hang Seng Composite,FE HORIZON,HKG:3360,3360.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.605,5.605,5.555,2026-12-24,0.7152,0.6674
 Hang Seng Composite,LOGAN GROUP,HKG:3380,3380.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.54,0.54,0.59,2026-12-24,0.0689,0.0643
-Hang Seng Composite,CREALITY,HKG:3388,3388.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.11,10.11,9.87,2026-12-24,1.2899,1.2038
+Hang Seng Composite,CREALITY,HKG:3388,3388.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.11,10.11,9.87,2026-12-24,1.29,1.2038
 Hang Seng Composite,WASION,HKG:3393,3393.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.34,9.34,9.28,2026-12-24,1.1917,1.1121
 Hang Seng Composite,LEGENDHOLDING,HKG:3396,3396.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.79,11.79,11.6,2026-12-24,1.5043,1.4038
-Hang Seng Composite,FUYAO GLASS,HKG:3606,3606.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,54.0,54.0,53.7,2026-12-24,6.8898,6.4295
-Hang Seng Composite,TONGRENTANGCM,HKG:3613,3613.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.735,5.735,5.705,2026-12-24,0.7317,0.6828
-Hang Seng Composite,CQRC BANK,HKG:3618,3618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.695,6.695,6.64,2026-12-24,0.8542,0.7971
-Hang Seng Composite,FOURSEMI,HKG:3625,3625.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,31.46,31.46,30.9,2026-12-24,4.0139,3.7458
+Hang Seng Composite,FUYAO GLASS,HKG:3606,3606.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,54.0,54.0,53.7,2026-12-24,6.89,6.4298
+Hang Seng Composite,TONGRENTANGCM,HKG:3613,3613.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.735,5.735,5.705,2026-12-24,0.7317,0.6829
+Hang Seng Composite,CQRC BANK,HKG:3618,3618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.695,6.695,6.64,2026-12-24,0.8542,0.7972
+Hang Seng Composite,FOURSEMI,HKG:3625,3625.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,31.46,31.46,30.9,2026-12-24,4.0141,3.7459
 Hang Seng Composite,ZHONGYU ENERGY,HKG:3633,3633.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.54,2.54,2.545,2026-12-24,0.3241,0.3024
-Hang Seng Composite,QFIN,HKG:3660,3660.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,27.28,27.28,26.52,2026-12-24,3.4806,3.2481
-Hang Seng Composite,YANCOAL AUS,HKG:3668,3668.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,32.56,32.56,32.66,2026-12-24,4.1543,3.8768
-Hang Seng Composite,ZENERGY,HKG:3677,3677.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.51,3.51,3.38,2026-12-24,0.4478,0.4179
-Hang Seng Composite,MEITUAN,HKG:3690,3690.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,71.4,71.4,70.95,2026-12-24,9.1098,8.5013
-Hang Seng Composite,HANSOH PHARMA,HKG:3692,3692.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,34.04,34.04,34.22,2026-12-24,4.3431,4.053
-Hang Seng Composite,INSILICO,HKG:3696,3696.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,27.38,27.38,30.12,2026-12-24,3.4934,3.26
+Hang Seng Composite,QFIN,HKG:3660,3660.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,27.28,27.28,26.52,2026-12-24,3.4807,3.2482
+Hang Seng Composite,YANCOAL AUS,HKG:3668,3668.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,32.56,32.56,32.66,2026-12-24,4.1544,3.8769
+Hang Seng Composite,ZENERGY,HKG:3677,3677.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.51,3.51,3.38,2026-12-24,0.4479,0.4179
+Hang Seng Composite,MEITUAN,HKG:3690,3690.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,71.4,71.4,70.95,2026-12-24,9.1102,8.5016
+Hang Seng Composite,HANSOH PHARMA,HKG:3692,3692.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,34.04,34.04,34.22,2026-12-24,4.3433,4.0531
+Hang Seng Composite,INSILICO,HKG:3696,3696.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,27.38,27.38,30.12,2026-12-24,3.4935,3.2601
 Hang Seng Composite,HUISHANG BANK,HKG:3698,3698.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.705,4.705,4.735,2026-12-24,0.6003,0.5602
 Hang Seng Composite,VOBILE GROUP,HKG:3738,3738.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.225,2.225,2.225,2026-12-24,0.2839,0.2649
-Hang Seng Composite,CATL,HKG:3750,3750.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,303.6,303.6,304.0,2026-12-24,38.7359,36.1483
-Hang Seng Composite,FAMEGLOW,HKG:3774,3774.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,52.7,52.7,48.5,2026-12-24,6.7239,6.2748
+Hang Seng Composite,CATL,HKG:3750,3750.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,303.6,303.6,304.0,2026-12-24,38.7373,36.1497
+Hang Seng Composite,FAMEGLOW,HKG:3774,3774.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,52.7,52.7,48.5,2026-12-24,6.7242,6.275
 Hang Seng Composite,GCL TECH,HKG:3800,3800.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.405,0.405,0.405,2026-12-24,0.0517,0.0482
-Hang Seng Composite,SINOTRUK,HKG:3808,3808.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,39.0,39.0,38.8,2026-12-24,4.9759,4.6436
-Hang Seng Composite,JIAXIN INTL RES,HKG:3858,3858.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,30.26,30.26,31.5,2026-12-24,3.8608,3.6029
+Hang Seng Composite,SINOTRUK,HKG:3808,3808.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,39.0,39.0,38.8,2026-12-24,4.9761,4.6437
+Hang Seng Composite,JIAXIN INTL RES,HKG:3858,3858.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,30.26,30.26,31.5,2026-12-24,3.861,3.6031
 Hang Seng Composite,XINYI ENERGY,HKG:3868,3868.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.77,0.77,0.78,2026-12-24,0.0982,0.0917
 Hang Seng Composite,CSSC SHIPPING,HKG:3877,3877.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.245,2.245,2.255,2026-12-24,0.2864,0.2673
-Hang Seng Composite,CIDI,HKG:3881,3881.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.95,6.95,6.53,2026-12-24,0.8867,0.8275
+Hang Seng Composite,CIDI,HKG:3881,3881.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.95,6.95,6.53,2026-12-24,0.8868,0.8275
 Hang Seng Composite,HASHKEY HLDGS,HKG:3887,3887.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.22,1.22,1.205,2026-12-24,0.1557,0.1453
-Hang Seng Composite,KINGSOFT,HKG:3888,3888.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.82,19.82,20.26,2026-12-24,2.5288,2.3599
-Hang Seng Composite,KINGSOFT CLOUD,HKG:3896,3896.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.585,3.585,3.61,2026-12-24,0.4574,0.4268
-Hang Seng Composite,TIMES ELECTRIC,HKG:3898,3898.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,31.6,31.6,31.2,2026-12-24,4.0318,3.7625
-Hang Seng Composite,CIMC ENRIC,HKG:3899,3899.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.25,7.25,7.415,2026-12-24,0.925,0.8632
-Hang Seng Composite,GREENTOWN,HKG:3900,3900.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.695,4.695,4.765,2026-12-24,0.599,0.559
+Hang Seng Composite,KINGSOFT,HKG:3888,3888.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.82,19.82,20.26,2026-12-24,2.5289,2.36
+Hang Seng Composite,KINGSOFT CLOUD,HKG:3896,3896.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.585,3.585,3.61,2026-12-24,0.4574,0.4269
+Hang Seng Composite,TIMES ELECTRIC,HKG:3898,3898.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,31.6,31.6,31.2,2026-12-24,4.0319,3.7626
+Hang Seng Composite,CIMC ENRIC,HKG:3899,3899.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.25,7.25,7.415,2026-12-24,0.9251,0.8633
+Hang Seng Composite,GREENTOWN,HKG:3900,3900.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.695,4.695,4.765,2026-12-24,0.5991,0.559
 Hang Seng Composite,CICC,HKG:3908,3908.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,14.7,14.7,14.66,2026-12-24,1.8756,1.7503
 Hang Seng Composite,NAGACORP,HKG:3918,3918.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.81,1.81,1.81,2026-12-24,0.2309,0.2155
 Hang Seng Composite,CALB,HKG:3931,3931.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.63,10.63,10.55,2026-12-24,1.3563,1.2657
-Hang Seng Composite,UNITED LAB,HKG:3933,3933.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.8,6.8,6.805,2026-12-24,0.8676,0.8096
-Hang Seng Composite,WANGUO GOLD GP,HKG:3939,3939.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,12.73,12.73,12.59,2026-12-24,1.6242,1.5157
-Hang Seng Composite,CM BANK,HKG:3968,3968.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,53.9,53.9,53.5,2026-12-24,6.877,6.4176
+Hang Seng Composite,UNITED LAB,HKG:3933,3933.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.8,6.8,6.805,2026-12-24,0.8676,0.8097
+Hang Seng Composite,WANGUO GOLD GP,HKG:3939,3939.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,12.73,12.73,12.59,2026-12-24,1.6243,1.5158
+Hang Seng Composite,CM BANK,HKG:3968,3968.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,53.9,53.9,53.5,2026-12-24,6.8773,6.4179
 Hang Seng Composite,CHINA CRSC,HKG:3969,3969.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.975,2.975,2.97,2026-12-24,0.3796,0.3542
-Hang Seng Composite,GIGADEVICE,HKG:3986,3986.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,227.2,227.2,229.0,2026-12-24,28.9881,27.0517
-Hang Seng Composite,BANK OF CHINA,HKG:3988,3988.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.08,6.08,6.015,2026-12-24,0.7757,0.7239
-Hang Seng Composite,CMOC,HKG:3993,3993.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.32,11.32,11.29,2026-12-24,1.4443,1.3478
+Hang Seng Composite,GIGADEVICE,HKG:3986,3986.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,227.2,227.2,229.0,2026-12-24,28.9892,27.0527
+Hang Seng Composite,BANK OF CHINA,HKG:3988,3988.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.08,6.08,6.015,2026-12-24,0.7758,0.7239
+Hang Seng Composite,CMOC,HKG:3993,3993.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.32,11.32,11.29,2026-12-24,1.4444,1.3479
 Hang Seng Composite,CH ENERGY ENG,HKG:3996,3996.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.93,0.93,0.925,2026-12-24,0.1187,0.1107
 Hang Seng Composite,BOSIDENG,HKG:3998,3998.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.65,4.65,4.65,2026-12-24,0.5933,0.5537
-Hang Seng Composite,CITIC SEC,HKG:6030,6030.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.84,19.84,19.77,2026-12-24,2.5314,2.3623
-Hang Seng Composite,SANY HEAVY IND,HKG:6031,6031.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.82,15.82,15.63,2026-12-24,2.0184,1.8836
-Hang Seng Composite,POLY PPT SER,HKG:6049,6049.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.5,26.5,26.54,2026-12-24,3.3811,3.1552
-Hang Seng Composite,CTIHK,HKG:6055,6055.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.22,24.22,24.2,2026-12-24,3.0902,2.8838
-Hang Seng Composite,ZA ONLINE,HKG:6060,6060.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.045,8.045,8.09,2026-12-24,1.0264,0.9579
+Hang Seng Composite,CITIC SEC,HKG:6030,6030.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.84,19.84,19.77,2026-12-24,2.5315,2.3624
+Hang Seng Composite,SANY HEAVY IND,HKG:6031,6031.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.82,15.82,15.63,2026-12-24,2.0185,1.8837
+Hang Seng Composite,POLY PPT SER,HKG:6049,6049.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.5,26.5,26.54,2026-12-24,3.3812,3.1554
+Hang Seng Composite,CTIHK,HKG:6055,6055.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.22,24.22,24.2,2026-12-24,3.0903,2.8839
+Hang Seng Composite,ZA ONLINE,HKG:6060,6060.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.045,8.045,8.09,2026-12-24,1.0265,0.9579
 Hang Seng Composite,CSC,HKG:6066,6066.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,9.33,9.33,9.295,2026-12-24,1.1904,1.1109
 Hang Seng Composite,SY HOLDINGS,HKG:6069,6069.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.01,6.01,6.125,2026-12-24,0.7668,0.7156
-Hang Seng Composite,HYGEIA HEALTH,HKG:6078,6078.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.4,10.4,10.44,2026-12-24,1.3269,1.2383
-Hang Seng Composite,BIREN TECH,HKG:6082,6082.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.04,15.04,14.92,2026-12-24,1.9189,1.7907
-Hang Seng Composite,FIT HON TENG,HKG:6088,6088.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.31,2.31,2.255,2026-12-24,0.2947,0.275
-Hang Seng Composite,BUTONG GROUP,HKG:6090,6090.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,27.9,27.9,28.0,2026-12-24,3.5597,3.3219
+Hang Seng Composite,HYGEIA HEALTH,HKG:6078,6078.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.4,10.4,10.44,2026-12-24,1.327,1.2383
+Hang Seng Composite,BIREN TECH,HKG:6082,6082.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,15.04,15.04,14.92,2026-12-24,1.919,1.7908
+Hang Seng Composite,FIT HON TENG,HKG:6088,6088.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.31,2.31,2.255,2026-12-24,0.2947,0.2751
+Hang Seng Composite,BUTONG GROUP,HKG:6090,6090.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,27.9,27.9,28.0,2026-12-24,3.5599,3.3221
 Hang Seng Composite,CG SERVICES,HKG:6098,6098.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,4.65,4.65,4.685,2026-12-24,0.5933,0.5537
-Hang Seng Composite,CMSC,HKG:6099,6099.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.57,11.57,11.6,2026-12-24,1.4762,1.3776
-Hang Seng Composite,SEER TECH,HKG:6106,6106.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,54.85,54.85,50.4,2026-12-24,6.9982,6.5307
+Hang Seng Composite,CMSC,HKG:6099,6099.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.57,11.57,11.6,2026-12-24,1.4763,1.3776
+Hang Seng Composite,SEER TECH,HKG:6106,6106.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,54.85,54.85,50.4,2026-12-24,6.9985,6.531
 Hang Seng Composite,TOPSPORTS,HKG:6110,6110.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.735,0.735,0.75,2026-12-24,0.0938,0.0875
-Hang Seng Composite,BEONE MEDICINES,HKG:6160,6160.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,273.0,273.0,272.2,2026-12-24,34.8316,32.5049
+Hang Seng Composite,BEONE MEDICINES,HKG:6160,6160.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,273.0,273.0,272.2,2026-12-24,34.833,32.5061
 Hang Seng Composite,ZHOU LIU FU,HKG:6168,6168.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.0,10.0,10.22,2026-12-24,1.2759,1.1907
-Hang Seng Composite,LAOPU GOLD,HKG:6181,6181.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,253.0,253.0,252.2,2026-12-24,32.2799,30.1236
+Hang Seng Composite,LAOPU GOLD,HKG:6181,6181.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,253.0,253.0,252.2,2026-12-24,32.2811,30.1247
 Hang Seng Composite,CHINA FEIHE,HKG:6186,6186.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.175,3.175,3.18,2026-12-24,0.4051,0.378
-Hang Seng Composite,ONEROBOTICS,HKG:6600,6600.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,32.16,32.16,30.58,2026-12-24,4.1032,3.8291
-Hang Seng Composite,JD HEALTH,HKG:6618,6618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,37.32,37.32,36.8,2026-12-24,4.7616,4.4435
-Hang Seng Composite,EXTREME VISION,HKG:6636,6636.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,57.6,57.6,60.55,2026-12-24,7.3491,6.8582
-Hang Seng Composite,51WORLD,HKG:6651,6651.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.62,35.62,36.3,2026-12-24,4.5447,4.2411
-Hang Seng Composite,HX BLDG MAT,HKG:6655,6655.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.09,19.09,18.93,2026-12-24,2.4357,2.273
-Hang Seng Composite,SIGENERGY,HKG:6656,6656.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.71,18.71,18.96,2026-12-24,2.3872,2.2277
-Hang Seng Composite,LIULIUMEI,HKG:6658,6658.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,135.4,135.4,128.6,2026-12-24,17.2755,16.1215
+Hang Seng Composite,ONEROBOTICS,HKG:6600,6600.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,32.16,32.16,30.58,2026-12-24,4.1034,3.8293
+Hang Seng Composite,JD HEALTH,HKG:6618,6618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,37.32,37.32,36.8,2026-12-24,4.7618,4.4437
+Hang Seng Composite,EXTREME VISION,HKG:6636,6636.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,57.6,57.6,60.55,2026-12-24,7.3494,6.8584
+Hang Seng Composite,51WORLD,HKG:6651,6651.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.62,35.62,36.3,2026-12-24,4.5449,4.2413
+Hang Seng Composite,HX BLDG MAT,HKG:6655,6655.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,19.09,19.09,18.93,2026-12-24,2.4358,2.273
+Hang Seng Composite,SIGENERGY,HKG:6656,6656.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.71,18.71,18.96,2026-12-24,2.3873,2.2278
+Hang Seng Composite,LIULIUMEI,HKG:6658,6658.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,135.4,135.4,128.6,2026-12-24,17.2761,16.1221
 Hang Seng Composite,EVERG SERVICES,HKG:6666,6666.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.98,0.98,0.98,2026-12-24,0.125,0.1167
-Hang Seng Composite,SENASIC,HKG:6675,6675.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.97,11.97,12.0,2026-12-24,1.5272,1.4252
+Hang Seng Composite,SENASIC,HKG:6675,6675.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.97,11.97,12.0,2026-12-24,1.5273,1.4253
 Hang Seng Composite,BRAINAURORA,HKG:6681,6681.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,1.04,1.04,1.13,2026-12-24,0.1327,0.1238
-Hang Seng Composite,PHANCY,HKG:6682,6682.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.08,21.08,20.84,2026-12-24,2.6896,2.5099
+Hang Seng Composite,PHANCY,HKG:6682,6682.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.08,21.08,20.84,2026-12-24,2.6897,2.51
 Hang Seng Composite,STARPLUS LEGEND,HKG:6683,6683.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.345,3.345,3.365,2026-12-24,0.4268,0.3983
 Hang Seng Composite,JST GROUP,HKG:6687,6687.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,12.24,12.24,12.37,2026-12-24,1.5617,1.4574
-Hang Seng Composite,HAIER,HKG:6690,6690.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.46,22.46,22.3,2026-12-24,2.8656,2.6742
-Hang Seng Composite,ANGELALIGN,HKG:6699,6699.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,80.6,80.6,81.3,2026-12-24,10.2836,9.5967
-Hang Seng Composite,XUNLONG,HKG:6715,6715.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,42.84,42.84,42.8,2026-12-24,5.4659,5.1008
+Hang Seng Composite,HAIER,HKG:6690,6690.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.46,22.46,22.3,2026-12-24,2.8657,2.6743
+Hang Seng Composite,ANGELALIGN,HKG:6699,6699.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,80.6,80.6,81.3,2026-12-24,10.284,9.5971
+Hang Seng Composite,XUNLONG,HKG:6715,6715.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,42.84,42.84,42.8,2026-12-24,5.4661,5.101
 Hang Seng Composite,SUNART RETAIL,HKG:6808,6808.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.82,0.82,0.84,2026-12-24,0.1046,0.0976
-Hang Seng Composite,MONTAGE TECH,HKG:6809,6809.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,154.1,154.1,159.0,2026-12-24,19.6614,18.348
-Hang Seng Composite,SUNMI TECH,HKG:6810,6810.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,299.2,299.2,292.0,2026-12-24,38.1745,35.6244
+Hang Seng Composite,MONTAGE TECH,HKG:6809,6809.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,154.1,154.1,159.0,2026-12-24,19.6621,18.3487
+Hang Seng Composite,SUNMI TECH,HKG:6810,6810.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,299.2,299.2,292.0,2026-12-24,38.1759,35.6258
 Hang Seng Composite,CEB BANK,HKG:6818,6818.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,2.96,2.96,2.925,2026-12-24,0.3777,0.3524
-Hang Seng Composite,HKT ‑ SS,HKG:6823,6823.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,12.04,12.04,12.03,2026-12-24,1.5362,1.4335
-Hang Seng Composite,ASCENTAGE,HKG:6855,6855.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,31.46,31.46,31.28,2026-12-24,4.0139,3.7458
-Hang Seng Composite,HAIDILAO,HKG:6862,6862.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.57,10.57,10.66,2026-12-24,1.3486,1.2585
-Hang Seng Composite,YOFC,HKG:6869,6869.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,75.65,75.65,76.6,2026-12-24,9.6521,9.0073
-Hang Seng Composite,TENNOR THERAP,HKG:6872,6872.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,42.58,42.58,46.0,2026-12-24,5.4327,5.0698
+Hang Seng Composite,HKT ‑ SS,HKG:6823,6823.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,12.04,12.04,12.03,2026-12-24,1.5362,1.4336
+Hang Seng Composite,ASCENTAGE,HKG:6855,6855.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,31.46,31.46,31.28,2026-12-24,4.0141,3.7459
+Hang Seng Composite,HAIDILAO,HKG:6862,6862.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.57,10.57,10.66,2026-12-24,1.3487,1.2586
+Hang Seng Composite,YOFC,HKG:6869,6869.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,75.65,75.65,76.6,2026-12-24,9.6524,9.0077
+Hang Seng Composite,TENNOR THERAP,HKG:6872,6872.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,42.58,42.58,46.0,2026-12-24,5.4329,5.07
 Hang Seng Composite,CGS,HKG:6881,6881.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.445,6.445,6.44,2026-12-24,0.8223,0.7674
-Hang Seng Composite,HTSC,HKG:6886,6886.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.97,13.97,13.8,2026-12-24,1.7824,1.6633
-Hang Seng Composite,RIBOLIFE ‑ B,HKG:6938,6938.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,46.66,46.66,46.78,2026-12-24,5.9533,5.5556
-Hang Seng Composite,SUNSHINE INS,HKG:6963,6963.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.445,3.445,3.395,2026-12-24,0.4395,0.4102
-Hang Seng Composite,SMOORE INTL,HKG:6969,6969.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.465,7.465,7.44,2026-12-24,0.9524,0.8888
-Hang Seng Composite,ZJLD,HKG:6979,6979.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.225,7.225,7.29,2026-12-24,0.9218,0.8602
-Hang Seng Composite,SKB BIO,HKG:6990,6990.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,442.2,442.2,439.8,2026-12-24,56.4196,52.6508
+Hang Seng Composite,HTSC,HKG:6886,6886.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.97,13.97,13.8,2026-12-24,1.7825,1.6634
+Hang Seng Composite,RIBOLIFE ‑ B,HKG:6938,6938.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,46.66,46.66,46.78,2026-12-24,5.9535,5.5558
+Hang Seng Composite,SUNSHINE INS,HKG:6963,6963.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.445,3.445,3.395,2026-12-24,0.4396,0.4102
+Hang Seng Composite,SMOORE INTL,HKG:6969,6969.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.465,7.465,7.44,2026-12-24,0.9525,0.8889
+Hang Seng Composite,ZJLD,HKG:6979,6979.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.225,7.225,7.29,2026-12-24,0.9219,0.8603
+Hang Seng Composite,SKB BIO,HKG:6990,6990.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,442.2,442.2,439.8,2026-12-24,56.4218,52.6528
 Hang Seng Composite,BLUE MOON,HKG:6993,6993.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.2,3.2,3.095,2026-12-24,0.4083,0.381
 Hang Seng Composite,JD INDUSTRIALS,HKG:7618,7618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.29,13.29,13.36,2026-12-24,1.6957,1.5824
 Hang Seng Composite,IMPACT THERAP,HKG:7630,7630.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.22,6.22,6.15,2026-12-24,0.7936,0.7406
-Hang Seng Composite,METIS TECHBIO,HKG:7666,7666.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.805,7.805,7.68,2026-12-24,0.9958,0.9293
-Hang Seng Composite,TOPNC,HKG:7688,7688.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.08,8.08,7.785,2026-12-24,1.0309,0.962
-Hang Seng Composite,DUALITYBIO ‑ B,HKG:9606,9606.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,91.75,91.75,95.3,2026-12-24,11.7062,10.9243
-Hang Seng Composite,JD ‑ SW,HKG:9618,9618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,107.1,107.1,107.0,2026-12-24,13.6647,12.7519
-Hang Seng Composite,BILIBILI,HKG:9626,9626.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,101.6,101.6,102.7,2026-12-24,12.963,12.0971
-Hang Seng Composite,NONGFU SPRING,HKG:9633,9633.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,48.48,48.48,48.46,2026-12-24,6.1855,5.7723
-Hang Seng Composite,JF SMARTINVEST,HKG:9636,9636.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.04,24.04,23.54,2026-12-24,3.0672,2.8623
-Hang Seng Composite,ALEBUND ‑ B,HKG:9637,9637.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.48,22.48,21.64,2026-12-24,2.8682,2.6766
+Hang Seng Composite,METIS TECHBIO,HKG:7666,7666.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.805,7.805,7.68,2026-12-24,0.9959,0.9293
+Hang Seng Composite,TOPNC,HKG:7688,7688.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,8.08,8.08,7.785,2026-12-24,1.031,0.9621
+Hang Seng Composite,DUALITYBIO ‑ B,HKG:9606,9606.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,91.75,91.75,95.3,2026-12-24,11.7067,10.9247
+Hang Seng Composite,JD ‑ SW,HKG:9618,9618.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,107.1,107.1,107.0,2026-12-24,13.6652,12.7524
+Hang Seng Composite,BILIBILI,HKG:9626,9626.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,101.6,101.6,102.7,2026-12-24,12.9635,12.0975
+Hang Seng Composite,NONGFU SPRING,HKG:9633,9633.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,48.48,48.48,48.46,2026-12-24,6.1857,5.7725
+Hang Seng Composite,JF SMARTINVEST,HKG:9636,9636.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,24.04,24.04,23.54,2026-12-24,3.0673,2.8624
+Hang Seng Composite,ALEBUND ‑ B,HKG:9637,9637.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,22.48,22.48,21.64,2026-12-24,2.8683,2.6767
 Hang Seng Composite,SUPER HI,HKG:9658,9658.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.955,7.955,7.96,2026-12-24,1.015,0.9472
 Hang Seng Composite,HORIZONROBOT,HKG:9660,9660.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.625,3.625,3.535,2026-12-24,0.4625,0.4316
-Hang Seng Composite,UNISOUND,HKG:9678,9678.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,48.52,48.52,48.92,2026-12-24,6.1906,5.7771
-Hang Seng Composite,ZAI LAB,HKG:9688,9688.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.9,18.9,18.63,2026-12-24,2.4114,2.2503
-Hang Seng Composite,TUHU,HKG:9690,9690.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.34,11.34,11.38,2026-12-24,1.4469,1.3502
-Hang Seng Composite,GDS ‑ SW,HKG:9698,9698.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.3,13.3,13.27,2026-12-24,1.6969,1.5836
-Hang Seng Composite,SF INTRA‑CITY,HKG:9699,9699.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.335,7.335,7.415,2026-12-24,0.9359,0.8733
+Hang Seng Composite,UNISOUND,HKG:9678,9678.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,48.52,48.52,48.92,2026-12-24,6.1908,5.7773
+Hang Seng Composite,ZAI LAB,HKG:9688,9688.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.9,18.9,18.63,2026-12-24,2.4115,2.2504
+Hang Seng Composite,TUHU,HKG:9690,9690.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,11.34,11.34,11.38,2026-12-24,1.4469,1.3503
+Hang Seng Composite,GDS ‑ SW,HKG:9698,9698.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,13.3,13.3,13.27,2026-12-24,1.697,1.5836
+Hang Seng Composite,SF INTRA‑CITY,HKG:9699,9699.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.335,7.335,7.415,2026-12-24,0.9359,0.8734
 Hang Seng Composite,YOURAN DAIRY,HKG:9858,9858.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,3.58,3.58,3.61,2026-12-24,0.4568,0.4263
-Hang Seng Composite,LEAPMOTOR,HKG:9863,9863.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,28.68,28.68,28.54,2026-12-24,3.6592,3.4148
-Hang Seng Composite,NIO ‑ SW,HKG:9866,9866.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,20.7,20.7,21.42,2026-12-24,2.6411,2.4647
-Hang Seng Composite,XPENG,HKG:9868,9868.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,38.36,38.36,38.38,2026-12-24,4.8943,4.5674
-Hang Seng Composite,UBTECH ROBOTICS,HKG:9880,9880.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,78.35,78.35,73.35,2026-12-24,9.9966,9.3288
-Hang Seng Composite,LEADS BIOLABS,HKG:9887,9887.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.04,35.04,34.94,2026-12-24,4.4707,4.1721
-Hang Seng Composite,BIDU,HKG:9888,9888.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,62.05,62.05,62.55,2026-12-24,7.9169,7.388
-Hang Seng Composite,TANWAN,HKG:9890,9890.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.64,5.64,5.615,2026-12-24,0.7196,0.6715
-Hang Seng Composite,MNSO,HKG:9896,9896.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.78,18.78,19.1,2026-12-24,2.3961,2.2361
-Hang Seng Composite,WB ‑ SW,HKG:9898,9898.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,40.6,40.6,40.9,2026-12-24,5.1801,4.8341
-Hang Seng Composite,NETEASE MUSIC,HKG:9899,9899.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,98.85,98.85,97.95,2026-12-24,12.6121,11.7696
-Hang Seng Composite,NEW ORIENTAL,HKG:9901,9901.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.2,35.2,35.74,2026-12-24,4.4911,4.1911
-Hang Seng Composite,ILUVATAR COREX,HKG:9903,9903.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,45.42,45.42,45.32,2026-12-24,5.7951,5.408
-Hang Seng Composite,NEWBORNTOWN,HKG:9911,9911.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.83,7.83,7.985,2026-12-24,0.999,0.9323
-Hang Seng Composite,AKESO,HKG:9926,9926.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,82.15,82.15,81.65,2026-12-24,10.4814,9.7812
-Hang Seng Composite,SERES,HKG:9927,9927.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.22,26.22,25.88,2026-12-24,3.3454,3.1219
-Hang Seng Composite,TRIP.COM,HKG:9961,9961.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,337.4,337.4,338.4,2026-12-24,43.0483,40.1727
-Hang Seng Composite,INNOCARE,HKG:9969,9969.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.27,10.27,10.25,2026-12-24,1.3103,1.2228
-Hang Seng Composite,CHERY AUTO,HKG:9973,9973.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.48,21.48,21.16,2026-12-24,2.7406,2.5575
-Hang Seng Composite,WL DELICIOUS,HKG:9985,9985.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.905,6.905,6.96,2026-12-24,0.881,0.8221
-Hang Seng Composite,YUM CHINA,HKG:9987,9987.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,412.6,412.6,413.0,2026-12-24,52.643,49.1264
-Hang Seng Composite,BABA,HKG:9988,9988.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,83.65,83.65,83.85,2026-12-24,10.6728,9.9598
-Hang Seng Composite,POP MART,HKG:9992,9992.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,141.3,141.3,141.6,2026-12-24,18.0282,16.824
+Hang Seng Composite,LEAPMOTOR,HKG:9863,9863.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,28.68,28.68,28.54,2026-12-24,3.6594,3.4149
+Hang Seng Composite,NIO ‑ SW,HKG:9866,9866.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,20.7,20.7,21.42,2026-12-24,2.6412,2.4648
+Hang Seng Composite,XPENG,HKG:9868,9868.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,38.36,38.36,38.38,2026-12-24,4.8945,4.5675
+Hang Seng Composite,UBTECH ROBOTICS,HKG:9880,9880.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,78.35,78.35,73.35,2026-12-24,9.9969,9.3291
+Hang Seng Composite,LEADS BIOLABS,HKG:9887,9887.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.04,35.04,34.94,2026-12-24,4.4709,4.1722
+Hang Seng Composite,BIDU,HKG:9888,9888.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,62.05,62.05,62.55,2026-12-24,7.9172,7.3883
+Hang Seng Composite,TANWAN,HKG:9890,9890.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,5.64,5.64,5.615,2026-12-24,0.7196,0.6716
+Hang Seng Composite,MNSO,HKG:9896,9896.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,18.78,18.78,19.1,2026-12-24,2.3962,2.2361
+Hang Seng Composite,WB ‑ SW,HKG:9898,9898.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,40.6,40.6,40.9,2026-12-24,5.1803,4.8342
+Hang Seng Composite,NETEASE MUSIC,HKG:9899,9899.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,98.85,98.85,97.95,2026-12-24,12.6126,11.7701
+Hang Seng Composite,NEW ORIENTAL,HKG:9901,9901.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,35.2,35.2,35.74,2026-12-24,4.4913,4.1913
+Hang Seng Composite,ILUVATAR COREX,HKG:9903,9903.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,45.42,45.42,45.32,2026-12-24,5.7953,5.4082
+Hang Seng Composite,NEWBORNTOWN,HKG:9911,9911.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,7.83,7.83,7.985,2026-12-24,0.9991,0.9323
+Hang Seng Composite,AKESO,HKG:9926,9926.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,82.15,82.15,81.65,2026-12-24,10.4818,9.7816
+Hang Seng Composite,SERES,HKG:9927,9927.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,26.22,26.22,25.88,2026-12-24,3.3455,3.122
+Hang Seng Composite,TRIP.COM,HKG:9961,9961.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,337.4,337.4,338.4,2026-12-24,43.05,40.1743
+Hang Seng Composite,INNOCARE,HKG:9969,9969.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,10.27,10.27,10.25,2026-12-24,1.3104,1.2229
+Hang Seng Composite,CHERY AUTO,HKG:9973,9973.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,21.48,21.48,21.16,2026-12-24,2.7407,2.5576
+Hang Seng Composite,WL DELICIOUS,HKG:9985,9985.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,6.905,6.905,6.96,2026-12-24,0.881,0.8222
+Hang Seng Composite,YUM CHINA,HKG:9987,9987.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,412.6,412.6,413.0,2026-12-24,52.645,49.1283
+Hang Seng Composite,BABA,HKG:9988,9988.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,83.65,83.65,83.85,2026-12-24,10.6732,9.9602
+Hang Seng Composite,POP MART,HKG:9992,9992.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,141.3,141.3,141.6,2026-12-24,18.0289,16.8246
 Hang Seng Composite,RADIANCE HLDGS,HKG:9993,9993.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,0.53,0.53,0.54,2026-12-24,0.0676,0.0631
-Hang Seng Composite,REMEGEN,HKG:9995,9995.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,57.9,57.9,59.1,2026-12-24,7.3874,6.8939
-Hang Seng Composite,NTES,HKG:9999,9999.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,176.1,176.1,176.0,2026-12-24,22.4683,20.9674
+Hang Seng Composite,REMEGEN,HKG:9995,9995.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,57.9,57.9,59.1,2026-12-24,7.3877,6.8942
+Hang Seng Composite,NTES,HKG:9999,9999.HK,Hong Kong (China),HKEX,HKD,Hang Seng Composite,HKD,176.1,176.1,176.0,2026-12-24,22.4692,20.9682
