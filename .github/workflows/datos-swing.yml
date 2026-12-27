@@ -13,17 +13,21 @@ jobs:
           python3 - <<'PY'
           import json,urllib.request,csv
           S={'NQ_F':'NQ=F','ES_F':'ES=F','YM_F':'YM=F','NKD_F':'NKD=F','GC_F':'GC=F','SI_F':'SI=F','CL_F':'CL=F','NG_F':'NG=F','KC_F':'KC=F','CC_F':'CC=F','6E_F':'6E=F','BTC_F':'BTC=F','XRP_F':'XRP-USD','IBEX':'^IBEX','DAX':'^GDAXI'}
-          for k,s in S.items():
+          for k,s in list(S.items())+[(k+'|1h',s) for k,s in S.items()]+[(k+'|60d',s) for k,s in S.items()]:
             try:
-              u=f'https://query1.finance.yahoo.com/v8/finance/chart/{s}?interval=5m&range=1mo'
+              iv,rg,suf=('5m','1mo','_5m')
+              if k.endswith('|1h'): iv,rg,suf=('60m','6mo','_1h')
+              if k.endswith('|60d'): iv,rg,suf=('5m','60d','_5m60')
+              k=k.split('|')[0]
+              u=f'https://query1.finance.yahoo.com/v8/finance/chart/{s}?interval={iv}&range={rg}'
               r=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30))['chart']['result'][0]
               q=r['indicators']['quote'][0]
-              with open(f'datos_swing/{k}_5m.csv','w',newline='') as f:
+              with open(f'datos_swing/{k}{suf}.csv','w',newline='') as f:
                 w=csv.writer(f); w.writerow(['ts','o','h','l','c','v'])
                 for i,t in enumerate(r['timestamp']):
                   if q['close'][i] is None: continue
                   w.writerow([t,q['open'][i],q['high'][i],q['low'][i],q['close'][i],q['volume'][i] or 0])
-              print(k,'ok',len(r['timestamp']))
+              print(k,suf,'ok',len(r['timestamp']))
             except Exception as e: print(k,'ERR',e)
           PY
           git config user.name bot; git config user.email bot@example.com
