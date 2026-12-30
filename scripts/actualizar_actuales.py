@@ -208,7 +208,7 @@ def calc_claims(month, year, ev_date):
 
 
 NOTAS = {'2 años': ('Note', ('2-Year',)), '3 años': ('Note', ('3-Year',)), '5 años': ('Note', ('5-Year',)), '7 años': ('Note', ('7-Year',)), '10 años': ('Note', ('10-Year', '9-Year')), '20 años': ('Bond', ('20-Year', '19-Year')), '30 años': ('Bond', ('30-Year', '29-Year'))}
-TERMINOS = {'6 semanas': '6-Week', '3 meses': '13-Week', '6 meses': '26-Week'}
+TERMINOS = {'4 semanas': '4-Week', '6 semanas': '6-Week', '52 semanas': '52-Week', '3 meses': '13-Week', '6 meses': '26-Week'}
 
 
 def calc_subasta(ev, d):
