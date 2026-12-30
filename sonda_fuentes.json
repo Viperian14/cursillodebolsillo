@@ -1,5 +1,5 @@
 {
- "hecho": "2026-12-23T08:19:29Z",
+ "hecho": "2026-12-30T14:26:08Z",
  "eurostat_pib": {
   "EA20": {
    "2026-Q1": 0.0,
@@ -19,7 +19,7 @@
   "ES": {
    "2026-Q1": 0.6,
    "2026-Q2": 0.7,
-   "2026-Q3": 0.6
+   "2026-Q3": 0.7
   }
  },
  "eurostat_pib_aa": {
@@ -231,7 +231,93 @@
    ]
   ]
  },
- "statcan": "ERROR: HTTP Error 409: Conflict",
+ "statcan": {
+  "2062811": [
+   [
+    "2026-09-01",
+    21104.8,
+    "2026-12-04T08:30"
+   ],
+   [
+    "2026-10-01",
+    21100.1,
+    "2026-12-04T08:30"
+   ],
+   [
+    "2026-11-01",
+    21124.0,
+    "2026-12-04T08:30"
+   ]
+  ],
+  "2062815": [
+   [
+    "2026-09-01",
+    6.5,
+    "2026-12-04T08:30"
+   ],
+   [
+    "2026-10-01",
+    6.7,
+    "2026-12-04T08:30"
+   ],
+   [
+    "2026-11-01",
+    6.4,
+    "2026-12-04T08:30"
+   ]
+  ],
+  "41690914": [
+   [
+    "2026-09-01",
+    170.0,
+    "2026-11-16T08:30"
+   ],
+   [
+    "2026-10-01",
+    170.2,
+    "2026-12-14T08:30"
+   ],
+   [
+    "2026-11-01",
+    169.7,
+    "2026-12-14T08:30"
+   ]
+  ],
+  "41690973": [
+   [
+    "2026-09-01",
+    170.0,
+    "2026-10-19T08:30"
+   ],
+   [
+    "2026-10-01",
+    170.4,
+    "2026-11-16T08:30"
+   ],
+   [
+    "2026-11-01",
+    169.3,
+    "2026-12-14T08:30"
+   ]
+  ],
+  "65201210": [
+   [
+    "2026-08-01",
+    2392608.0,
+    "2026-12-23T08:30"
+   ],
+   [
+    "2026-09-01",
+    2386072.0,
+    "2026-12-23T08:30"
+   ],
+   [
+    "2026-10-01",
+    2390916.0,
+    "2026-12-23T08:30"
+   ]
+  ]
+ },
  "abs_paro": "ERROR: HTTP Error 503: Service Temporarily Unavailable",
  "abs_empleo": "ERROR: HTTP Error 503: Service Temporarily Unavailable",
  "abs_flujos_cpi": "ERROR: HTTP Error 503: Service Temporarily Unavailable",
@@ -279,305 +365,201 @@
  "eia_gas": "ERROR: HTTP Error 403: Forbidden",
  "ff_esta_semana": [
   {
-   "title": "Private Sector Credit m/m",
-   "country": "AUD",
-   "date": "2026-12-20T19:30:00-05:00",
-   "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.4%"
-  },
-  {
-   "title": "1-y Loan Prime Rate",
-   "country": "CNY",
-   "date": "2026-12-20T20:00:00-05:00",
-   "impact": "Low",
-   "forecast": "3.00%",
-   "previous": "3.00%"
-  },
-  {
-   "title": "5-y Loan Prime Rate",
-   "country": "CNY",
-   "date": "2026-12-20T20:00:00-05:00",
-   "impact": "Low",
-   "forecast": "3.50%",
-   "previous": "3.50%"
-  },
-  {
-   "title": "Credit Card Spending y/y",
+   "title": "Bank Holiday",
    "country": "NZD",
-   "date": "2026-12-20T21:00:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "5.0%"
-  },
-  {
-   "title": "German Buba Monthly Report",
-   "country": "EUR",
-   "date": "2026-12-21T06:00:00-05:00",
-   "impact": "Low",
+   "date": "2026-12-27T15:00:00-05:00",
+   "impact": "Holiday",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "CBI Realized Sales",
-   "country": "GBP",
-   "date": "2026-12-21T06:00:00-05:00",
-   "impact": "Low",
-   "forecast": "8",
-   "previous": "9"
-  },
-  {
-   "title": "Consumer Confidence",
-   "country": "EUR",
-   "date": "2026-12-21T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-17",
-   "previous": "-17"
-  },
-  {
-   "title": "Monetary Policy Meeting Minutes",
+   "title": "Bank Holiday",
    "country": "AUD",
-   "date": "2026-12-21T19:30:00-05:00",
+   "date": "2026-12-27T16:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "BOJ Summary of Opinions",
+   "country": "JPY",
+   "date": "2026-12-27T18:50:00-05:00",
    "impact": "Low",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "BOJ Core CPI y/y",
+   "title": "Prelim Industrial Production m/m",
    "country": "JPY",
-   "date": "2026-12-22T00:00:00-05:00",
+   "date": "2026-12-27T18:50:00-05:00",
    "impact": "Low",
+   "forecast": "1.3%",
+   "previous": "-1.6%"
+  },
+  {
+   "title": "Retail Sales y/y",
+   "country": "JPY",
+   "date": "2026-12-27T18:50:00-05:00",
+   "impact": "Low",
+   "forecast": "2.7%",
+   "previous": "3.6%"
+  },
+  {
+   "title": "Bank Holiday",
+   "country": "GBP",
+   "date": "2026-12-28T03:00:00-05:00",
+   "impact": "Holiday",
    "forecast": "",
-   "previous": "2.3%"
+   "previous": ""
   },
   {
-   "title": "Current Account",
-   "country": "GBP",
-   "date": "2026-12-22T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-20.1B",
-   "previous": "-19.9B"
-  },
-  {
-   "title": "Final GDP q/q",
-   "country": "GBP",
-   "date": "2026-12-22T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.7%",
-   "previous": "0.7%"
-  },
-  {
-   "title": "Public Sector Net Borrowing",
-   "country": "GBP",
-   "date": "2026-12-22T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "10.9B",
-   "previous": "17.0B"
-  },
-  {
-   "title": "Revised Business Investment q/q",
-   "country": "GBP",
-   "date": "2026-12-22T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.4%"
-  },
-  {
-   "title": "ADP Weekly Employment Change",
-   "country": "USD",
-   "date": "2026-12-22T08:15:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "1.3K"
-  },
-  {
-   "title": "NHPI m/m",
+   "title": "Bank Holiday",
    "country": "CAD",
-   "date": "2026-12-22T08:30:00-05:00",
+   "date": "2026-12-28T08:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Goods Trade Balance",
+   "country": "USD",
+   "date": "2026-12-28T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "-145.7B",
+   "previous": "-149.5B"
+  },
+  {
+   "title": "Prelim Wholesale Inventories m/m",
+   "country": "USD",
+   "date": "2026-12-28T08:30:00-05:00",
+   "impact": "Low",
+   "forecast": "0.5%",
+   "previous": "0.9%"
+  },
+  {
+   "title": "President Trump Speaks",
+   "country": "USD",
+   "date": "2026-12-28T09:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "HPI m/m",
+   "country": "USD",
+   "date": "2026-12-29T09:00:00-05:00",
+   "impact": "Low",
+   "forecast": "0.1%",
+   "previous": "0.0%"
+  },
+  {
+   "title": "S&P/CS Composite-20 HPI y/y",
+   "country": "USD",
+   "date": "2026-12-29T09:00:00-05:00",
+   "impact": "Low",
+   "forecast": "2.4%",
+   "previous": "2.6%"
+  },
+  {
+   "title": "API Weekly Statistical Bulletin",
+   "country": "USD",
+   "date": "2026-12-29T16:30:00-05:00",
+   "impact": "Low",
+   "forecast": "",
+   "previous": ""
+  },
+  {
+   "title": "Nationwide HPI m/m",
+   "country": "GBP",
+   "date": "2026-12-30T02:00:00-05:00",
    "impact": "Low",
    "forecast": "-0.1%",
    "previous": "-0.2%"
   },
   {
-   "title": "CB Leading Index m/m",
-   "country": "CNY",
-   "date": "2026-12-22T09:00:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": "-0.3%"
-  },
-  {
-   "title": "CB Consumer Confidence",
-   "country": "USD",
-   "date": "2026-12-22T10:00:00-05:00",
-   "impact": "Medium",
-   "forecast": "101.6",
-   "previous": "103.3"
-  },
-  {
-   "title": "Richmond Manufacturing Index",
-   "country": "USD",
-   "date": "2026-12-22T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "4",
-   "previous": "3"
-  },
-  {
-   "title": "API Weekly Statistical Bulletin",
-   "country": "USD",
-   "date": "2026-12-22T16:30:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "Monetary Policy Meeting Minutes",
-   "country": "JPY",
-   "date": "2026-12-22T18:50:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "German Import Prices m/m",
-   "country": "EUR",
-   "date": "2026-12-23T02:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-0.4%",
-   "previous": "1.8%"
-  },
-  {
-   "title": "UBS Economic Expectations",
+   "title": "KOF Economic Barometer",
    "country": "CHF",
-   "date": "2026-12-23T04:00:00-05:00",
+   "date": "2026-12-30T03:00:00-05:00",
    "impact": "Low",
-   "forecast": "",
-   "previous": "2.3"
+   "forecast": "105.6",
+   "previous": "106.1"
   },
   {
-   "title": "GDP m/m",
-   "country": "CAD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "-0.3%"
-  },
-  {
-   "title": "Core PCE Price Index m/m",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "title": "Final GDP q/q",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "High",
-   "forecast": "4.3%",
-   "previous": "4.3%"
-  },
-  {
-   "title": "Final GDP Price Index q/q",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "1.9%",
-   "previous": "1.9%"
-  },
-  {
-   "title": "Core Durable Goods Orders m/m",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Spanish Flash CPI y/y",
+   "country": "EUR",
+   "date": "2026-12-30T03:00:00-05:00",
    "impact": "Low",
-   "forecast": "0.4%",
-   "previous": "0.5%"
+   "forecast": "3.7%",
+   "previous": "4.1%"
   },
   {
-   "title": "Durable Goods Orders m/m",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
+   "title": "M3 Money Supply y/y",
+   "country": "EUR",
+   "date": "2026-12-30T04:00:00-05:00",
    "impact": "Low",
-   "forecast": "-0.7%",
-   "previous": "0.2%"
+   "forecast": "3.5%",
+   "previous": "3.6%"
   },
   {
-   "title": "Personal Income m/m",
-   "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
+   "title": "Private Loans y/y",
+   "country": "EUR",
+   "date": "2026-12-30T04:00:00-05:00",
    "impact": "Low",
-   "forecast": "0.3%",
-   "previous": "0.7%"
+   "forecast": "3.1%",
+   "previous": "3.1%"
   },
   {
-   "title": "Personal Spending m/m",
+   "title": "Chicago PMI",
    "country": "USD",
-   "date": "2026-12-23T08:30:00-05:00",
+   "date": "2026-12-30T09:45:00-05:00",
    "impact": "Low",
-   "forecast": "0.3%",
-   "previous": "0.3%"
-  },
-  {
-   "title": "New Home Sales",
-   "country": "USD",
-   "date": "2026-12-23T10:00:00-05:00",
-   "impact": "Low",
-   "forecast": "655K",
-   "previous": "701K"
+   "forecast": "56.2",
+   "previous": "57.4"
   },
   {
    "title": "Crude Oil Inventories",
    "country": "USD",
-   "date": "2026-12-23T10:30:00-05:00",
+   "date": "2026-12-30T10:30:00-05:00",
    "impact": "Low",
-   "forecast": "-0.9M",
-   "previous": "-2.1M"
+   "forecast": "0.5M",
+   "previous": "0.8M"
   },
   {
-   "title": "Natural Gas Storage",
+   "title": "FOMC Meeting Minutes",
    "country": "USD",
-   "date": "2026-12-23T12:00:00-05:00",
-   "impact": "Low",
-   "forecast": "-100B",
-   "previous": "-55B"
-  },
-  {
-   "title": "BOC Summary of Deliberations",
-   "country": "CAD",
-   "date": "2026-12-23T13:30:00-05:00",
-   "impact": "Low",
-   "forecast": "",
-   "previous": ""
-  },
-  {
-   "title": "SPPI y/y",
-   "country": "JPY",
-   "date": "2026-12-23T18:50:00-05:00",
-   "impact": "Low",
-   "forecast": "4.0%",
-   "previous": "4.2%"
-  },
-  {
-   "title": "BOJ Gov Ueda Speaks",
-   "country": "JPY",
-   "date": "2026-12-23T20:05:00-05:00",
+   "date": "2026-12-30T14:00:00-05:00",
    "impact": "High",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "Foreign Direct Investment ytd/y",
-   "country": "CNY",
-   "date": "2026-12-24T02:02:00-05:00",
-   "impact": "Low",
+   "title": "Bank Holiday",
+   "country": "JPY",
+   "date": "2026-12-30T19:00:00-05:00",
+   "impact": "Holiday",
    "forecast": "",
-   "previous": "-2.4%"
+   "previous": ""
+  },
+  {
+   "title": "Manufacturing PMI",
+   "country": "CNY",
+   "date": "2026-12-30T20:30:00-05:00",
+   "impact": "Low",
+   "forecast": "49.4",
+   "previous": "49.4"
+  },
+  {
+   "title": "Non-Manufacturing PMI",
+   "country": "CNY",
+   "date": "2026-12-30T20:30:00-05:00",
+   "impact": "Low",
+   "forecast": "49.7",
+   "previous": "49.7"
   },
   {
    "title": "German Bank Holiday",
    "country": "EUR",
-   "date": "2026-12-24T02:02:00-05:00",
+   "date": "2026-12-31T02:02:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -585,15 +567,23 @@
   {
    "title": "Unemployment Claims",
    "country": "USD",
-   "date": "2026-12-24T08:30:00-05:00",
+   "date": "2026-12-31T08:30:00-05:00",
    "impact": "Low",
-   "forecast": "190K",
+   "forecast": "188K",
    "previous": "181K"
+  },
+  {
+   "title": "Natural Gas Storage",
+   "country": "USD",
+   "date": "2026-12-31T10:30:00-05:00",
+   "impact": "Low",
+   "forecast": "-92B",
+   "previous": "-101B"
   },
   {
    "title": "Bank Holiday",
    "country": "NZD",
-   "date": "2026-12-24T15:00:00-05:00",
+   "date": "2026-12-31T15:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -601,39 +591,31 @@
   {
    "title": "Bank Holiday",
    "country": "AUD",
-   "date": "2026-12-24T16:00:00-05:00",
+   "date": "2026-12-31T16:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
   },
   {
-   "title": "Tokyo Core CPI y/y",
+   "title": "Bank Holiday",
    "country": "JPY",
-   "date": "2026-12-24T18:30:00-05:00",
-   "impact": "Medium",
-   "forecast": "3.2%",
-   "previous": "2.9%"
+   "date": "2026-12-31T19:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
   },
   {
-   "title": "Unemployment Rate",
-   "country": "JPY",
-   "date": "2026-12-24T18:30:00-05:00",
-   "impact": "Low",
-   "forecast": "2.4%",
-   "previous": "2.4%"
-  },
-  {
-   "title": "Housing Starts y/y",
-   "country": "JPY",
-   "date": "2026-12-25T00:00:00-05:00",
-   "impact": "Low",
-   "forecast": "0.5%",
-   "previous": "-10.0%"
+   "title": "Bank Holiday",
+   "country": "CNY",
+   "date": "2026-12-31T19:01:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
   },
   {
    "title": "Bank Holiday",
    "country": "CHF",
-   "date": "2026-12-25T02:00:00-05:00",
+   "date": "2027-01-01T02:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -641,7 +623,7 @@
   {
    "title": "French Bank Holiday",
    "country": "EUR",
-   "date": "2026-12-25T02:01:00-05:00",
+   "date": "2027-01-01T02:01:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -649,7 +631,7 @@
   {
    "title": "German Bank Holiday",
    "country": "EUR",
-   "date": "2026-12-25T02:02:00-05:00",
+   "date": "2027-01-01T02:02:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -657,7 +639,7 @@
   {
    "title": "Italian Bank Holiday",
    "country": "EUR",
-   "date": "2026-12-25T02:03:00-05:00",
+   "date": "2027-01-01T02:03:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -665,7 +647,7 @@
   {
    "title": "Bank Holiday",
    "country": "GBP",
-   "date": "2026-12-25T03:00:00-05:00",
+   "date": "2027-01-01T03:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -673,7 +655,7 @@
   {
    "title": "Bank Holiday",
    "country": "CAD",
-   "date": "2026-12-25T08:00:00-05:00",
+   "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
@@ -681,38 +663,42 @@
   {
    "title": "Bank Holiday",
    "country": "USD",
-   "date": "2026-12-25T08:00:00-05:00",
+   "date": "2027-01-01T08:00:00-05:00",
    "impact": "Holiday",
    "forecast": "",
    "previous": ""
   }
  ],
  "ff_semana_que_viene": "ERROR: HTTP Error 404: Not Found",
- "sonda_investing.html": "OK 1224615 caracteres",
+ "sonda_investing.html": "ERROR: HTTP Error 403: Forbidden",
  "sonda_ff.html": "ERROR: HTTP Error 403: Forbidden",
  "wpsr_table1": "ERROR: HTTP Error 403: Forbidden",
  "wpsr_table4": "ERROR: HTTP Error 403: Forbidden",
  "ngs_json": {
-  "len": 7199,
-  "inicio": "﻿{\"release_name\":\"Weekly Natural Gas Storage Report\",\"release_date\":\"2026-Dec-17 00:00:00\",\"current_week\":\"2026-12-11\",\"week_ago\":\"2026-12-04\",\"year_ago\":\"2025-12-11\",\"5yr_avg\":\"5-year (2021-25) average\",\"fuel_type\":\"natural gas\",\"process\":\"storage\",\"periodicity\":\"weekly\",\"series\":[{\"series_id\":\"png.nw2_epg0_swo_r48_bcf.w\",\"name\":\"total lower 48 states\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":3537,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-55,\"revision_flag_net_change\":\"false\",\"reclassification_flag_net_change\":\"false\",\"implied_flow\":-55,\"revision_flag_implied_flow\":\"false\",\"reclassification_flag_implied_flow\":\"false\",\"pct-change_yrago\":4.2,\"revision_flag_pct-change_yrago\":\"false\",\"reclassification_flag_pct-change_yrago\":\"false\",\"pct-chg_5yr-avg\":6.2,\"revision_flag_pct-chg_5yr-avg\":\"false\",\"reclassification_flag_pct-chg_5yr-avg\":\"false\"},\"data\":[[\"2026-12-11\",3756],[\"2026-12-04\",3811],[\"2025-12-11\",3603]],\"revision_flag\":[\"false\",\"false\",\"false\"],\"reclassification_flag\":[\"false\",\"false\",\"false\"]},{\"series_id\":\"png.nw2_epg0_swo_r31_bcf.w\",\"name\":\"east region\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":822,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-10,\"revision_flag_net_change\":\"false\",\"reclassification_flag_net_change\":\"false\",\"implied_flow\":-10,\"revision_flag_implied_flow\":\"false\",\"reclassification_flag_implied_flow\":\"false\",\"pct-change_yrago\":11.2,\"revision_flag_pct-change_yrago\":\"false\",\"reclassification_flag_pct-change_yrago\":\"false\",\"pct-chg_5yr-avg\":8.8,\"revision_flag_pct-chg_5yr-avg\":\"false\",\"reclassification_flag_pct-chg_5yr-avg\":\"false\"},\"data\":[[\"2026-12-11\",894],[\"2026-12-04\",904],[\"2025-12-11\",804]],\"revision_flag\":[\"false\",\"false\",\"false\"],\"reclassification_flag\":[\"false\",\"false\",\"false\"]},{\"series_id\":\"png.nw2_epg0_swo_r32_bcf.w\",\"name\":\"midwest region\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":1002,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-21,\"revision_flag_net_change\":\"false\",\"reclassification_flag_net_change\":\"false\",\"implied_flow\":-21,\"revision_flag_implied_flow\":\"false\",\"reclassification_flag_implied_flow\":\"false\",\"pct-change_y",
-  "crudo": "﻿{\"release_name\":\"Weekly Natural Gas Storage Report\",\"release_date\":\"2026-Dec-17 00:00:00\",\"current_week\":\"2026-12-11\",\"week_ago\":\"2026-12-04\",\"year_ago\":\"2025-12-11\",\"5yr_avg\":\"5-year (2021-25) average\",\"fuel_type\":\"natural gas\",\"process\":\"storage\",\"periodicity\":\"weekly\",\"series\":[{\"series_id\":\"png.nw2_epg0_swo_r48_bcf.w\",\"name\":\"total lower 48 states\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":3537,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-55,\"revision_flag_net_change\":\"false\",\"reclassification_flag_net_change\":\"false\",\"implied_flow\":-55,\"revision_flag_implied_flow\":\"false\",\"reclassification_flag_implied_flow\":\"false\",\"pct-change_yrago\":4.2,\"revision_flag_pct-change_yrago\":\"false\",\"reclassification_flag_pct-change_yrago\":\"false\",\"pct-chg_5yr-avg\":6.2,\"revision_flag_pct-chg_5yr-avg\":\"false\",\"reclassification_flag_pct-chg_5yr-avg\":\"false\"},\"data\":[[\"2026-12-11\",3756],[\"2026-12-04\",3811],[\"2025-12-11\",3603]],\"revision_flag\":[\"false\",\"false\",\"false\"],\"reclassification_flag\":[\"false\",\"false\",\"false\"]},{\"series_id\":\"png.nw2_epg0_swo_r31_bcf.w\",\"name\":\"east region\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":822,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-10,\"revision_flag_net_change\":\"false\",\"reclassification_"
+  "len": 7204,
+  "inicio": "﻿{\"release_name\":\"Weekly Natural Gas Storage Report\",\"release_date\":\"2026-Dec-23 00:00:00\",\"current_week\":\"2026-12-18\",\"week_ago\":\"2026-12-11\",\"year_ago\":\"2025-12-18\",\"5yr_avg\":\"5-year (2021-25) average\",\"fuel_type\":\"natural gas\",\"process\":\"storage\",\"periodicity\":\"weekly\",\"series\":[{\"series_id\":\"png.nw2_epg0_swo_r48_bcf.w\",\"name\":\"total lower 48 states\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":3428,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-101,\"revision_flag_net_change\":\"false\",\"reclassification_flag_net_change\":\"false\",\"implied_flow\":-101,\"revision_flag_implied_flow\":\"false\",\"reclassification_flag_implied_flow\":\"false\",\"pct-change_yrago\":6.3,\"revision_flag_pct-change_yrago\":\"false\",\"reclassification_flag_pct-change_yrago\":\"false\",\"pct-chg_5yr-avg\":6.6,\"revision_flag_pct-chg_5yr-avg\":\"false\",\"reclassification_flag_pct-chg_5yr-avg\":\"false\"},\"data\":[[\"2026-12-18\",3655],[\"2026-12-11\",3756],[\"2025-12-18\",3437]],\"revision_flag\":[\"false\",\"false\",\"false\"],\"reclassification_flag\":[\"false\",\"false\",\"false\"]},{\"series_id\":\"png.nw2_epg0_swo_r31_bcf.w\",\"name\":\"east region\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":792,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-22,\"revision_flag_net_change\":\"false\",\"reclassification_flag_net_change\":\"false\",\"implied_flow\":-22,\"revision_flag_implied_flow\":\"false\",\"reclassification_flag_implied_flow\":\"false\",\"pct-change_yrago\":15.0,\"revision_flag_pct-change_yrago\":\"false\",\"reclassification_flag_pct-change_yrago\":\"false\",\"pct-chg_5yr-avg\":10.1,\"revision_flag_pct-chg_5yr-avg\":\"false\",\"reclassification_flag_pct-chg_5yr-avg\":\"false\"},\"data\":[[\"2026-12-18\",872],[\"2026-12-11\",894],[\"2025-12-18\",758]],\"revision_flag\":[\"false\",\"false\",\"false\"],\"reclassification_flag\":[\"false\",\"false\",\"false\"]},{\"series_id\":\"png.nw2_epg0_swo_r32_bcf.w\",\"name\":\"midwest region\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":960,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-39,\"revision_flag_net_change\":\"false\",\"reclassification_flag_net_change\":\"false\",\"implied_flow\":-39,\"revision_flag_implied_flow\":\"false\",\"reclassification_flag_implied_flow\":\"false\",\"pct-change",
+  "crudo": "﻿{\"release_name\":\"Weekly Natural Gas Storage Report\",\"release_date\":\"2026-Dec-23 00:00:00\",\"current_week\":\"2026-12-18\",\"week_ago\":\"2026-12-11\",\"year_ago\":\"2025-12-18\",\"5yr_avg\":\"5-year (2021-25) average\",\"fuel_type\":\"natural gas\",\"process\":\"storage\",\"periodicity\":\"weekly\",\"series\":[{\"series_id\":\"png.nw2_epg0_swo_r48_bcf.w\",\"name\":\"total lower 48 states\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":3428,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-101,\"revision_flag_net_change\":\"false\",\"reclassification_flag_net_change\":\"false\",\"implied_flow\":-101,\"revision_flag_implied_flow\":\"false\",\"reclassification_flag_implied_flow\":\"false\",\"pct-change_yrago\":6.3,\"revision_flag_pct-change_yrago\":\"false\",\"reclassification_flag_pct-change_yrago\":\"false\",\"pct-chg_5yr-avg\":6.6,\"revision_flag_pct-chg_5yr-avg\":\"false\",\"reclassification_flag_pct-chg_5yr-avg\":\"false\"},\"data\":[[\"2026-12-18\",3655],[\"2026-12-11\",3756],[\"2025-12-18\",3437]],\"revision_flag\":[\"false\",\"false\",\"false\"],\"reclassification_flag\":[\"false\",\"false\",\"false\"]},{\"series_id\":\"png.nw2_epg0_swo_r31_bcf.w\",\"name\":\"east region\",\"source\":\"U.S. Energy Information Administration\",\"iso1366\":\"USA\",\"units\":\"billion cubic feet\",\"unitsshort\":\"bcf\",\"calculated\":{\"5yr-avg\":792,\"revision_flag_5yr-avg\":\"false\",\"reclassification_flag_5yr-avg\":\"false\",\"net_change\":-22,\"revision_flag_net_change\":\"false\",\"reclassificatio"
  },
  "ngs_csv": "ERROR: HTTP Error 403: Forbidden",
  "ngs_txt": {
-  "len": 261,
-  "inicio": "﻿EIA Natural Gas Storage Data\r\nTotal (12/11/26): 3,756 Bcf \r\nTotal (12/04/26): 3,811 Bcf \r\nNet change: -55 Bcf \r\nImplied flow: -55 Bcf \r\nYear ago stocks: 3,603 Bcf\r\n% change from year ago: 4.2 % \r\n5-year avg stocks: 3,537 Bcf\r\n% change from 5-year avg: 6.2 % \r\n",
-  "crudo": "﻿EIA Natural Gas Storage Data\r\nTotal (12/11/26): 3,756 Bcf \r\nTotal (12/04/26): 3,811 Bcf \r\nNet change: -55 Bcf \r\nImplied flow: -55 Bcf \r\nYear ago stocks: 3,603 Bcf\r\n% change from year ago: 4.2 % \r\n5-year avg stocks: 3,537 Bcf\r\n% change from 5-year avg: 6.2 % \r\n"
+  "len": 263,
+  "inicio": "﻿EIA Natural Gas Storage Data\r\nTotal (12/18/26): 3,655 Bcf \r\nTotal (12/11/26): 3,756 Bcf \r\nNet change: -101 Bcf \r\nImplied flow: -101 Bcf \r\nYear ago stocks: 3,437 Bcf\r\n% change from year ago: 6.3 % \r\n5-year avg stocks: 3,428 Bcf\r\n% change from 5-year avg: 6.6 % \r\n",
+  "crudo": "﻿EIA Natural Gas Storage Data\r\nTotal (12/18/26): 3,655 Bcf \r\nTotal (12/11/26): 3,756 Bcf \r\nNet change: -101 Bcf \r\nImplied flow: -101 Bcf \r\nYear ago stocks: 3,437 Bcf\r\n% change from year ago: 6.3 % \r\n5-year avg stocks: 3,428 Bcf\r\n% change from 5-year avg: 6.6 % \r\n"
  },
  "wpsr_table1_web": "ERROR: HTTP Error 403: Forbidden",
  "wpsr_html": "ERROR: HTTP Error 403: Forbidden",
  "wpsr_dnav": "ERROR: HTTP Error 403: Forbidden",
  "wpsr_highlights": "ERROR: HTTP Error 403: Forbidden",
  "eia_al_momento": {
-  "crudo 2026-12-19": -2.1,
-  "crudo 2026-12-18": -2.1,
-  "crudo 2026-12-17": -2.1,
-  "gas 2026-12-17": -55.0,
-  "crudo 2026-12-16": -2.074
+  "crudo 2026-12-30": "ERROR HTTP Error 403: Forbidden",
+  "crudo 2026-12-29": "ERROR HTTP Error 403: Forbidden",
+  "crudo 2026-12-28": "ERROR HTTP Error 403: Forbidden",
+  "crudo 2026-12-27": "ERROR HTTP Error 403: Forbidden",
+  "crudo 2026-12-26": "ERROR HTTP Error 403: Forbidden",
+  "crudo 2026-12-25": "ERROR HTTP Error 403: Forbidden",
+  "crudo 2026-12-24": "ERROR HTTP Error 403: Forbidden",
+  "crudo 2026-12-23": "ERROR HTTP Error 403: Forbidden",
+  "gas 2026-12-23": -101.0
  },
  "wpsr_frases": {
   "frases": [
@@ -762,10 +748,10 @@
   ]
  },
  "wpsr_rutas": {
-  "https://ir.eia.gov/wpsr/summary.txt": "For the week ending December 11, 2026, U.S. refineries processed 17.2 million barrels per day (b/d), down 272,000 b/d from the previous week, at 96.9% capacity utilization. Gasoline output averaged 9.3 million b/d, and distillate production increased to 5.5 million b/d. \r\n\r\nCrude oil imports decreased 944,000 b/d to 5.5 million b/d, and the four-week average of 6.0 million b/d is 6.4% below the year-ago level. Gasoline imports averaged 327,000 b/d; distillate imports averaged 159,000 b/d. \r\n\r\nCommercial crude oil inventories (excluding the Strategic Petroleum Reserve) decreased 2.1 million barrels to 422.5 million barrels, 1% below the five-year average. Gasoline inventories increased 3.1 million barrels, 2% above the five-year average. Distillate inventories increased 0.6 million barrels, 5% below the five-year average. Propane/propylene inventories decreased 3.2 million barrels, 9% above the five-year average. Total commercial petroleum inventories decreased by 0.9 million barrels for the week.\r\n\r\nOver the past four weeks, total product supplied averaged 20.6 million b/d, up 0.4% year over year. The four-week average for gasoline product supplied decreased 0.6% year over year to 8.6 million b/d, while the four-week average for distillate product supplied increased 2.0% to 3.8 million b/d. The four-week average for jet fuel product supplied decreased 1.9% year over year.",
+  "https://ir.eia.gov/wpsr/summary.txt": "ERROR HTTP Error 403: Forbidden",
   "https://ir.eia.gov/wpsr/wpsr.csv": "ERROR HTTP Error 403: Forbidden",
-  "https://ir.eia.gov/wpsr/psw00.csv": "Release_Date,Date,Region,Sourcekey,Value,Suppression_Flag\r\n2026-12-16,2020-12-11,U.S.,WCESTUS1,500096.0,\r\n2026-12-16,2020-12-18,U.S.,WCESTUS1,499534.0,\r\n2026-12-16,2020-12-25,U.S.,WCESTUS1,493469.0,\r\n2026-12-16,2021-01-01,U.S.,WCESTUS1,485459.0,\r\n2026-12-16,2021-01-08,U.S.,WCESTUS1,482211.0,\r\n2026-12-16,2021-01-15,U.S.,WCESTUS1,486563.0,\r\n2026-12-16,2021-01-22,U.S.,WCESTUS1,476653.0,\r\n2026-12-16,2021-01-29,U.S.,WCESTUS1,475659.0,\r\n2026-12-16,2021-02-05,U.S.,WCESTUS1,469014.0,\r\n2026-12-16,2021-02-12,U.S.,WCESTUS1,461757.0,\r\n2026-12-16,2021-02-19,U.S.,WCESTUS1,463042.0,\r\n2026-12-16,2021-02-26,U.S.,WCESTUS1,484605.0,\r\n2026-12-16,2021-03-05,U.S.,WCESTUS1,498403.0,\r\n2026-12-16,2021-03-12,U.S.,WCESTUS1,500799.0,\r\n2026-12-16,2021-03-19,U.S.,WCESTUS1,502711.0,\r\n2026-12-16,2021-03-26,U.S.,WCESTUS1,501835.0,\r\n2026-12-16,2021-04-02,U.S.,WCESTUS1,498313.0,\r\n2026-12-16,2021-04-09,U.S.,WCESTUS1,492423.0,\r\n2026-12-16,2021-04-16,U.S.,WCESTUS1,493017.0,\r\n2026-12-16,2021-04-23,U.S.,WCESTUS1,493107.0,\r\n2026-12-16,2021-04-30,U.S.,WCESTUS1,485117.0,\r\n2026-12-16,2021-05-07,U.S.,WCESTUS1,484691.0,\r\n2026-12-16,2021-05-14,U.S.,WCESTUS1,486011.0,\r\n2026-12-16,2021-05-21,U.S.,WCESTUS1,484349.0,\r\n2026-12-16,2021-05-28,U.S.,WCESTUS1,479270.0,\r\n2026-12-16,2021-06-04,U.S.,WCESTUS1,474029.0,\r\n2026-12-16,2021-06-11,U.S.,WCESTUS1,466674.0,\r\n2026-12-16,2021-06-18,U.S.,WCESTUS1,459060.0,\r\n2026-12-16,2021-06-25,U.S.,WCESTUS1,452342.0,\r\n2026-12-16,2021-07-02,U.S.,WCESTUS1,445476.0,\r\n2026-12-16,2021-07-09,U.S.,WCES",
-  "https://ir.eia.gov/wpsr/psw01.2.csv": "Release_Date,Date,Description,Sourcekey,Frequency,Value,Units,Suppression_Flag\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Crude Oil  (thousand barrels),WCRSTUS1,Weekly,685589.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Crude Oil  (thousand barrels),WCRSTUS1,4-Week,690560.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks excluding SPR of Crude Oil  (thousand barrels),WCESTUS1,Weekly,422481.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks excluding SPR of Crude Oil  (thousand barrels),WCESTUS1,4-Week,422034.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Crude Oil in SPR  (thousand barrels),WCSSTUS1,Weekly,263108.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Crude Oil in SPR  (thousand barrels),WCSSTUS1,4-Week,268526.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Total Gasoline  (thousand barrels),WGTSTUS1,Weekly,226344.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Total Gasoline  (thousand barrels),WGTSTUS1,4-Week,221520.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Reformulated Motor Gasoline  (thousand barrels),WGRSTUS1,Weekly,17.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Reformulated Motor Gasoline  (thousand barrels),WGRSTUS1,4-Week,18.0,thousand barrels,\r\n2026-12-16,2026-12-11,Weekly U.S. Ending Stocks of Conventional Motor Gasoline  (thousand ",
+  "https://ir.eia.gov/wpsr/psw00.csv": "ERROR HTTP Error 403: Forbidden",
+  "https://ir.eia.gov/wpsr/psw01.2.csv": "ERROR HTTP Error 403: Forbidden",
   "https://ir.eia.gov/wpsr/wpsr.json": "ERROR HTTP Error 403: Forbidden",
   "https://ir.eia.gov/wpsr/table4.csv": "ERROR HTTP Error 403: Forbidden"
  }
