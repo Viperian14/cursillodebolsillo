@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:30:09Z",
+ "updated": "2026-12-30T15:31:24Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -748,6 +748,13 @@
    "act": "4,985%",
    "res": "",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-30",
+   "match": "Inventarios de crudo de la EIA",
+   "act": "+5,0 M barriles",
+   "res": "down",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -809,7 +816,8 @@
    "2026-12-28|Subasta de letras del Tesoro a 6 meses",
    "2026-12-28|Subasta de notas y bonos del Tesoro a 2 años (Nota a 2 años)",
    "2026-12-28|Subasta de notas y bonos del Tesoro a 5 años (Nota a 5 años)",
-   "2026-12-29|Subasta de notas y bonos del Tesoro a 7 años (Nota a 7 años)"
+   "2026-12-29|Subasta de notas y bonos del Tesoro a 7 años (Nota a 7 años)",
+   "2026-12-30|Inventarios de crudo de la EIA"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -865,7 +873,8 @@
    "2026-12-28|Subasta de letras del Tesoro a 6 meses": 87,
    "2026-12-28|Subasta de notas y bonos del Tesoro a 2 años (Nota a 2 años)": 88,
    "2026-12-28|Subasta de notas y bonos del Tesoro a 5 años (Nota a 5 años)": 89,
-   "2026-12-29|Subasta de notas y bonos del Tesoro a 7 años (Nota a 7 años)": 90
+   "2026-12-29|Subasta de notas y bonos del Tesoro a 7 años (Nota a 7 años)": 90,
+   "2026-12-30|Inventarios de crudo de la EIA": 91
   }
  }
 }
