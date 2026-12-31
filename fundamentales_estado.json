@@ -1,38 +1,38 @@
 {
- "ultima_ejecucion": "2026-12-30T13:08:53+00:00",
+ "ultima_ejecucion": "2026-12-31T13:27:55+00:00",
  "parcial": false,
  "empresas_con_datos": 1371,
  "actualizadas_en_esta_ejecucion": 196,
  "errores": [],
  "n_errores": 0,
- "datos_insuficientes": 37,
- "minutos": 5.7,
+ "datos_insuficientes": 38,
+ "minutos": 4.9,
  "muestra_diagnostico": {
-  "8306.T": {
-   "sector_yahoo": "Financial Services",
-   "per": 12.707001,
-   "eps": 243.96,
-   "roe": 9.55,
-   "deuda": null,
-   "dividendo": 3.194,
-   "dividendo_yahoo": 3.35,
+  "2502.T": {
+   "sector_yahoo": "Consumer Defensive",
+   "per": 14.441708,
+   "eps": 121.8,
+   "roe": 6.08,
+   "deuda": 0.499,
+   "dividendo": 3.24,
+   "dividendo_yahoo": 3.52,
    "frecuencia": "semestral",
    "trimestre": "2026-09-30",
    "moneda_yahoo": "JPY",
-   "tendencia": "bajista"
+   "tendencia": "lateral"
   },
-  "ZBH": {
-   "sector_yahoo": "Healthcare",
-   "per": 27.079689,
-   "eps": 3.89,
-   "roe": 6.03,
-   "deuda": 0.602,
-   "dividendo": 0.911,
-   "dividendo_yahoo": 0.91,
+  "IVZ": {
+   "sector_yahoo": "Financial Services",
+   "per": null,
+   "eps": -0.69,
+   "roe": -0.58,
+   "deuda": 0.094,
+   "dividendo": 3.08,
+   "dividendo_yahoo": 3.1,
    "frecuencia": "trimestral",
    "trimestre": "2026-09-30",
    "moneda_yahoo": "USD",
-   "tendencia": "alcista"
+   "tendencia": "bajista"
   }
  }
 }
