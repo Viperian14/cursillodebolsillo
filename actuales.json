@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:45:22Z",
+ "updated": "2026-12-31T15:31:20Z",
  "items": [
   {
    "d": "2026-10-16",
@@ -762,6 +762,13 @@
    "act": "188 mil",
    "res": "",
    "dir": "bajo"
+  },
+  {
+   "d": "2026-12-31",
+   "match": "Almacenamientos de gas natural de la EIA",
+   "act": "−79 Bcf",
+   "res": "down",
+   "dir": "bajo"
   }
  ],
  "telegram": {
@@ -825,7 +832,8 @@
    "2026-12-28|Subasta de notas y bonos del Tesoro a 5 años (Nota a 5 años)",
    "2026-12-29|Subasta de notas y bonos del Tesoro a 7 años (Nota a 7 años)",
    "2026-12-30|Inventarios de crudo de la EIA",
-   "2026-12-31|Peticiones iniciales de subsidio de desempleo (EE. UU.)"
+   "2026-12-31|Peticiones iniciales de subsidio de desempleo (EE. UU.)",
+   "2026-12-31|Almacenamientos de gas natural de la EIA"
   ],
   "ids": {
    "2026-12-10|IPC de EE. UU., noviembre": 7,
@@ -883,7 +891,8 @@
    "2026-12-28|Subasta de notas y bonos del Tesoro a 5 años (Nota a 5 años)": 89,
    "2026-12-29|Subasta de notas y bonos del Tesoro a 7 años (Nota a 7 años)": 90,
    "2026-12-30|Inventarios de crudo de la EIA": 91,
-   "2026-12-31|Peticiones iniciales de subsidio de desempleo (EE. UU.)": 94
+   "2026-12-31|Peticiones iniciales de subsidio de desempleo (EE. UU.)": 94,
+   "2026-12-31|Almacenamientos de gas natural de la EIA": 95
   }
  }
 }
