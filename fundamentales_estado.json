@@ -1,38 +1,25 @@
 {
- "ultima_ejecucion": "2026-12-31T13:27:55+00:00",
+ "ultima_ejecucion": "2027-01-01T13:58:54+00:00",
  "parcial": false,
  "empresas_con_datos": 1371,
  "actualizadas_en_esta_ejecucion": 196,
  "errores": [],
  "n_errores": 0,
- "datos_insuficientes": 38,
- "minutos": 4.9,
+ "datos_insuficientes": 41,
+ "minutos": 6.0,
  "muestra_diagnostico": {
-  "2502.T": {
-   "sector_yahoo": "Consumer Defensive",
-   "per": 14.441708,
-   "eps": 121.8,
-   "roe": 6.08,
-   "deuda": 0.499,
-   "dividendo": 3.24,
-   "dividendo_yahoo": 3.52,
-   "frecuencia": "semestral",
-   "trimestre": "2026-09-30",
-   "moneda_yahoo": "JPY",
-   "tendencia": "lateral"
-  },
-  "IVZ": {
+  "AFL": {
    "sector_yahoo": "Financial Services",
-   "per": null,
-   "eps": -0.69,
-   "roe": -0.58,
-   "deuda": 0.094,
-   "dividendo": 3.08,
-   "dividendo_yahoo": 3.1,
+   "per": 17.035038,
+   "eps": 6.85,
+   "roe": 12.16,
+   "deuda": 0.542,
+   "dividendo": 2.091,
+   "dividendo_yahoo": 2.19,
    "frecuencia": "trimestral",
    "trimestre": "2026-09-30",
    "moneda_yahoo": "USD",
-   "tendencia": "bajista"
+   "tendencia": "lateral"
   }
  }
 }
